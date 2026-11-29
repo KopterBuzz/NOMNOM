@@ -24,6 +24,51 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "MDSFramework-v0.1.7.zip",
+      "version": "0.1.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/MDSFramework/releases/download/v0.1.7/MDSFramework-v0.1.7.zip",
+      "hash": "sha256:342ade0cb029d9bb0bc8ad24ad7903a6c9d61b0d64e21b2f2abbb3f73beb6a14"
+    },
+    {
+      "fileName": "MDSFramework-v0.1.6.zip",
+      "version": "0.1.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/MDSFramework/releases/download/v0.1.6/MDSFramework-v0.1.6.zip",
+      "hash": "sha256:1f1ec493f8898cb366fbdf5d884afa2b6f4fe0352ddbb65cda27062b7db38a4b"
+    },
+    {
+      "fileName": "MDSFramework-v0.1.5.zip",
+      "version": "0.1.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/MDSFramework/releases/download/v0.1.5/MDSFramework-v0.1.5.zip",
+      "hash": "sha256:3ff4bb7f38171b6d98e274c7ee6a6f9794cb09411ae306b4a144ed27fa62e016"
+    },
+    {
+      "fileName": "MDSFramework-v0.1.4.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/MDSFramework/releases/download/v0.1.4/MDSFramework-v0.1.4.zip",
+      "hash": "sha256:1e494d76d13c78db64b09ae935c0dc80350237dd1aa4686a98c0c4e8851be67c"
+    },
+    {
+      "fileName": "MDSFramework-v0.1.3.zip",
+      "version": "0.1.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/MDSFramework/releases/download/v0.1.3/MDSFramework-v0.1.3.zip",
+      "hash": "sha256:76bd4680a9e18fd43b045d3363bc59b264ca841e80900baa8e441174ab742c6d"
+    },
+    {
       "fileName": "MDSFramework-v0.1.2.zip",
       "version": "0.1.2",
       "category": "release",
@@ -34,5 +79,6 @@
       "dependencies": [],
       "incompatibilities": []
     }
-  ]
+  ],
+  "downloadCount": 14
 }

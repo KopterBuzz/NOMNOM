@@ -2,12 +2,26 @@
   "id": "NOAcesHigh",
   "displayName": "NO Aces High",
   "description": "Enemy ace squadrons in the spirit of Ace Combat and Project Wingman. Make enough noise and the enemy sends its best after you: a named squadron with an emblem, a cinematic intro and title card, radio chatter and music, flown by aces who use post-stall manoeuvres, jam, go dark, beam missiles and fire back over the shoulder. Threat gauge and squadron health bars on the HUD, a record with kill markings and medals, and handmade squadrons with your own emblems, music, voice lines, liveries and loadouts. UI Plus is recommended for the HUD integration.",
-  "tags": ["mod", "Gameplay", "AI", "multiplayer", "HUD"],
-  "urls": [
-    { "name": "info", "url": "https://github.com/MusketGolfer/NO-Aces-High" },
-    { "name": "squadron guide", "url": "https://github.com/MusketGolfer/NO-Aces-High/blob/main/Squadrons/README.md" }
+  "tags": [
+    "mod",
+    "Gameplay",
+    "AI",
+    "multiplayer",
+    "HUD"
   ],
-  "authors": ["MusketGolfer"],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/MusketGolfer/NO-Aces-High"
+    },
+    {
+      "name": "squadron guide",
+      "url": "https://github.com/MusketGolfer/NO-Aces-High/blob/main/Squadrons/README.md"
+    }
+  ],
+  "authors": [
+    "MusketGolfer"
+  ],
   "isClientOrServer": "Both",
   "githubOwner": "MusketGolfer",
   "githubRepoName": "NO-Aces-High",
@@ -18,6 +32,21 @@
   "artifacts": [
     {
       "fileName": "NOAcesHigh-nomm.zip",
+      "version": "1.3.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/MusketGolfer/NO-Aces-High/releases/download/v1.3.1/NOAcesHigh-nomm.zip",
+      "hash": "sha256:3294f4c5bf1c063a6a39149a53a95b8a547d928ea0c8530a949a58553c12eae3",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NOAcesHigh-nomm.zip",
       "version": "1.2.1",
       "category": "release",
       "type": "plugin",
@@ -25,8 +54,12 @@
       "downloadUrl": "https://github.com/MusketGolfer/NO-Aces-High/releases/download/v1.2.1/NOAcesHigh-nomm.zip",
       "hash": "sha256:cfd68291ba02b0e7d51c80b92a65fc713617d9c712975fa76bf85179213bcb87",
       "dependencies": [
-        { "id": "BepInEx.ConfigurationManager", "version": "18.4.1" }
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
       ]
     }
-  ]
+  ],
+  "downloadCount": 47
 }

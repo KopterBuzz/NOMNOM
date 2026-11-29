@@ -24,6 +24,81 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "GroundControlRtsExpanded-v0.1.7.zip",
+      "version": "0.1.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/GroundControlRtsExpanded/releases/download/v0.1.7/GroundControlRtsExpanded-v0.1.7.zip",
+      "hash": "sha256:7ecd6c828184d337535313c2d32e24e5accc0471b76a2e952a283f5ece8eb8fc",
+      "dependencies": [
+        {
+          "id": "GroundControlRts",
+          "version": "1.0.0.4"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRtsExpanded-v0.1.6.zip",
+      "version": "0.1.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/GroundControlRtsExpanded/releases/download/v0.1.6/GroundControlRtsExpanded-v0.1.6.zip",
+      "hash": "sha256:0c1327e02a03ad7874cc3c56d07f9bd27fc306406654ad798fbda0b962498c36",
+      "dependencies": [
+        {
+          "id": "GroundControlRts",
+          "version": "1.0.0.4"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRtsExpanded-v0.1.5.zip",
+      "version": "0.1.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/GroundControlRtsExpanded/releases/download/v0.1.5/GroundControlRtsExpanded-v0.1.5.zip",
+      "hash": "sha256:7e6f7dcfb7bb55690a720d7ba5a7eff0360ee8b7d5edc5f9eb9262de8a578770",
+      "dependencies": [
+        {
+          "id": "GroundControlRts",
+          "version": "1.0.0.4"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRtsExpanded-v0.1.4.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/GroundControlRtsExpanded/releases/download/v0.1.4/GroundControlRtsExpanded-v0.1.4.zip",
+      "hash": "sha256:d9105af1a30ff4174a423b57e4ee73372bcc500a5b73543640dbc4507c9fd566",
+      "dependencies": [
+        {
+          "id": "GroundControlRts",
+          "version": "1.0.0.4"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRtsExpanded-v0.1.3.zip",
+      "version": "0.1.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/GroundControlRtsExpanded/releases/download/v0.1.3/GroundControlRtsExpanded-v0.1.3.zip",
+      "hash": "sha256:657db3baeca988bbab9f754059dfe4ec07fe7baaee6577f3d007b696e74bdb72",
+      "dependencies": [
+        {
+          "id": "GroundControlRts",
+          "version": "1.0.0.4"
+        }
+      ]
+    },
+    {
       "fileName": "GroundControlRtsExpanded-v0.1.2.zip",
       "version": "0.1.2",
       "category": "release",
@@ -39,5 +114,6 @@
       ],
       "incompatibilities": []
     }
-  ]
+  ],
+  "downloadCount": 13
 }
