@@ -1,0 +1,36 @@
+{
+  "id": "MissionSaveState",
+  "displayName": "Mission Save State",
+  "description": "Save a running mission and pick it up later right where you left off. F10 or the pause menu saves, F9 quick loads, and Continue / Load Save on the main menu resume. Keeps units and their damage, airbases, objectives, ammo, funds, parked aircraft, convoys and your camera view. Single-player.",
+  "tags": [
+    "QoL"
+  ],
+  "urls": [
+    {
+      "url": "https://github.com/deworadityapanji-ai/MissionSaveState",
+      "name": "info"
+    }
+  ],
+  "authors": [
+    "AstroKylo1"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "deworadityapanji-ai",
+  "githubRepoName": "MissionSaveState",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "v",
+  "releaseAssetName": "MissionSaveState.dll",
+  "artifacts": [
+    {
+      "fileName": "MissionSaveState.dll",
+      "version": "0.7.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/MissionSaveState/releases/download/v0.7.2/MissionSaveState.dll",
+      "hash": "sha256:8cc92cbd3b849c7be8cea755def29641e589bdc324a0a8aa022dc4de9a8674c2",
+      "dependencies": []
+    }
+  ],
+  "isAiAssisted": "True"
+}
