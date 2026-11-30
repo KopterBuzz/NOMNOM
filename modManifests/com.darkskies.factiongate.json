@@ -27,13 +27,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "DarkSkies-FactionGate-1.2.6.zip",
-      "version": "1.2.6",
+      "fileName": "DarkSkies-FactionGate-1.2.7.zip",
+      "version": "1.2.7",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/datfacesoldier95/DarkSkies-FactionGate/releases/download/v1.2.6/DarkSkies-FactionGate-1.2.6.zip",
-      "hash": "sha256:687571114115362cc40dde6dddb50715d480c8c7b98216790b6405465a169ba3",
+      "downloadUrl": "https://github.com/datfacesoldier95/DarkSkies-FactionGate/releases/download/v1.2.7/DarkSkies-FactionGate-1.2.7.zip",
+      "hash": "sha256:0df0ec8029a46ca82c4fa396f3dcb00e54d204f30ac4dc44ccaf8eb5bf4e76d1",
       "dependencies": [
         {
           "id": "BepInEx.ConfigurationManager",
