@@ -25,6 +25,21 @@
   "artifacts": [
     {
       "fileName": "ArcadeCam.dll",
+      "version": "1.15.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.1",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/ArcadeCam/releases/download/1.15.1/ArcadeCam.dll",
+      "hash": "sha256:9dcb53f816a685e69ef47c089dfb977cc7a1e112d093119b47f176fb7bdfc36f",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "ArcadeCam.dll",
       "version": "1.15",
       "category": "preRelease",
       "type": "plugin",
@@ -70,5 +85,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 1423
+  "downloadCount": 1463
 }
