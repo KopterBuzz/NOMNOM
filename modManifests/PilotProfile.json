@@ -24,12 +24,12 @@
   "artifacts": [
     {
       "fileName": "PilotProfile.zip",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/daviszane495-ux/nuclear-option-pilot-profile/releases/download/v1.5.1/PilotProfile.zip",
-      "hash": "sha256:6371b3aacc5f6ded52b8a40e1b693270ba03d9e961a608c078c7668dd4bfb39e"
+      "downloadUrl": "https://github.com/daviszane495-ux/nuclear-option-pilot-profile/releases/download/v1.5.2/PilotProfile.zip",
+      "hash": "sha256:fca74a6f0d990d4e57bc4439bec46c5057e67254900f62359063319609a9ccec"
     }
   ]
 }
