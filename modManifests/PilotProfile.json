@@ -1,0 +1,35 @@
+{
+  "id": "PilotProfile",
+  "displayName": "Pilot Profile (NOPP)",
+  "description": "A career profile for your pilot: lifetime stats, ranks (RAF, Royal Navy or your own), medals and ribbons, weekly and daily challenges, aircraft mastery, flight maps, a sortie log and a shareable stat card, all in a PROFILE screen on the main menu.",
+  "tags": [
+    "QoL",
+    "Utility"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/daviszane495-ux/nuclear-option-pilot-profile"
+    }
+  ],
+  "authors": [
+    "Zaneyboi"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "daviszane495-ux",
+  "githubRepoName": "nuclear-option-pilot-profile",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "PilotProfile.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "PilotProfile.zip",
+      "version": "1.5.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/daviszane495-ux/nuclear-option-pilot-profile/releases/download/v1.5.2/PilotProfile.zip",
+      "hash": "sha256:fca74a6f0d990d4e57bc4439bec46c5057e67254900f62359063319609a9ccec"
+    }
+  ]
+}
