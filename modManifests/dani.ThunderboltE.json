@@ -1,0 +1,35 @@
+{
+  "id": "dani.ThunderboltE",
+  "displayName": "A-10E Thunderbolt II",
+  "description": "A modernized descendant of a late 20th Century close air support design, the A-10E Thunderbolt II pairs a titanium-armored cockpit with either an upgraded 30mm rotary cannon capable of shredding armored columns, or a 57mm proximity fuse autocannon. While sluggish in acceleration off the line and lacking stealth, its straight wings and high-mounted engines, like its propfan brother, allow it to loiter low over the battlefield with a heavy payload, and redundant control systems allow it to return home after absorbing significant damage. Equipped with modern sensors and an optional centerline radar pod, the Thunderbolt remains a feared presence in BDF ground attack squadrons.",
+  "tags": [
+    "mod",
+    "Combat",
+    "Aircraft"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/kingwixly/dani-A10E"
+    }
+  ],
+  "authors": [
+    "Dani"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "kingwixly",
+  "githubRepoName": "dani-A10E",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "ThunderboltE.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/kingwixly/dani-A10E/releases/download/1.0.0/ThunderboltE.dll",
+      "hash": "sha256:03cb3f5fa24f4be70fb3394631bd3421f153106905e76d4ee1eb1654f919508e"
+    }
+  ],
+  "isAiAssisted": "False"
+}
