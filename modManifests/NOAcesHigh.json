@@ -32,6 +32,21 @@
   "artifacts": [
     {
       "fileName": "NOAcesHigh-nomm.zip",
+      "version": "1.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/MusketGolfer/NO-Aces-High/releases/download/v1.5.0/NOAcesHigh-nomm.zip",
+      "hash": "sha256:c0bfe7d8ab5eb8dcf391d144e069490c5dce8926b4e11bd92544a2b9dab57d3a",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NOAcesHigh-nomm.zip",
       "version": "1.4.0",
       "category": "release",
       "type": "plugin",
@@ -76,5 +91,5 @@
       ]
     }
   ],
-  "downloadCount": 200
+  "downloadCount": 290
 }

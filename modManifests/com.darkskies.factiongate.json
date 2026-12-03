@@ -27,6 +27,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "DarkSkies-FactionGate-1.2.8.zip",
+      "version": "1.2.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/datfacesoldier95/DarkSkies-FactionGate/releases/download/v1.2.8/DarkSkies-FactionGate-1.2.8.zip",
+      "hash": "sha256:dd5ea5ccc0a08d71dcfb41ba0edd324ab504f329ae534ff60f0522bd2f24fd9e",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
       "fileName": "DarkSkies-FactionGate-1.2.7.zip",
       "version": "1.2.7",
       "category": "release",
@@ -42,5 +57,5 @@
       ]
     }
   ],
-  "downloadCount": 11
+  "downloadCount": 22
 }

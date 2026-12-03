@@ -23,6 +23,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Ifrit-KR67-FCS-2.0.5.zip",
+      "version": "2.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-KR-67-Ifrit.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Ifrit/releases/download/v2.0.5/Ifrit-KR67-FCS-2.0.5.zip",
+      "hash": "sha256:42e68967645275d6486984e95b59af10d9993538afb1edd18886fe1597575efc"
+    },
+    {
       "fileName": "Ifrit-KR67-FCS-1.8.2.zip",
       "version": "1.8.2",
       "category": "release",
@@ -159,6 +168,6 @@
       "dependencies": []
     }
   ],
-  "downloadCount": 4475,
+  "downloadCount": 4542,
   "isAiAssisted": "True"
 }
