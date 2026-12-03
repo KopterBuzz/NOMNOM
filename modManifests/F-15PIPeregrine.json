@@ -1,0 +1,38 @@
+{
+  "id": "F-15PIPeregrine",
+  "displayName": "F-15PI Peregrine",
+  "description": "Standalone flyable two-seat F-15PI Peregrine for Nuclear Option (BepInEx 5): custom airframe and articulated clamshell canopy with sequential dual-pilot ejection, twin F110 nozzles with supersonic Mach shock-diamond afterburners, custom selection/HUD silhouettes, WAD MFD + Jester WSO voice callouts, and standalone AN/ALQ-255 JEFF EW pod on Pylon_Pod_R.",
+  "tags": [
+    "mod",
+    "Aircraft",
+    "AI assisted",
+    "Work in progress"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/349281-tech/mod"
+    }
+  ],
+  "authors": [
+    "349281-tech"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "349281-tech",
+  "githubRepoName": "mod",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "F15PIPeregrine.zip",
+  "artifacts": [
+    {
+      "fileName": "F15PIPeregrine.zip",
+      "version": "0.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/349281-tech/mod/releases/download/v0.2/F15PIPeregrine.zip",
+      "hash": "sha256:ccbaabcd4ef7b66c0d68a2bf8e2ba7ff89f8279efa67b87c5c1789ea7d3d9e81",
+      "dependencies": []
+    }
+  ]
+}
