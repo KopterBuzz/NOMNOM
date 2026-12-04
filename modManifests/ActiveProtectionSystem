@@ -1,0 +1,36 @@
+{
+  "id": "ActiveProtectionSystem",
+  "displayName": "APS: Active Protection System",
+  "description": "Automatically targets incoming missiles and restores your initial targets selection once they're intercepted.",
+  "tags": [
+    "QoL",
+    "Aircraft"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/xenoAVP/APS"
+    }
+  ],
+  "authors": [
+    "zip"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "xenoAVP",
+  "githubRepoName": "APS",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "imageUrl": "https://github.com/xenoAVP/APS/blob/main/assets/icon_NOMNOM.png",
+  "releaseAssetName": "ActiveProtectionSystem.dll",
+  "artifacts": [
+    {
+      "fileName": "ActiveProtectionSystem.dll",
+      "version": "2.3.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/xenoAVP/APS/releases/download/v2.3.3/ActiveProtectionSystem.dll",
+      "hash": "sha256:318d820ae5024b15ecde553bf7a1b4c018ed7a91cde494094de94c5621b856b7"
+    }
+  ]
+}
