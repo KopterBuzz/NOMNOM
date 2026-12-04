@@ -23,6 +23,19 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "HeritagePairs_1.9.16.zip",
+      "version": "1.9.16",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.16/HeritagePairs_1.9.16.zip",
+      "hash": "sha256:f07bb10dbd96bd809aa25ed12d8d476fb77f256ace900e15ae9fa21bad3607df",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
       "fileName": "HeritagePairs_1.9.15.zip",
       "version": "1.9.15",
       "category": "release",
@@ -101,5 +114,5 @@
       }
     }
   ],
-  "downloadCount": 4587
+  "downloadCount": 4692
 }

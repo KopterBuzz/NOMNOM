@@ -27,6 +27,15 @@
   "artifacts": [
     {
       "fileName": "PlayableVehicles.dll",
+      "version": "1.2.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.4/PlayableVehicles.dll",
+      "hash": "sha256:4031bc22a05a87e45d8c29f064add0e355452d1fd7012a4c112bfacad64b6482"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
       "version": "1.2.3",
       "category": "preRelease",
       "type": "plugin",
@@ -116,6 +125,6 @@
       "hash": "sha256:33d5363ba6f8329c9a809c900595c7c5e178e85e25fe615d9b6ca625e957cff4"
     }
   ],
-  "downloadCount": 5465,
+  "downloadCount": 5576,
   "isAiAssisted": "True"
 }
