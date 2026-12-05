@@ -1,0 +1,41 @@
+{
+  "id": "Type12Shuttle",
+  "displayName": "Type-12 Tactical Shuttle",
+  "description": "Adds a flyable Starfleet Type-12 Tactical Shuttle featuring configurable hull-hugging and ellipsoid deflector shields, phaser beams, and photon torpedoes with live BepInEx ConfigurationManager tuning.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/awsomestguy124/Type12Shuttle-NuclearOption/main/docs/img/shield_phaser_combat.png",
+  "imageHash": "sha256:0bdc7d5e3a7cc7f325a1887aada5e7695b1c07ef17c11179fbd0a04f63ae5bd3",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/awsomestguy124/Type12Shuttle-NuclearOption/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "awsomestguy124"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "awsomestguy124",
+  "githubRepoName": "Type12Shuttle-NuclearOption",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Type12Shuttle_1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/awsomestguy124/Type12Shuttle-NuclearOption/releases/download/v1.0.0/Type12Shuttle_1.0.0.zip",
+      "hash": "sha256:5d1e373ca10f812851bad36579d219272b6820a807f33aaba66567ef7bf6221b",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      }
+    }
+  ]
+}
