@@ -1,0 +1,37 @@
+{
+  "id": "UIPlus",
+  "displayName": "UI Plus",
+  "description": "Interface overhaul for Nuclear Option: replacement HUD styles with a per-element layout editor, HUD in chase and orbit views, kill feed and subtitles, main menu styles with video backgrounds, and a hangar with a searchable aircraft list, loadout presets, weapon and livery pickers and pylon markers. Presentation only. Works on its own; pairs with ArcadeCam.",
+  "tags": [
+    "QoL",
+    "UI",
+    "HUD"
+  ],
+  "urls": [
+    {
+      "url": "https://github.com/deworadityapanji-ai/UIPlus",
+      "name": "info"
+    }
+  ],
+  "authors": [
+    "AstroKylo1"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "deworadityapanji-ai",
+  "githubRepoName": "UIPlus",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "v",
+  "releaseAssetName": "UIPlus.zip",
+  "artifacts": [
+    {
+      "fileName": "UIPlus.zip",
+      "version": "0.3.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/UIPlus/releases/download/v0.3.1/UIPlus.zip",
+      "hash": "sha256:794f3b00ea1707b47fe39b30a24fab25fc113f5b9cf12dae3338827063bf5317"
+    }
+  ],
+  "isAiAssisted": "True"
+}
