@@ -1,0 +1,43 @@
+{
+  "id": "RadarDataExportMod",
+  "displayName": "Overlord AWACS",
+  "description": "Client-side English AWACS callouts and a local visual panel for aircraft already detected in Nuclear Option. Bundles the unmodified Radar Data Export plugin and the Windows x64 Overlord companion. Start Overlord-AWACS.exe manually after installing.",
+  "tags": [
+    "QoL",
+    "HUD"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/maxpanpater-lang/overlord-awacs"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/maxpanpater-lang/overlord-awacs/tree/v0.1.0"
+    },
+    {
+      "name": "upstream",
+      "url": "https://github.com/ChiefRatcliff/Radar-Data-Export-Mod"
+    }
+  ],
+  "authors": [
+    "maxpanpater-lang",
+    "ChiefRatcliff / Ratcliff Defense Systems (Radar Data Export)"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "maxpanpater-lang",
+  "githubRepoName": "overlord-awacs",
+  "autoUpdateArtifacts": "False",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Overlord-AWACS-v0.2.2-Windows.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/maxpanpater-lang/overlord-awacs/releases/download/v0.1.0/Overlord-AWACS-v0.2.2-Windows.zip",
+      "hash": "sha256:24253670b2f784e8ee2e032cb78fdbdc426ff363a977a235af08e4a42720e4cf"
+    }
+  ]
+}
