@@ -1,7 +1,7 @@
 {
   "id": "NOPlannerLink",
   "displayName": "NO Planner Link",
-  "description": "Streams your game to the NO Mission Planner web map (nuclear-planner.vercel.app): your aircraft, your team (green), friendly and enemy units live, your targets, radars painting you, missiles coming at you, jamming, and destroyed targets disappear from the plan. Load the running mission straight into the planner, and see your planned routes and notes on the in-game map; in Detected mode you can pick targets for your own aircraft from the planner. Shows only what your side has detected unless the host enables 'Everything'.",
+  "description": "Streams your game to the NO Mission Planner web map (nuclear-planner.vercel.app): your aircraft, your team, the units your side knows about live, your targets, radars painting you, missiles coming at you, and destroyed targets disappear from the plan. Load the running mission into the planner, see your planned routes and drawings on the in-game map, and fly with a co-pilot who sends you tasks. Shows only what your side knows, like the in-game map; every planner connection must be allowed in game, and in multiplayer targets picked in the planner lock only when you accept them in game.",
   "tags": [
     "QoL",
     "Utility"
@@ -78,6 +78,17 @@
       "gameVersion": "0.34.6",
       "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.4.0/NOPlannerLink.dll",
       "hash": "sha256:8279b41f2294022fcc47f0e0f5bc3fb5b5a8ed3611798b97c8830c79c0539233",
+      "dependencies": [],
+      "incompatibilities": []
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.8.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.8.0/NOPlannerLink.dll",
+      "hash": "sha256:c261af4ab2f753b74074d5c33d9c74032fd7967d5a1a264dc45b5de692a6c8ea",
       "dependencies": [],
       "incompatibilities": []
     }
