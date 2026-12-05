@@ -1,0 +1,46 @@
+{
+  "id": "VanguardDefence",
+  "displayName": "Vanguard Defence (Skyshield & SeaWraith)",
+  "description": "Skyshield AESA/HEL/35mm AHEAD/SAM/VLS, WASP AT loitering-munition hive, SeaWraith anti-ship & MAN HX3 8x8 logistics contractor pack for Nuclear Option (requires MDSFramework).",
+  "tags": [
+    "mod",
+    "Gameplay",
+    "Multiplayer",
+    "Vehicles",
+    "Art"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/ericogamo/VanguardDefence"
+    }
+  ],
+  "authors": [
+    "ericogamo"
+  ],
+  "isClientOrServer": "Both",
+  "imageUrl": "https://raw.githubusercontent.com/ericogamo/VanguardDefence/21d4d28c992fda1e52a322a6fa30f4c37e3a8136/Assets/branding/vanguard_defence_logo.png",
+  "imageHash": "a1635ccbf1f02865a028df5dc2fdd9b60cab007be02781df8f589e372ddd9321",
+  "githubOwner": "ericogamo",
+  "githubRepoName": "VanguardDefence",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "VanguardDefence-v0.1.7.zip",
+      "version": "0.1.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ericogamo/VanguardDefence/releases/download/v0.1.7/VanguardDefence-v0.1.7.zip",
+      "hash": "sha256:51676defe27e7a6cf23dcf088241612869863318dbe1973b0018ea49a863a9e0",
+      "dependencies": [
+        {
+          "id": "MDSFramework",
+          "version": "0.1.7"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
