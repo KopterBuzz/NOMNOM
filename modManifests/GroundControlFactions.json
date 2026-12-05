@@ -24,6 +24,15 @@
   "artifacts": [
     {
       "fileName": "GroundControlFactions.zip",
+      "version": "1.0.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.5/GroundControlFactions.zip",
+      "hash": "sha256:84b6773710912c16b372e26f5a8d70066da8b6d97a4dbfb577d2e1b8422ebf99"
+    },
+    {
+      "fileName": "GroundControlFactions.zip",
       "version": "1.0.0.4",
       "category": "release",
       "type": "plugin",
@@ -32,5 +41,6 @@
       "hash": "sha256:7c3c76ced3ce13ce8a2552ae81605226bf04a4df55cbaee82bd23a54c92b1648"
     }
   ],
-  "isAiAssisted": "False"
+  "isAiAssisted": "False",
+  "downloadCount": 26
 }
