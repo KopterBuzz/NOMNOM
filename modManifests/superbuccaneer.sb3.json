@@ -1,18 +1,11 @@
 {
   "id": "superbuccaneer.sb3",
   "displayName": "SB-3 Super Buccaneer",
-  "description": "Blueprinter aircraft: the SB-3 Super Buccaneer, a transonic low-level strike jet with an internal bomb bay, six wing pylons, a Pave Spike laser pod, progressive damage and breakup, and eleven liveries.",
-  "tags": [
-    "mod",
-    "aircraft",
-    "blueprinter",
-    "strike"
-  ],
+  "description": "A transonic low-level strike jet with an internal bomb bay, six wing pylons, a Pave Spike laser pod, AGR-50 Heart Piercer rockets, a bay-mounted 57mm cannon, progressive damage and breakup, and twelve 4K liveries. Brand new cockpit has animated switches. Designed to spawn at airfields on the frontline as a faster ground attacker alternative to the A-19.",
+  "tags": ["mod", "aircraft", "blueprinter", "strike"],
   "urls": [
-    {
-      "name": "info",
-      "url": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer"
-    }
+    { "name": "info", "url": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer" },
+    { "name": "discord", "url": "https://discord.com/channels/1566773809032331327/1576829163178958981" }
   ],
   "authors": [
     "MangoHabanero99"
