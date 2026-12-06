@@ -25,6 +25,36 @@
   "artifacts": [
     {
       "fileName": "OpenPlane-nomm.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.2.1/OpenPlane-nomm.zip",
+      "hash": "sha256:32d1b684289365e722abe04797d35a7329e94dd235f66a2a3aefc6777f69106f",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "OpenPlane-nomm.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.2.0/OpenPlane-nomm.zip",
+      "hash": "sha256:cf53a0852acdc27bbb26efc293c7d262a0b6da179dfbf6fab4c746a10480c028",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "OpenPlane-nomm.zip",
       "version": "0.1.1",
       "category": "release",
       "type": "plugin",
@@ -54,5 +84,5 @@
       ]
     }
   ],
-  "downloadCount": 392
+  "downloadCount": 396
 }
