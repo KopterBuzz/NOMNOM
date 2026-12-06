@@ -1,0 +1,34 @@
+{
+  "id": "BlueDragonsPack",
+  "displayName": "BlueDragon's Pack",
+  "description": "Weapons pack (preliminary). Adds the GPO-N 1Mt bomb; the UGM-133N Trident II MIRV (6x10 kt airbursting RVs) with a ground launcher; the KEW-AV Lanza (Mach 5.5 kinetic anti-vehicle missile) and KEW-T Martillo (two-stage, Mach 10+ tungsten rod); the MAGM-1010 Spike (splits into 10 Linchpin submissiles near targets); quasi-ballistic EKBM-130 HydraShock (30 Mach 6 kinetic darts), AGBM-115 Bomblet (15 gliding bomblets) and AAGM-150 Porcupine (50 projectiles that become proximity mines); the ECMCM-200 Angel (escort drone with a defensive anti-missile laser) and ECMCM-300 Guardian (escort decoy with flares, jammer and signature mimicry that can intercept missiles with its body); the RRCM-3 Centinel (high-altitude radar picket sharing contacts by data link); the HSAAM-S20 Dandelion (hypersonic AAM bursting into 20 kinetic darts); and the air-droppable AVMH-468 / AVMH-1524 Mole missile containers (AGM-68 / laser-guided Kingpin, cold launch). Single DLL, procedural models, fully configurable. Everyone in a session needs it; automatic systems run only on the host and can be disabled there.",
+  "tags": [
+    "mod",
+    "Weapon"
+  ],
+  "isClientOrServer": "Both",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/BlueDragonMods/BlueDragonsPack"
+    }
+  ],
+  "authors": [
+    "BlueDragon"
+  ],
+  "githubOwner": "BlueDragonMods",
+  "githubRepoName": "BlueDragonsPack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "BlueDragonsPack.dll",
+      "version": "0.12.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/BlueDragonMods/BlueDragonsPack/releases/download/v0.12.2/BlueDragonsPack.dll",
+      "hash": "sha256:d97a04ddad4d6109de624329e0f61cf2d7624f67cdef57b087836c020bfc24df"
+    }
+  ]
+}
