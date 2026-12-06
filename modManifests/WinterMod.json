@@ -1,0 +1,36 @@
+{
+  "id": "WinterMod",
+  "displayName": "WinterMod",
+  "description": "Transforms every Nuclear Option map into winter with dynamic snow cover, snowy weather presets, festive lights and decorations, and an in-game customization menu.",
+  "tags": [
+    "mod",
+    "Terrain",
+    "Art",
+    "Flavor"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/WinterMod"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "WinterMod",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "WinterMod_v.1.0.0.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/nonze-inz8/WinterMod/releases/download/v1.0.0/WinterMod_v.1.0.0.dll",
+      "hash": "sha256:35378666e7bc4145c53095b6b2b7910b5181e193ba1e0a97d2691fc86500e9a8"
+    }
+  ]
+}

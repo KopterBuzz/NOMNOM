@@ -1,0 +1,36 @@
+{
+  "id": "Atlas8x8",
+  "displayName": "Atlas 8x8 MCV",
+  "description": "Adds the playable Atlas 8x8 Modular Combat Vehicle with 12 swappable mission modules including MLRS, coastal AShM, SAM air defense, ballistic/cruise missiles, combat laser, EW, and loitering munitions.",
+  "tags": [
+    "mod",
+    "Vehicle",
+    "Ground",
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/Atlas-8x8"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "Atlas-8x8",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Atlas8x8_v1.2.0.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/nonze-inz8/Atlas-8x8/releases/download/v1.2.0/Atlas8x8_v1.2.0.dll",
+      "hash": "sha256:34ced7ec226734e04178ee37dac1d8bb0352db81f445e42f0dfb28221bd485a4"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "NewLoadouts",
+  "displayName": "New Loadouts",
+  "description": "Overhauls the Nuclear Option hangar loadout interface with interactive 3D world-space hardpoint markers directly on the airframe.",
+  "tags": [
+    "mod",
+    "QoL",
+    "UI"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/New-Loadouts"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "New-Loadouts",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NewLoadouts.dll",
+      "version": "6.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/nonze-inz8/New-Loadouts/releases/download/v6.0.0/NewLoadouts.dll",
+      "hash": "sha256:27514739bffb726d14efb7c844a20600ee39d848271b09c3c29ce4178f0d9782"
+    }
+  ]
+}

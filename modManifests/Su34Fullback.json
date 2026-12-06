@@ -1,0 +1,35 @@
+{
+  "id": "Su34Fullback",
+  "displayName": "Su-34 Fullback",
+  "description": "Adds the playable Su-34 Fullback supersonic fighter-bomber with heavy strike ordnance loadouts.",
+  "tags": [
+    "mod",
+    "Aircraft",
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/Su-34-Fullback"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "Su-34-Fullback",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Su34Fullback-1.0.0.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/nonze-inz8/Su-34-Fullback/releases/download/v1.0.0/Su34Fullback-1.0.0.dll",
+      "hash": "sha256:86faa649240fb9fdee05cffa348d3c16002c9c957c2b315d4f18654a7fbd8bcc"
+    }
+  ]
+}

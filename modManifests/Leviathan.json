@@ -1,0 +1,36 @@
+{
+  "id": "Leviathan",
+  "displayName": "Leviathan SSGN",
+  "description": "Adds the playable 192 m Leviathan heavy missile submarine with 30 vertical launch silos, submerged cold-launch MIRV SLBMs (conventional and nuclear), 8 animated bow torpedo bays, and a detailed control room with live displays.",
+  "tags": [
+    "mod",
+    "Vehicle",
+    "Naval",
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/Leviathan"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "Leviathan",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Leviathan_v.1.6.9.dll",
+      "version": "1.6.9",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/nonze-inz8/Leviathan/releases/download/v1.6.9/Leviathan_v.1.6.9.dll",
+      "hash": "sha256:3c95e37d660facb9d1c6f8b8a0f7b4e7c006d2a2ff62407c9fac66200efdb10e"
+    }
+  ]
+}
