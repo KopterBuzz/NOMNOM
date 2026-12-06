@@ -28,47 +28,23 @@
   "artifacts": [
     {
       "fileName": "NOPlannerLink.dll",
-      "version": "1.0.0",
+      "version": "1.8.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.0.0/NOPlannerLink.dll",
-      "hash": "sha256:d36a2750cb9faf5a63b62415964e6a5da8505cc817554ab2a26cda822d7763f7",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.8.0/NOPlannerLink.dll",
+      "hash": "sha256:c261af4ab2f753b74074d5c33d9c74032fd7967d5a1a264dc45b5de692a6c8ea",
       "dependencies": [],
       "incompatibilities": []
     },
     {
       "fileName": "NOPlannerLink.dll",
-      "version": "1.1.0",
+      "version": "1.8.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.1.0/NOPlannerLink.dll",
-      "hash": "sha256:43d9d04361eb4b19e01cd5ba5c423ef3d726284742376a729040a24897ba50d6",
-      "dependencies": [],
-      "incompatibilities": []
-    },
-    {
-      "fileName": "NOPlannerLink.dll",
-      "version": "1.2.0",
-      "category": "release",
-      "type": "plugin",
-      "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.2.0/NOPlannerLink.dll",
-      "hash": "sha256:15deb5d2e0f382f7f3b55ff92f22491a146d8015d32702e54192154b9e1d80e7",
-      "dependencies": [],
-      "incompatibilities": []
-    },
-    {
-      "fileName": "NOPlannerLink.dll",
-      "version": "1.3.0",
-      "category": "release",
-      "type": "plugin",
-      "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.3.0/NOPlannerLink.dll",
-      "hash": "sha256:d03269b9dd4625bf8eaf52d92eb98dfdb6c72d799b65d5b1e30681b1de0ffd82",
-      "dependencies": [],
-      "incompatibilities": []
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.8.0/NOPlannerLink.dll",
+      "hash": "sha256:c261af4ab2f753b74074d5c33d9c74032fd7967d5a1a264dc45b5de692a6c8ea"
     },
     {
       "fileName": "NOPlannerLink.dll",
@@ -83,14 +59,84 @@
     },
     {
       "fileName": "NOPlannerLink.dll",
-      "version": "1.8.0",
+      "version": "1.4.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.8.0/NOPlannerLink.dll",
-      "hash": "sha256:c261af4ab2f753b74074d5c33d9c74032fd7967d5a1a264dc45b5de692a6c8ea",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.4.0/NOPlannerLink.dll",
+      "hash": "sha256:8279b41f2294022fcc47f0e0f5bc3fb5b5a8ed3611798b97c8830c79c0539233"
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.3.0/NOPlannerLink.dll",
+      "hash": "sha256:d03269b9dd4625bf8eaf52d92eb98dfdb6c72d799b65d5b1e30681b1de0ffd82",
+      "dependencies": [],
+      "incompatibilities": []
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.3.0/NOPlannerLink.dll",
+      "hash": "sha256:d03269b9dd4625bf8eaf52d92eb98dfdb6c72d799b65d5b1e30681b1de0ffd82"
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.2.0/NOPlannerLink.dll",
+      "hash": "sha256:15deb5d2e0f382f7f3b55ff92f22491a146d8015d32702e54192154b9e1d80e7",
+      "dependencies": [],
+      "incompatibilities": []
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.2.0/NOPlannerLink.dll",
+      "hash": "sha256:15deb5d2e0f382f7f3b55ff92f22491a146d8015d32702e54192154b9e1d80e7"
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.1.0/NOPlannerLink.dll",
+      "hash": "sha256:43d9d04361eb4b19e01cd5ba5c423ef3d726284742376a729040a24897ba50d6",
+      "dependencies": [],
+      "incompatibilities": []
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.1.0/NOPlannerLink.dll",
+      "hash": "sha256:43d9d04361eb4b19e01cd5ba5c423ef3d726284742376a729040a24897ba50d6"
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.0.0/NOPlannerLink.dll",
+      "hash": "sha256:d36a2750cb9faf5a63b62415964e6a5da8505cc817554ab2a26cda822d7763f7",
       "dependencies": [],
       "incompatibilities": []
     }
-  ]
+  ],
+  "downloadCount": 30
 }
