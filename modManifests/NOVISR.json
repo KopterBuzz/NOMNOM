@@ -1,0 +1,39 @@
+{
+  "id": "NOVISR",
+  "displayName": "NO-VISR",
+  "description": "Client-side VISR (visual outline & fill overlay) mod for Nuclear Option built for BepInEx 5 and URP. Supports FullColor (3-faction unit colours + terrain/static/coast/sky) and Monochrome modes, optional CenterLimit view cone with F-35 cockpit see-through over opaque interior geometry (keeping canopy glass clear), a bundled radial menu VISR icon, native Options -> Controls hotkey (default K), F1 ConfigurationManager live tuning, and optional GPU Hi-Z occlusion culling.",
+  "tags": [
+    "QoL",
+    "UI",
+    "HUD",
+    "Visuals"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Astervolans/NO-VISR/main/docs/assets/logo.jpg",
+  "imageHash": "e72781cbf86e40ec7cb46e51ab1df3e6a6922637bc8ecaa9a496e8de692e87bf",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Astervolans/NO-VISR"
+    }
+  ],
+  "authors": [
+    "Astervolans"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Astervolans",
+  "githubRepoName": "NO-VISR",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "v",
+  "artifacts": [
+    {
+      "fileName": "NO-VISR-0.2.42.zip",
+      "version": "0.2.42",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Astervolans/NO-VISR/releases/download/v0.2.42/NO-VISR-0.2.42.zip",
+      "hash": "sha256:d6eaea23d091965283601695dc08dd39269db7dab30eeef3fa2e047fa033cd0f"
+    }
+  ]
+}
