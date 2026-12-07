@@ -1,0 +1,37 @@
+{
+  "id": "NOWT",
+  "displayName": "NOWT",
+  "description": "Mouse-aim flight, HUD and quality-of-life overhaul for Nuclear Option. MouseFlight: the plane flies to a mouse aim point, with free look, zoom, wheel throttle and manual stick override. UI: a replacement HUD with minimap, objective markers, kill feed, missile radar and flight data panels. Tweaks: multi-lock, hold to drop locks, Esc to go back in menus and map input fixes. All keys can be changed with ConfigurationManager (F1).",
+  "tags": [
+    "QoL",
+    "HUD",
+    "UI",
+    "Controls"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/DuckierMocha22/NOWT"
+    }
+  ],
+  "authors": [
+    "DuckierMocha22"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "DuckierMocha22",
+  "githubRepoName": "NOWT",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "v",
+  "artifacts": [
+    {
+      "fileName": "NOWT-0.22.1.zip",
+      "version": "0.22.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.22.1/NOWT-0.22.1.zip",
+      "hash": "sha256:63c75a5c5d66f857852ae517e85fe09b899c4b08c19dc0d9bb4e3e1c52332ae7"
+    }
+  ]
+}
