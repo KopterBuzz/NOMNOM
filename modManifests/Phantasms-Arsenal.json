@@ -26,6 +26,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Phantasms-Arsenal-1.1.15.zip",
+      "version": "1.1.15",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/XBarni999/Phantasms-Arsenal/releases/download/v1.1.15/Phantasms-Arsenal-1.1.15.zip",
+      "hash": "sha256:e83e39c33a7bc0cfc30e4acd2df822cb5c24890923c7cdfb2ceeb0c9faeeb4bc",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
       "fileName": "Phantasms-Arsenal-1.1.14.zip",
       "version": "1.1.14",
       "category": "release",
@@ -101,6 +116,6 @@
       ]
     }
   ],
-  "downloadCount": 4770,
+  "downloadCount": 4863,
   "isAiAssisted": "False"
 }
