@@ -23,6 +23,24 @@
   "artifacts": [
     {
       "fileName": "BlueDragonsPack.dll",
+      "version": "0.18.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/BlueDragonMods/BlueDragonsPack/releases/download/v0.18.1/BlueDragonsPack.dll",
+      "hash": "sha256:99eaf6bcf72a8c1b1920a1110c1277b5a90314fd53ecf3dd656c807e37fd0a85"
+    },
+    {
+      "fileName": "BlueDragonsPack.dll",
+      "version": "0.16.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/BlueDragonMods/BlueDragonsPack/releases/download/v0.16.0/BlueDragonsPack.dll",
+      "hash": "sha256:da81eea6375580e75e6f37e6df95213c78fa90ff23c569a913a96cdbd3847612"
+    },
+    {
+      "fileName": "BlueDragonsPack.dll",
       "version": "0.12.2",
       "category": "preRelease",
       "type": "plugin",
@@ -31,5 +49,5 @@
       "hash": "sha256:d97a04ddad4d6109de624329e0f61cf2d7624f67cdef57b087836c020bfc24df"
     }
   ],
-  "downloadCount": 97
+  "downloadCount": 127
 }
