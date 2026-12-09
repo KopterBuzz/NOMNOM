@@ -1,7 +1,7 @@
 {
   "id": "BlueDragonsPack",
   "displayName": "BlueDragon's Pack",
-  "description": "Weapons pack (preliminary). Adds the GPO-N 1Mt bomb; the UGM-133N Trident II MIRV (6x10 kt airbursting RVs) with a ground launcher; the KEW-AV Lanza (Mach 5.5 kinetic anti-vehicle missile) and KEW-T Martillo (two-stage, Mach 10+ tungsten rod); the MAGM-1010 Spike (splits into 10 Linchpin submissiles near targets); quasi-ballistic EKBM-130 HydraShock (30 Mach 6 kinetic darts), AGBM-115 Bomblet (15 gliding bomblets) and AAGM-150 Porcupine (50 projectiles that become proximity mines); the ECMCM-200 Angel (escort drone with a defensive anti-missile laser) and ECMCM-300 Guardian (escort decoy with flares, jammer and signature mimicry that can intercept missiles with its body); the RRCM-3 Centinel (high-altitude radar picket sharing contacts by data link); the HSAAM-S20 Dandelion (hypersonic AAM bursting into 20 kinetic darts); and the air-droppable AVMH-468 / AVMH-1524 Mole missile containers (AGM-68 / laser-guided Kingpin, cold launch). Single DLL, procedural models, fully configurable. Everyone in a session needs it; automatic systems run only on the host and can be disabled there.",
+  "description": "Weapons pack (preliminary): 20 nuclear, kinetic, submunition and air-to-air weapons, drones and gun pods. Single DLL, configurable. Everyone in a session needs it.",
   "tags": [
     "mod",
     "Weapon"
@@ -11,6 +11,14 @@
     {
       "name": "info",
       "url": "https://github.com/BlueDragonMods/BlueDragonsPack"
+    },
+    {
+      "name": "manual",
+      "url": "https://github.com/BlueDragonMods/BlueDragonsPack/blob/main/docs/BlueDragonsPack-Manual.pdf"
+    },
+    {
+      "name": "weapons",
+      "url": "https://github.com/BlueDragonMods/BlueDragonsPack#weapons-at-a-glance"
     }
   ],
   "authors": [
