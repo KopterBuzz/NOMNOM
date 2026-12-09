@@ -1,0 +1,39 @@
+{
+  "id": "nukeops.huntsmen",
+  "displayName": "FR-80 Huntsman",
+  "description": "A single-seat sixth-generation stealth fighter added through Blueprinter. Internal weapon bays and hardpoints with its own weapons built in (Archangel, Stratos, Sea Wraith and the Maul family), folding tail fins, tail hook, bay doors that wait for the gear, its own cockpit and tactical screens, and a belly laser turret with an optional automatic missile defence (single player only). Eight liveries. Spawns on the Aryx Supercarrier when that mod is installed. Weapons from the Aryx Weapon Pack are offered as extra bay options when that pack is installed.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/oxygenwalrus/FR-80-Huntsman/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "Nomad"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "oxygenwalrus",
+  "githubRepoName": "FR-80-Huntsman",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "NukeOps_Huntsmen_0.4.86.dll",
+      "version": "0.4.86",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.4.86/NukeOps_Huntsmen_0.4.86.dll",
+      "hash": "sha256:7114cd12bcc1d51e0e0858c38d4c02e30e7aeac7d25edfd5a5e77c24aa493013",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      }
+    }
+  ],
+  "isAiAssisted": "True"
+}
