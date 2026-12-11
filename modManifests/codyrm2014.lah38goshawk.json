@@ -9,10 +9,6 @@
   ],
   "urls": [
     {
-      "name": "info",
-      "url": "https://github.com/codyrm2014/nuclear-option-goshawk-releases"
-    },
-    {
       "name": "source",
       "url": "https://github.com/codyrm2014/lah38-goshawk-source"
     }
@@ -21,17 +17,17 @@
     "codyrm2014"
   ],
   "githubOwner": "codyrm2014",
-  "githubRepoName": "nuclear-option-goshawk-releases",
+  "githubRepoName": "lah38-goshawk-source",
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
-      "fileName": "LAH-38-Goshawk_0.1.0.zip",
-      "version": "0.1.0",
+      "fileName": "LAH-38-Goshawk_0.1.1.zip",
+      "version": "0.1.1",
       "category": "release",
       "type": "addon",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/codyrm2014/nuclear-option-goshawk-releases/releases/download/v0.1.0/LAH-38-Goshawk_0.1.0.zip",
-      "hash": "sha256:d64f46f5494139b9dee4993a45d4e0338d97d8cd009359daf40a65df83aabe1e",
+      "downloadUrl": "https://github.com/codyrm2014/lah38-goshawk-source/releases/download/v0.1.1/LAH-38-Goshawk_0.1.1.zip",
+      "hash": "sha256:7a7655e87307fdd598c545895b88d6ea2845a194de043fd762db5b7d75e6eade",
       "extends": {
         "id": "com.nikkorap.blueprinter",
         "version": "2.1.2"
