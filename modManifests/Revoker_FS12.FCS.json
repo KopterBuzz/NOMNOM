@@ -24,6 +24,24 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "FS12-Revoker-FCS-1.8.8.zip",
+      "version": "1.8.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.8.8/FS12-Revoker-FCS-1.8.8.zip",
+      "hash": "sha256:be61df5159f6b4e062919f51d3e8169f187ffde9edd37a425f06c57d1259d30a"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.8.7.zip",
+      "version": "1.8.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.8.7/FS12-Revoker-FCS-1.8.7.zip",
+      "hash": "sha256:1a05a70c40b24de4c90c939ce2660a58daab24bad88488a10aff234aeb5a7978"
+    },
+    {
       "fileName": "FS12-Revoker-FCS-1.8.5.zip",
       "version": "1.8.5",
       "category": "release",
@@ -115,5 +133,5 @@
       "dependencies": []
     }
   ],
-  "downloadCount": 3205
+  "downloadCount": 3229
 }
