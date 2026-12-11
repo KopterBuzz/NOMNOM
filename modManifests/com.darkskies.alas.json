@@ -1,0 +1,37 @@
+{
+  "id": "com.darkskies.alas",
+  "displayName": "DarkSkies ALAS Pack",
+  "description": "Three Piledriver satellites. Skyscanner marks hostile units, Skyjammer jams aircraft radar (including friendlies), and Skybreaker shuts aircraft down and forces flight assist off inside its circle. Lock a target before launch, or dumb-fire and right-click a map point. Deploys at 150,000 ft or higher, within 2 km of the target.",
+  "tags": [
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/datfacesoldier95/DarkSkies-ALAS-Pack"
+    },
+    {
+      "name": "download",
+      "url": "https://github.com/datfacesoldier95/DarkSkies-ALAS-Pack/releases/latest"
+    }
+  ],
+  "authors": [
+    "DarkSkies"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "datfacesoldier95",
+  "githubRepoName": "DarkSkies-ALAS-Pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "DarkSkies-Alas-1.0.2.zip",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/datfacesoldier95/DarkSkies-ALAS-Pack/releases/download/v1.0.2/DarkSkies-Alas-1.0.2.zip",
+      "hash": "sha256:a8eb2977c421c0082fbfe7ba78d959ee52c54dc3d5e2919a04e9db8cae0736fc"
+    }
+  ]
+}
