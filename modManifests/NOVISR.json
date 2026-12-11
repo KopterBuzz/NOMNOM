@@ -27,6 +27,24 @@
   "releaseTagPrefix": "v",
   "artifacts": [
     {
+      "fileName": "NO-VISR-1.0.3.zip",
+      "version": "1.0.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Astervolans/NO-VISR/releases/download/v1.0.3/NO-VISR-1.0.3.zip",
+      "hash": "sha256:daaf95554729c10303388efc906d5aab8a1a066db9cfd2c40bb10299622c7bc3"
+    },
+    {
+      "fileName": "NO-VISR-1.0.2.zip",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Astervolans/NO-VISR/releases/download/v1.0.2/NO-VISR-1.0.2.zip",
+      "hash": "sha256:475fc23fe711a7f7039ff3e0902951109ddc3b629cab434bac7fcfde5f9b5a35"
+    },
+    {
       "fileName": "NO-VISR-0.2.42.zip",
       "version": "0.2.42",
       "category": "release",
@@ -35,5 +53,6 @@
       "downloadUrl": "https://github.com/Astervolans/NO-VISR/releases/download/v0.2.42/NO-VISR-0.2.42.zip",
       "hash": "sha256:d6eaea23d091965283601695dc08dd39269db7dab30eeef3fa2e047fa033cd0f"
     }
-  ]
+  ],
+  "downloadCount": 62
 }
