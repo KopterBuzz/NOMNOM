@@ -1,0 +1,52 @@
+{
+  "id": "jpt.groundunits",
+  "displayName": "Jp.T Ground Units Pack",
+  "description": "Adds 16 ground vehicles and two strategic structures for mission building in Nuclear Option, including AFV8 and LCV variants, air defense, artillery, radar and rocket platforms. Validated in single-player on Nuclear Option 0.34.6.",
+  "tags": [
+    "Ground Vehicles",
+    "Blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack"
+    },
+    {
+      "name": "release notes",
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/releases/tag/v0.1"
+    },
+    {
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/tree/39408ee370817fd9f8890b798aeccc5c535e2c06/runtime",
+      "name": "source"
+    },
+    {
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/blob/39408ee370817fd9f8890b798aeccc5c535e2c06/THIRD-PARTY-NOTICES.md",
+      "name": "credits"
+    }
+  ],
+  "authors": [
+    "jptecr2314"
+  ],
+  "githubOwner": "jptecr2314",
+  "githubRepoName": "Ground-Units-Pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1-NOMM.zip",
+      "version": "0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1/Jp.T-Ground-Units-Pack-0.1-NOMM.zip",
+      "hash": "sha256:8f0457346c8f605508dd6aedc19a96e36166bd44342b419d204f85f6a562ad44",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 0
+}
