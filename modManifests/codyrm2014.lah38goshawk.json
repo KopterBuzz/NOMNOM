@@ -1,0 +1,38 @@
+{
+  "id": "codyrm2014.lah38goshawk",
+  "displayName": "LAH-38 Goshawk",
+  "description": "A light attack helicopter for Nuclear Option. Built for the Boscali Defense Force as a smaller, faster counterpart to the vanilla SAH-46 Chicane: roughly half the mass, smaller rotor, less armour, far more agile. Vanilla munitions (20mm rotary cannon, AGR-18 Lynchpin, IRM-S1) and a custom cockpit with its own MFD status display.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "source",
+      "url": "https://github.com/codyrm2014/lah38-goshawk-source"
+    }
+  ],
+  "authors": [
+    "codyrm2014"
+  ],
+  "githubOwner": "codyrm2014",
+  "githubRepoName": "lah38-goshawk-source",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "LAH-38-Goshawk_0.1.1.zip",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/codyrm2014/lah38-goshawk-source/releases/download/v0.1.1/LAH-38-Goshawk_0.1.1.zip",
+      "hash": "sha256:7a7655e87307fdd598c545895b88d6ea2845a194de043fd762db5b7d75e6eade",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.2"
+      }
+    }
+  ],
+  "isAiAssisted": "True"
+}
