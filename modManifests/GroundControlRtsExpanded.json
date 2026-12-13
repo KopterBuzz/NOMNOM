@@ -34,7 +34,7 @@
       "dependencies": [
         {
           "id": "GroundControlRts",
-          "version": "1.0.0.4"
+          "version": "1.0.0.5"
         }
       ]
     },
@@ -115,5 +115,5 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 192
+  "downloadCount": 211
 }

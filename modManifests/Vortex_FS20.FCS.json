@@ -24,6 +24,25 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "FS20-Vortex-FCS-0.8.16.zip",
+      "version": "0.8.16",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.16/FS20-Vortex-FCS-0.8.16.zip",
+      "hash": "sha256:854f95802ffc9de6d878a52556781856b58191409515d9c00ae9bb313c024483",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
       "fileName": "FS20-Vortex-FCS-0.8.15.zip",
       "version": "0.8.15",
       "category": "release",
@@ -176,5 +195,5 @@
       ]
     }
   ],
-  "downloadCount": 1266
+  "downloadCount": 1390
 }

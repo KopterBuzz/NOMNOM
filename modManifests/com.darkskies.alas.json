@@ -25,6 +25,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "DarkSkies-Alas-1.0.4.zip",
+      "version": "1.0.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/datfacesoldier95/DarkSkies-ALAS-Pack/releases/download/v1.0.4/DarkSkies-Alas-1.0.4.zip",
+      "hash": "sha256:ec650965f02286cc5dceccdc539d24593e882ff250b126a85c7db3758915fc62"
+    },
+    {
       "fileName": "DarkSkies-Alas-1.0.2.zip",
       "version": "1.0.2",
       "category": "release",
@@ -34,5 +43,5 @@
       "hash": "sha256:a8eb2977c421c0082fbfe7ba78d959ee52c54dc3d5e2919a04e9db8cae0736fc"
     }
   ],
-  "downloadCount": 3
+  "downloadCount": 39
 }

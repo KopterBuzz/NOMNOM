@@ -22,6 +22,15 @@
   "artifacts": [
     {
       "fileName": "NuclearOptionVWS.dll",
+      "version": "1.3.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Aeriicatmeow/Nuclear-Option-Voice-Warning-System/releases/download/v1.3.6/NuclearOptionVWS.dll",
+      "hash": "sha256:18fb54d3c5d7657fa36a1d4e09f5b99807c880030a7d425e1a276caf64ec7c7d"
+    },
+    {
+      "fileName": "NuclearOptionVWS.dll",
       "version": "1.3.5",
       "category": "release",
       "type": "plugin",
@@ -174,6 +183,6 @@
       "hash": "sha256:a9931eab5c593e3d3f5676a16ddf54fd0b5e54e06f226fb7695d698602bad50a"
     }
   ],
-  "downloadCount": 57038,
+  "downloadCount": 57381,
   "isAiAssisted": "False"
 }
