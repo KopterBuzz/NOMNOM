@@ -1,7 +1,8 @@
 {
   "id": "NuclearOptionXDR",
   "displayName": "Nuclear Option XDR",
-  "description": "Native HDR rendering with original ACES grading and HDR-compatible UI.",
+  "description": "Native HDR rendering with original ACES grading and HDR-compatible UI. IMPORTANT: Back up NuclearOption_Data/boot.config, then set hdr-display-enabled=1 (replace any existing entry).
+",
   "tags": [
     "QoL",
     "Art"
