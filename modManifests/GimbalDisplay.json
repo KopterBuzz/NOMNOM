@@ -26,12 +26,13 @@
   "artifacts": [
     {
       "fileName": "NO-GimbalDisplay.zip",
-      "version": "0.0.1.12",
+      "version": "0.0.1.13",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/Astervolans/NO-GimbalDisplay/releases/download/v0.0.1.12/NO-GimbalDisplay.zip",
-      "hash": "sha256:344f264d7960319bc5afbb33e325a1f45802e1a3d1d176e9a53ebd1717794d66"
+      "downloadUrl": "https://github.com/Astervolans/NO-GimbalDisplay/releases/download/v0.0.1.13/NO-GimbalDisplay.zip",
+      "hash": "sha256:3c35928d93ecf7ff7a5a371b7dabb9296f8e4fcd63a6f8bf3fdda2a4803f4598"
     }
   ]
 }
+
