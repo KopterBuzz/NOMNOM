@@ -1,0 +1,32 @@
+{
+  "id": "NuclearOptionXDR",
+  "displayName": "Nuclear Option XDR",
+  "description": "Native HDR rendering with original ACES grading and HDR-compatible UI.",
+  "tags": [
+    "QoL",
+    "Art"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/IntergalacticCorgi/NuclearOptionXDR"
+    }
+  ],
+  "authors": [
+    "IntergalacticCorgi"
+  ],
+  "githubOwner": "IntergalacticCorgi",
+  "githubRepoName": "NuclearOptionXDR",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "NuclearOptionXDR-1.0.3.zip",
+      "version": "1.0.3",
+      "category": "Release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/IntergalacticCorgi/NuclearOptionXDR/releases/download/v1.0.3/NuclearOptionXDR-1.0.3.zip",
+      "hash": "sha256:ad15d5bbb23aabae1bd81190501532e5da1807e1836b20dee0412827eecde25e"
+    }
+  ]
+}
