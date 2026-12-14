@@ -1,0 +1,37 @@
+{
+  "id": "GimbalDisplay",
+  "displayName": "Gimbal Display",
+  "description": "Shows the current turret's real pointing envelope (mechanical gimbal limits and firing cones) as a HUD overlay at infinity and a compact 2D azimuth/elevation panel, including the union when several turrets are slaved together. Read-only and client-side.",
+  "tags": [
+    "mod",
+    "qol",
+    "hud",
+    "ui"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Astervolans/NO-GimbalDisplay"
+    }
+  ],
+  "authors": [
+    "Astervolans"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Astervolans",
+  "githubRepoName": "NO-GimbalDisplay",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "NO-GimbalDisplay.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NO-GimbalDisplay.zip",
+      "version": "0.0.1.12",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Astervolans/NO-GimbalDisplay/releases/download/v0.0.1.12/NO-GimbalDisplay.zip",
+      "hash": "sha256:344f264d7960319bc5afbb33e325a1f45802e1a3d1d176e9a53ebd1717794d66"
+    }
+  ]
+}
