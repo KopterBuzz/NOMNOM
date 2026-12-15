@@ -1,0 +1,33 @@
+{
+  "id": "NuclearOption.AdaptiveSim",
+  "displayName": "Nuclear Option Adaptive Simulation",
+  "description": "Reduces CPU physics and AI overhead during large battles by dynamically scaling unit simulation rates across 4 levels (Full, Reduced, Minimal, Sleeping) without altering combat or damage.",
+  "authors": [
+    "oguzdeler"
+  ],
+  "tags": [
+    "Optimisation",
+    "AI Assisted",
+    "Performance"
+  ],
+  "githubOwner": "oguzdeler",
+  "githubRepoName": "NuclearOption-AdaptiveSim",
+  "autoUpdateArtifacts": "True",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/oguzdeler/NuclearOption-AdaptiveSim"
+    }
+  ],
+  "artifacts": [
+    {
+      "type": "plugin",
+      "fileName": "NuclearOption.AdaptiveSim-v0.2.0.zip",
+      "downloadUrl": "https://github.com/oguzdeler/NuclearOption-AdaptiveSim/releases/download/v0.2.0/NuclearOption.AdaptiveSim-v0.2.0.zip",
+      "gameVersion": "0.34.6",
+      "version": "0.2.0",
+      "category": "Release",
+      "hash": "sha256:6730a14361acf80b6cc2765c3246b437ad4723837e3570edf360f07778158a0d"
+    }
+  ]
+}
