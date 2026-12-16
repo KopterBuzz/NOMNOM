@@ -1,0 +1,41 @@
+{
+  "id": "baanish-armory",
+  "displayName": "baanish-armory",
+  "description": "Experimental weapons: the Eyeball-XL scout missile for the Medusa, the AGK-4 Lance laser-guided anti-armor rocket, the SAAM-18 Karambit cruise missile interceptor, and the LRMC carriers, which fly missiles to a distant target and release them close in. Needs Blueprinter; every player in a lobby needs the mod.",
+  "tags": [
+    "mod",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/baanish-armory#readme"
+    }
+  ],
+  "authors": [
+    "baanish"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "baanish",
+  "githubRepoName": "baanish-armory",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "baanish-armory-v0.4.0-nomm.zip",
+      "version": "0.4.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.4.0/baanish-armory-v0.4.0-nomm.zip",
+      "hash": "sha256:56e4d258bedba3ecfe1d79f5788b353dd4f089fe1064944884c1405f95825d8b",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.0.1"
+        }
+      ]
+    }
+  ]
+}
