@@ -1,0 +1,35 @@
+{
+  "id": "BigMapZoomStandalone",
+  "displayName": "Big Map Zoom Control",
+  "description": "Multiplies mouse-wheel zoom speed on the full-screen tactical map (DynamicMap) with a configurable multiplier (default 3.0x, range 1.0x-200.0x). Useful for oversized custom maps.",
+  "tags": [
+    "QoL",
+    "UI",
+    "Map"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/oguzdeler/BigMapZoomStandalone"
+    }
+  ],
+  "authors": [
+    "oguzdeler"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "oguzdeler",
+  "githubRepoName": "BigMapZoomStandalone",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "BigMapZoomStandalone.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/oguzdeler/BigMapZoomStandalone/releases/download/v1.0.0/BigMapZoomStandalone.dll",
+      "hash": "sha256:e17cbc68c0f2bc509911f00ec1ce126138e59a3baf7269d542859b160ff3af57"
+    }
+  ]
+}
