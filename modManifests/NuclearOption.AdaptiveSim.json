@@ -1,15 +1,15 @@
 {
   "id": "NuclearOption.AdaptiveSim",
-  "displayName": "Nuclear Option Adaptive Simulation",
-  "description": "Reduces CPU physics and AI overhead during large battles by dynamically scaling unit simulation rates across 4 levels (Full, Reduced, Minimal, Sleeping) without altering combat or damage.",
+  "displayName": "Adaptive Simulation",
+  "description": "BepInEx 5 plugin that reduces CPU overhead in large battles via 4-level adaptive simulation for ground, sea, static units, and fallen pilots while leaving aircraft physics and controls untouched.",
   "authors": [
     "oguzdeler"
   ],
   "tags": [
     "Optimisation",
-    "AI Assisted",
     "Performance"
   ],
+  "isAiAssisted": "True",
   "githubOwner": "oguzdeler",
   "githubRepoName": "NuclearOption-AdaptiveSim",
   "autoUpdateArtifacts": "True",
@@ -22,12 +22,12 @@
   "artifacts": [
     {
       "type": "plugin",
-      "fileName": "NuclearOption.AdaptiveSim-v0.2.0.zip",
-      "downloadUrl": "https://github.com/oguzdeler/NuclearOption-AdaptiveSim/releases/download/v0.2.0/NuclearOption.AdaptiveSim-v0.2.0.zip",
+      "fileName": "NuclearOption.AdaptiveSim-v0.2.zip",
+      "downloadUrl": "https://github.com/oguzdeler/NuclearOption-AdaptiveSim/releases/download/v0.2/NuclearOption.AdaptiveSim-v0.2.zip",
       "gameVersion": "0.34.6",
-      "version": "0.2.0",
+      "version": "0.2",
       "category": "Release",
-      "hash": "sha256:33e1f2e638cf46e2aad381e8980ba239213fe82fef39d60ad6a993eb683bc934"
+      "hash": "sha256:e5a05fe5946e74291146cdf6efe9f8893dc81be381c287a1b779e8bebf04ef0b"
     }
   ]
 }
