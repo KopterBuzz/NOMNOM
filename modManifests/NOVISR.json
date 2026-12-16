@@ -28,6 +28,15 @@
   "artifacts": [
     {
       "fileName": "NOVISR.zip",
+      "version": "1.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Astervolans/NO-VISR/releases/download/v1.0.5/NOVISR.zip",
+      "hash": "sha256:183d9f7e56826d16c4fed6416b0b4398491c821ce88c64853e8d2df34173315b"
+    },
+    {
+      "fileName": "NOVISR.zip",
       "version": "1.0.4",
       "category": "release",
       "type": "plugin",
@@ -63,5 +72,5 @@
       "hash": "sha256:d6eaea23d091965283601695dc08dd39269db7dab30eeef3fa2e047fa033cd0f"
     }
   ],
-  "downloadCount": 163
+  "downloadCount": 238
 }
