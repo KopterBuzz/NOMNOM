@@ -24,6 +24,21 @@
   "artifacts": [
     {
       "fileName": "GearHotkeys.dll",
+      "version": "2.1.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/thexboxpc1/NO-gear-hotkeys/releases/download/v2.1.3/GearHotkeys.dll",
+      "hash": "sha256:ffb61ba1941ada956f07901cae29e0606672d63b70fc4adcabda8fbf1de4ff28",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "GearHotkeys.dll",
       "version": "2.0.0",
       "category": "release",
       "type": "plugin",
@@ -38,5 +53,5 @@
       ]
     }
   ],
-  "downloadCount": 98
+  "downloadCount": 100
 }
