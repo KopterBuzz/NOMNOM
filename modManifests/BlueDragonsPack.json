@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "BlueDragonsPack.dll",
+      "version": "0.20.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/BlueDragonMods/BlueDragonsPack/releases/download/v0.20.1/BlueDragonsPack.dll",
+      "hash": "sha256:3a674ad3b2df5381e9e6d0f1e47879b04876376542d27f7644a63b74464298bc"
+    },
+    {
+      "fileName": "BlueDragonsPack.dll",
       "version": "0.19.1",
       "category": "preRelease",
       "type": "plugin",
