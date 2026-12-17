@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "PTA_Optimisation.zip",
-      "version": "0.0.1",
+      "version": "1.0.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack/releases/download/v0.0.1/PTA_Optimisation.zip",
-      "hash": "sha256:518dabf09f4af66c3cd513283d15a4c0cee187501d9ca20bef2c0f7e01756c9e",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack/releases/download/v1.0.0/PTA_Optimisation.zip",
+      "hash": "sha256:60408668a67cec16da6de0dc620611b00a3ee14a6ab07def81cde64c90b423b8",
       "incompatibilities": [
         {
           "id": "Apul.NO_Optimisation",
