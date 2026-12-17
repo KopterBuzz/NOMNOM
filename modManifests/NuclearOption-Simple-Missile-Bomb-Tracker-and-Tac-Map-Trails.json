@@ -22,6 +22,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NuclearOption-Simple-Missile-Bomb-Tracker-and-Tac-Map-Trails-v1.0.2.zip",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34",
+      "downloadUrl": "https://github.com/HillMangYo/NuclearOption-_NuclearOption-Simple-Missile-Bomb-Tracker-and-Tac-Map-Trails/releases/download/1.0.2/NuclearOption-Simple-Missile-Bomb-Tracker-and-Tac-Map-Trails-v1.0.2.zip",
+      "hash": "sha256:3576fb516eb9a79ed418c95a636887ec3f4f167c605c86048d55802ab0a951a5"
+    },
+    {
       "fileName": "NuclearOption-Simple-Missile-Bomb-Tracker-and-Tac-Map-Trails-v1.0.1.zip",
       "version": "1.0.1",
       "category": "release",
@@ -41,6 +50,6 @@
       "dependencies": []
     }
   ],
-  "downloadCount": 1969,
+  "downloadCount": 1975,
   "isAiAssisted": "False"
 }

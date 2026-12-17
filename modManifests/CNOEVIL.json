@@ -27,6 +27,15 @@
   "artifacts": [
     {
       "fileName": "CNO-EVIL-NOMM.zip",
+      "version": "1.1.7.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/croezus/CNO-EVIL/releases/download/v1.1.7.1/CNO-EVIL-NOMM.zip",
+      "hash": "sha256:a26d999d60419aa02f6f231eeef43da2a52ceffc492243ce4ec14d03b2c6c1c9"
+    },
+    {
+      "fileName": "CNO-EVIL-NOMM.zip",
       "version": "1.1.7",
       "category": "release",
       "type": "plugin",
@@ -44,5 +53,5 @@
       "hash": "sha256:d3ee7cf5ad244ee6545df1d87ac2f3e410193c7dee660e575580c60b4b0230e8"
     }
   ],
-  "downloadCount": 407
+  "downloadCount": 440
 }
