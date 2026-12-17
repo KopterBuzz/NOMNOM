@@ -24,6 +24,15 @@
   "artifacts": [
     {
       "fileName": "BigMapZoomStandalone.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/oguzdeler/BigMapZoomStandalone/releases/download/v1.0.1/BigMapZoomStandalone.dll",
+      "hash": "sha256:3efb0b683f9f58871041e951dbcedd913f669ce17e524904107636e6c964d8c2"
+    },
+    {
+      "fileName": "BigMapZoomStandalone.dll",
       "version": "1.0.0",
       "category": "release",
       "type": "plugin",
