@@ -21,6 +21,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NoMapOverhaul-v0.7.3-nomm.zip",
+      "version": "0.7.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Map-Overhaul/releases/download/v0.7.3/NoMapOverhaul-v0.7.3-nomm.zip",
+      "hash": "sha256:6a9c817956baf48fe76a6bbdba7c10e7e9b3d1b3d25c64e42d7742fdda9c6085"
+    },
+    {
       "fileName": "NoMapOverhaul-v0.7.2-nomm.zip",
       "version": "0.7.2",
       "category": "release",
@@ -84,6 +93,6 @@
       "hash": "sha256:d7aba3f84cd835eaa5a84ff1e1fd4b068b32c4f5d6742051bdba99c7d57428e7"
     }
   ],
-  "downloadCount": 2264,
+  "downloadCount": 2284,
   "isAiAssisted": "False"
 }
