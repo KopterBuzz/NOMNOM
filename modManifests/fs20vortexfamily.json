@@ -34,7 +34,7 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.1.2"
+          "version": "2.2.0"
         }
       ]
     },
@@ -415,5 +415,5 @@
     }
   ],
   "releaseTagPrefix": "fs20-v",
-  "downloadCount": 12528
+  "downloadCount": 12602
 }
