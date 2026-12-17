@@ -20,6 +20,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "com.qwerty1423.NOAutopilot-6.1.2.7z",
+      "version": "6.1.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.33",
+      "downloadUrl": "https://github.com/qwerty1423/no-autopilot-mod/releases/download/v6.1.2/com.qwerty1423.NOAutopilot-6.1.2.7z",
+      "hash": "sha256:1750d7e0b55514743b41f1009f1dabd271c10987e6556512e01f5b9cd72ad33b",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
       "fileName": "com.qwerty1423.NOAutopilot-6.1.1.7z",
       "version": "6.1.1",
       "category": "release",
@@ -461,6 +476,6 @@
       "hash": "sha256:f526584e61ed46c25d10a0b46319f9e901fc5917d73dfcccc3aebb5ee0acaa5c"
     }
   ],
-  "downloadCount": 49579,
+  "downloadCount": 50074,
   "isAiAssisted": "False"
 }

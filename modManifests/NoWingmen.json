@@ -31,7 +31,7 @@
       "version": "2.2.5",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.0",
       "downloadUrl": "https://github.com/NiJeTi/NoWingmen/releases/download/v2.2.5/NoWingmen.dll",
       "hash": "sha256:1785d12134e3ac4640201cc71bcffdc12f9762dc5a652413e5bc6184468d5b67"
     },
@@ -54,5 +54,5 @@
       "hash": "sha256:6180d1c9e760b145d5570edca4fa6f06b45c87b7cb0244a0a69d17c6fbeb4301"
     }
   ],
-  "downloadCount": 2347
+  "downloadCount": 2392
 }

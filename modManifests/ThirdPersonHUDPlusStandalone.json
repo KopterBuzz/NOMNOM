@@ -23,6 +23,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NuclearOption-Third-Person-HUD-Standalone-v1.2.0.zip",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34",
+      "downloadUrl": "https://github.com/HillMangYo/NuclearOption-Third-Person-HUD-Standalone/releases/download/1.2.0/NuclearOption-Third-Person-HUD-Standalone-v1.2.0.zip",
+      "hash": "sha256:88cc1d6b0f6edcaf5b5dbfef2313bb5989ecf169cd9003b99a21091c3add71bb",
+      "incompatibilities": [
+        {
+          "id": "NO_Tactitools",
+          "version": "0.7.2"
+        }
+      ]
+    },
+    {
       "fileName": "NuclearOption-Third-Person-HUD-Standalone-v1.1.0.zip",
       "version": "1.1.0",
       "category": "release",
@@ -54,6 +69,6 @@
       ]
     }
   ],
-  "downloadCount": 3745,
+  "downloadCount": 3763,
   "isAiAssisted": "False"
 }

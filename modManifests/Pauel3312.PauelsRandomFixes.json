@@ -21,6 +21,15 @@
   "artifacts": [
     {
       "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
+      "version": "0.35.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/Pauel3312.PauelsRandomFixes.Bote.dll",
+      "hash": "sha256:abc29b36fd985a703fd66fa3b267465eeee5527174f8b551cd7d9bacc71feb51"
+    },
+    {
+      "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
       "version": "0.35.0.0",
       "category": "release",
       "type": "plugin",
@@ -119,6 +128,6 @@
       "hash": "sha256:141f8733266f619096b85699271f673c1afc0404d30912d3c25817f2c9b22756"
     }
   ],
-  "downloadCount": 3899,
+  "downloadCount": 3986,
   "isAiAssisted": "False"
 }
