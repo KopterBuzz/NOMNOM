@@ -1,0 +1,64 @@
+{
+  "id": "GroundControlFactions",
+  "displayName": "Ground Control Factions",
+  "description": "Up to ten factions in one match. Set the Factions slider (2 to 10) on Customize Mission or in the mission editor; Works on its own, and with Ground Control (RTS) (Recomended GC RTS for better AI).",
+  "tags": [
+    "Gameplay",
+    "Multiplayer"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/simonsimme/Ground-Control-Factions"
+    }
+  ],
+  "authors": [
+    "simonsimme"
+  ],
+  "isClientOrServer": "Both",
+  "imageUrl": "https://raw.githubusercontent.com/simonsimme/Ground-Control-Factions/75ae3bbe234417e2b664ec15548e4cdaa69af191/icon.png",
+  "imageHash": "50a6c1cc0c05e22a3459f809f3049dfbd6675716bd5661be2de9ea8c25c3a163",
+  "githubOwner": "simonsimme",
+  "githubRepoName": "Ground-Control-Factions",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "GroundControlFactions.zip",
+      "version": "1.0.0.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.7/GroundControlFactions.zip",
+      "hash": "sha256:ff878ee642315062c1efee3142707e30ebb31119686af06293bd9c8b7386642b"
+    },
+    {
+      "fileName": "GroundControlFactions.zip",
+      "version": "1.0.0.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.6/GroundControlFactions.zip",
+      "hash": "sha256:acb27504ccfcf3e9137621f862fbc8bc4a7bda6427363629037a7d0cf9ac049a"
+    },
+    {
+      "fileName": "GroundControlFactions.zip",
+      "version": "1.0.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.5/GroundControlFactions.zip",
+      "hash": "sha256:84b6773710912c16b372e26f5a8d70066da8b6d97a4dbfb577d2e1b8422ebf99"
+    },
+    {
+      "fileName": "GroundControlFactions.zip",
+      "version": "1.0.0.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.4/GroundControlFactions.zip",
+      "hash": "sha256:7c3c76ced3ce13ce8a2552ae81605226bf04a4df55cbaee82bd23a54c92b1648"
+    }
+  ],
+  "isAiAssisted": "False",
+  "downloadCount": 369
+}

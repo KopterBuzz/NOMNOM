@@ -1,0 +1,199 @@
+{
+  "id": "Vortex_FS20.FCS",
+  "displayName": "Better FBW for FS-20 Vortex",
+  "description": "Replaces the stock FS-20 Vortex's fly-by-wire with a modern flight control system, using the same control laws as my other FCS mods, plus F-35B-style STOVL control laws. CTOL: carefree handling and full authority control across the entire envelope, high resistance to departure on a damaged airframe, asymmetric loadout compensation and fuel balancing. STOVL: speed-lever throttle with a zero-ground-speed detent, translational rate command in the hover (released stick holds the spot and the height), limits based on the authority the jet has, lift-fan thrust vanes, and a weapon release guard for asymmetric loads. Multiplayer: the flight-model changes only apply when the host also runs the mod and has enabled it (HostAllowFcs / HostLockVariant); otherwise everyone flies the stock Vortex. Not compatible with the FS-20 Vortex Family mod, at least not yet. The optional dev plugin (separate release asset) exposes the tuning settings.",
+  "tags": [
+    "mod",
+    "QoL",
+    "aircraft",
+    "flight-control"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "duythinh2022-ui"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "duythinh2022-ui",
+  "githubRepoName": "Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "FS20-Vortex-FCS-0.8.16.zip",
+      "version": "0.8.16",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.16/FS20-Vortex-FCS-0.8.16.zip",
+      "hash": "sha256:854f95802ffc9de6d878a52556781856b58191409515d9c00ae9bb313c024483",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.8.15.zip",
+      "version": "0.8.15",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.15/FS20-Vortex-FCS-0.8.15.zip",
+      "hash": "sha256:7b25ffd1ec8e49279552653c2bd16d15f30ade0d89fab5304f67f5bfd370f4db",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.8.4.zip",
+      "version": "0.8.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.4/FS20-Vortex-FCS-0.8.4.zip",
+      "hash": "sha256:a172e9d6b24dadedc3ff8c822b1c9f979e89bc5b1b154a6c6611f540913f793a",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.8.2.zip",
+      "version": "0.8.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.2/FS20-Vortex-FCS-0.8.2.zip",
+      "hash": "sha256:5d9fb19e05bf02dcdacae2868b49a229d3a7547ddfc7cc4b2587f3d1cede12e5",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.8.1.zip",
+      "version": "0.8.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.8.1/FS20-Vortex-FCS-0.8.1.zip",
+      "hash": "sha256:f16f3479ae5b30d73a50246607fe53ebb82f705e7cd12390b5e948c00fe455e1",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.7.3.zip",
+      "version": "0.7.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.7.3/FS20-Vortex-FCS-0.7.3.zip",
+      "hash": "sha256:e5fc8a8669b93190fc0077105cfa08cd1cb27858954bf5adea7bb11dbcad7eff",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.6.11.zip",
+      "version": "0.6.11",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.6.11/FS20-Vortex-FCS-0.6.11.zip",
+      "hash": "sha256:02b2fe7373b1f5335abf0def81eb3f7f2bc4fff722057793262f8fe06b54092e",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.6.10.zip",
+      "version": "0.6.10",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.6.10/FS20-Vortex-FCS-0.6.10.zip",
+      "hash": "sha256:3243e3b8386c2e3c3a435508f8477861f003e58c8a280e3e2c5897a19a5bc0fc",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    },
+    {
+      "fileName": "FS20-Vortex-FCS-0.6.6.zip",
+      "version": "0.6.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-Flight-Controls-System-for-FS-20-Vortex-Nuclear-Option/releases/download/v0.6.6/FS20-Vortex-FCS-0.6.6.zip",
+      "hash": "sha256:d569f9109f78b5d3afc453d97dccb978bd514e1d197a0dd72806879ffcc2689b",
+      "incompatibilities": [
+        {
+          "id": "fs20vortexfamily",
+          "version": "0.7.1"
+        },
+        {
+          "id": "br.japensou.nuclearoption.vortexctol",
+          "version": "0.5.10"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 1795
+}

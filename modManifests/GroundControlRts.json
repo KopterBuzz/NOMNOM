@@ -24,6 +24,66 @@
   "artifacts": [
     {
       "fileName": "GroundControlRts.zip",
+      "version": "1.0.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.5/GroundControlRts.zip",
+      "hash": "sha256:1c2c3ddef5d292d3988d6c318dde63f0d54f6cb5f1d04e1b85e2165418c1e803",
+      "incompatibilities": [
+        {
+          "id": "NuclearOptionCommander",
+          "version": "0.1.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRts.zip",
+      "version": "1.0.0.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.4/GroundControlRts.zip",
+      "hash": "sha256:d0a0aa6d04085cdb797368a68838d37c73e96e9aba6c5c454b0b76f025b707cc",
+      "incompatibilities": [
+        {
+          "id": "NuclearOptionCommander",
+          "version": "0.1.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRts.zip",
+      "version": "1.0.0.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.3/GroundControlRts.zip",
+      "hash": "sha256:da98f899e2ee14bc67f73c340168bf88df9ff91c127c9d347ff0420c9cf19ce5",
+      "incompatibilities": [
+        {
+          "id": "NuclearOptionCommander",
+          "version": "0.1.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRts.zip",
+      "version": "1.0.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.2/GroundControlRts.zip",
+      "hash": "sha256:89c6117ddeb02c7276e79727b865530819f1bef6900d7a013eacf45c51b1c0a6",
+      "incompatibilities": [
+        {
+          "id": "NuclearOptionCommander",
+          "version": "0.1.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRts.zip",
       "version": "1.0.0.1",
       "category": "release",
       "type": "plugin",
@@ -53,5 +113,6 @@
       ]
     }
   ],
-  "downloadCount": 3516
+  "downloadCount": 10106,
+  "isAiAssisted": "False"
 }

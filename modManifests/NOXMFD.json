@@ -20,6 +20,60 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NOXMFD_0.88.0.zip",
+      "version": "0.88.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.88.0/NOXMFD_0.88.0.zip",
+      "hash": "sha256:e906a09a19356c81a031e7f3bb1a2717e9881fc2099d7a0deea25da88d62d30b"
+    },
+    {
+      "fileName": "NOXMFD_0.87.1.zip",
+      "version": "0.87.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.87.1/NOXMFD_0.87.1.zip",
+      "hash": "sha256:48c86515dbc22e924aefec6c36624d0271609db407a8fa883a9c460111a47e41"
+    },
+    {
+      "fileName": "NOXMFD_0.87.0.zip",
+      "version": "0.87.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.87.0/NOXMFD_0.87.0.zip",
+      "hash": "sha256:2cbc38b89af4a427482011b7a8645b57f347da231db1183fc3fd416e03f0cae2"
+    },
+    {
+      "fileName": "NOXMFD_0.86.0.zip",
+      "version": "0.86.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.86.0/NOXMFD_0.86.0.zip",
+      "hash": "sha256:f7eecde3937511e51183d87a7533022136d849bd94bb328108534ee03b2fefb7"
+    },
+    {
+      "fileName": "NOXMFD_0.85.0.zip",
+      "version": "0.85.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.85.0/NOXMFD_0.85.0.zip",
+      "hash": "sha256:41a1b192c78201296c8b3792cba75ec0eb6ff1ebaaf6c8a8dc0c4acfe62a5b01"
+    },
+    {
+      "fileName": "NOXMFD_0.84.0.zip",
+      "version": "0.84.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.84.0/NOXMFD_0.84.0.zip",
+      "hash": "sha256:f3011fb542571bbc20cdc37696d1aecc9252ce0813bd79a1ea9e28224443a896"
+    },
+    {
       "fileName": "NOXMFD_0.83.3.zip",
       "version": "0.83.3",
       "category": "release",
@@ -1291,5 +1345,6 @@
   ],
   "imageUrl": "https://raw.githubusercontent.com/roke77/NOXMFD/main/docs/images/icon.png",
   "imageHash": "c8cbf823cb5147537769080ef8753109bf1bac3515d17d1c70af68c336294de0",
-  "downloadCount": 9541
+  "downloadCount": 13183,
+  "isAiAssisted": "False"
 }

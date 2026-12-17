@@ -1,0 +1,137 @@
+{
+  "id": "Revoker_FS12.FCS",
+  "displayName": "Better FBW for FS-12 Revoker",
+  "description": "Replaces the stock FS-12 Revoker's fly-by-wire with a much better modern flight control system, using the same control laws as my F-22E and Ifrit FCS mods. The FCS allows carefree handling and full authority control across the entire envelop, even for easy post stall maneuvering. The FCS is also higly resistance to departure on damaged airframe, asymmetric loadout compensation, fuel balancing for asymmetric loadout. Multiplayer: the flight-model changes only apply when the host also runs the mod and has enabled it (HostAllowFcs / HostLockVariant); otherwise everyone flies the stock Revoker. The optional dev plugin (separate release asset) exposes the tuning settings.",
+  "tags": [
+    "mod",
+    "QoL",
+    "aircraft",
+    "flight-control"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "duythinh2022-ui"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "duythinh2022-ui",
+  "githubRepoName": "Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "FS12-Revoker-FCS-1.8.8.zip",
+      "version": "1.8.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.8.8/FS12-Revoker-FCS-1.8.8.zip",
+      "hash": "sha256:be61df5159f6b4e062919f51d3e8169f187ffde9edd37a425f06c57d1259d30a"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.8.7.zip",
+      "version": "1.8.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.8.7/FS12-Revoker-FCS-1.8.7.zip",
+      "hash": "sha256:1a05a70c40b24de4c90c939ce2660a58daab24bad88488a10aff234aeb5a7978"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.8.5.zip",
+      "version": "1.8.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.8.5/FS12-Revoker-FCS-1.8.5.zip",
+      "hash": "sha256:75f75991e4433ccb0e5902fc096978d61a43d0886b809fe79e5662af03dff718"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.6.0.zip",
+      "version": "1.6.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.6.0/FS12-Revoker-FCS-1.6.0.zip",
+      "hash": "sha256:f5f96cf3cf839a9f894b2311221d0006611d1727fbb9cbb3e12d7bfd705112fa"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.5.0.zip",
+      "version": "1.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.5.0/FS12-Revoker-FCS-1.5.0.zip",
+      "hash": "sha256:049987b496670b9dbfd70638812bc123ff0117e03a44052d5edbec7c33474e34"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.4.2.zip",
+      "version": "1.4.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.4.2/FS12-Revoker-FCS-1.4.2.zip",
+      "hash": "sha256:b13c85b28092802c95101df3003a0c8001da86bd0c2e3fdf02524b162608b734"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.4.1.zip",
+      "version": "1.4.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.4.1/FS12-Revoker-FCS-1.4.1.zip",
+      "hash": "sha256:cd6f2dfab80484c1334afbbc7f16c15cc0c7b3d9e53d3b43fa4ba037c64c9cc3"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.3.1.zip",
+      "version": "1.3.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.3.1/FS12-Revoker-FCS-1.3.1.zip",
+      "hash": "sha256:8596fd5e98ed21fe630a87d966fbf6f9a4bc7f3dc3dfa39b544306453eb8956c"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.2.0.zip",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.2.0/FS12-Revoker-FCS-1.2.0.zip",
+      "hash": "sha256:8e1af0f0df1bb72a7c1cf4adaaeae9560d4e494fceb90e410db3f1407c8a4428"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v1.0.0/FS12-Revoker-FCS-1.0.0.zip",
+      "hash": "sha256:2873d9e77bda1603a6fa6b79fc2aa9c2a4eee05356be3963d05eb0a05647ed91"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-0.8.3.zip",
+      "version": "0.8.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v0.8.3/FS12-Revoker-FCS-0.8.3.zip",
+      "hash": "sha256:3be7e91dc11381bb34d1ba3a56f0d4d8dfd7d1a298f707447d3544b2c0f9f545"
+    },
+    {
+      "fileName": "FS12-Revoker-FCS-0.8.2.zip",
+      "version": "0.8.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Better-FBW-for-FS-12-Revoker.-Advanced-Flight-Control-System-for-stock-Nuclear-Option-Revoker/releases/download/v0.8.2/FS12-Revoker-FCS-0.8.2.zip",
+      "hash": "sha256:24a51d600d831efe78f7192f317e979994f50c9e2bd416f060c76534a3bad34f",
+      "dependencies": []
+    }
+  ],
+  "downloadCount": 3882
+}

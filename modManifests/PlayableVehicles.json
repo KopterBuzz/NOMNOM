@@ -27,6 +27,87 @@
   "artifacts": [
     {
       "fileName": "PlayableVehicles.dll",
+      "version": "1.2.6",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.6/PlayableVehicles.dll",
+      "hash": "sha256:f4d4eb048f082b110ef3c3f5aadfaa9ef631c81bd7075e8a744010a3f7ef240d"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.5/PlayableVehicles.dll",
+      "hash": "sha256:f877e0a4bcff312a18ce3e564963deb8813fa2b08e89dd748c3f020e14136b5b"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.4/PlayableVehicles.dll",
+      "hash": "sha256:4031bc22a05a87e45d8c29f064add0e355452d1fd7012a4c112bfacad64b6482"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.3/PlayableVehicles.dll",
+      "hash": "sha256:4da0f8b462593cd03a05a92ec3a586b1b0538a77cd57519c3eaecf9099145f3e"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.2/PlayableVehicles.dll",
+      "hash": "sha256:f83f462452132a2097447e840143dd0c47ced07e02472c29d4ca418dd10cc4e4"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.1/PlayableVehicles.dll",
+      "hash": "sha256:90db1a4aa439368d5d1b723164ae2392fac3488ba2edbf491a3eab2ed3f8d3a6"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.2.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.0/PlayableVehicles.dll",
+      "hash": "sha256:9b5f8711f58b2c47ab5702ab3e4ba18a5e561c9a5a19a8188a64c4131c334364"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.1.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.1.2/PlayableVehicles.dll",
+      "hash": "sha256:ef411ea5c2d5401c3dbd035d9319a31f546d542b8e1bb0a43fcd974717448fae"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
+      "version": "1.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.1.1/PlayableVehicles.dll",
+      "hash": "sha256:dfe26d6a3898b867a041abd684f53027772dfc83dcd612573625ca998d6ea6f2"
+    },
+    {
+      "fileName": "PlayableVehicles.dll",
       "version": "1.1.0",
       "category": "release",
       "type": "plugin",
@@ -62,5 +143,6 @@
       "hash": "sha256:33d5363ba6f8329c9a809c900595c7c5e178e85e25fe615d9b6ca625e957cff4"
     }
   ],
-  "downloadCount": 1572
+  "downloadCount": 7912,
+  "isAiAssisted": "True"
 }

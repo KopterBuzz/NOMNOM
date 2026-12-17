@@ -1,0 +1,182 @@
+{
+  "id": "NOWT",
+  "displayName": "NOWT",
+  "description": "Mouse-aim flight, HUD and quality-of-life overhaul for Nuclear Option. MouseFlight: the plane flies to a mouse aim point, with free look, zoom, wheel throttle and manual stick override. UI: a replacement HUD with minimap, objective markers, kill feed, missile radar and flight data panels. Tweaks: multi-lock, hold to drop locks, Esc to go back in menus and map input fixes. All keys can be changed with ConfigurationManager (F1).",
+  "tags": [
+    "QoL",
+    "HUD",
+    "UI",
+    "Controls"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/DuckierMocha22/NOWT"
+    }
+  ],
+  "authors": [
+    "DuckierMocha22"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "DuckierMocha22",
+  "githubRepoName": "NOWT",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "v",
+  "artifacts": [
+    {
+      "fileName": "NOWT-0.33.1.zip",
+      "version": "0.33.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.33.1/NOWT-0.33.1.zip",
+      "hash": "sha256:11d75d53c9a78f948217e16dbc1276075c17dc9a52e343b6185bef36e4b0b992"
+    },
+    {
+      "fileName": "NOWT-0.33.0.zip",
+      "version": "0.33.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.33.0/NOWT-0.33.0.zip",
+      "hash": "sha256:1f25c7c159ae19c6f443919c6705f424031a8795df4b98ffa7d7495874234c80"
+    },
+    {
+      "fileName": "NOWT-0.32.0.zip",
+      "version": "0.32.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.32.0/NOWT-0.32.0.zip",
+      "hash": "sha256:2a788172f4d807d9ff00adadaae3930810df4e9e51b076d989f5bf492bd3f96e"
+    },
+    {
+      "fileName": "NOWT-0.31.0.zip",
+      "version": "0.31.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.31.0/NOWT-0.31.0.zip",
+      "hash": "sha256:bcdac0b65cf216de4476078538272a12a5cdb2f69a852e23012681e808229987"
+    },
+    {
+      "fileName": "NOWT-0.30.0.zip",
+      "version": "0.30.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.30.0/NOWT-0.30.0.zip",
+      "hash": "sha256:5f360e62c40da80afb19dcb716ae4a215a72302f24662b43938323fc2ed85fd4"
+    },
+    {
+      "fileName": "NOWT-0.29.1.zip",
+      "version": "0.29.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.29.1/NOWT-0.29.1.zip",
+      "hash": "sha256:d064a29295e3ab6bc9c7482fdac86d7b884c9082ce6c9a85c8e8041f63e7b7e1"
+    },
+    {
+      "fileName": "NOWT-0.29.0.zip",
+      "version": "0.29.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.29.0/NOWT-0.29.0.zip",
+      "hash": "sha256:d02a6c1ac661540d26a4be78d5534b08b63dc115b522430ecf45ac7043c8a037"
+    },
+    {
+      "fileName": "NOWT-0.28.0.zip",
+      "version": "0.28.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.28.0/NOWT-0.28.0.zip",
+      "hash": "sha256:b2f8061f4f20d935274c8ea3491ded25db1ef1a67da37e4ebd77908a7c83f60d"
+    },
+    {
+      "fileName": "NOWT-0.27.0.zip",
+      "version": "0.27.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.27.0/NOWT-0.27.0.zip",
+      "hash": "sha256:29c2b4385fa9c057dd4755e1d43fd28fe1671396cd181a48dbebd8cff89dc4a0"
+    },
+    {
+      "fileName": "NOWT-0.26.2.zip",
+      "version": "0.26.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.26.2/NOWT-0.26.2.zip",
+      "hash": "sha256:cdeb2fe188e8e19f73b1350fc6cc14a244ff8fe3cdf7246603e1b493756a96f1"
+    },
+    {
+      "fileName": "NOWT-0.26.1.zip",
+      "version": "0.26.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.26.1/NOWT-0.26.1.zip",
+      "hash": "sha256:e17e71a500819c07a4ea3c18da0074b58b56bad7690a1a61d7de3772dad51221"
+    },
+    {
+      "fileName": "NOWT-0.26.0.zip",
+      "version": "0.26.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.26.0/NOWT-0.26.0.zip",
+      "hash": "sha256:e9acb62f45260512ddd0cd84b3fe426cea6d20fa251487ce4584d78489ebbc7d"
+    },
+    {
+      "fileName": "NOWT-0.25.0.zip",
+      "version": "0.25.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.25.0/NOWT-0.25.0.zip",
+      "hash": "sha256:7d9fde2f3bab2838e7cb65524871ef4e028e5258fcf90e0c6cbd1d0cda1e545c"
+    },
+    {
+      "fileName": "NOWT-0.24.1.zip",
+      "version": "0.24.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.24.1/NOWT-0.24.1.zip",
+      "hash": "sha256:7aa0b9d84a1d2b4e444cc61ae936d8eb796370b7a21f1258854ad7cfccc8ca3b"
+    },
+    {
+      "fileName": "NOWT-0.24.0.zip",
+      "version": "0.24.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.24.0/NOWT-0.24.0.zip",
+      "hash": "sha256:9810f094f427388a4fe9c48504e6bed81076583ef6e7697577bd3b61f7b8c07d"
+    },
+    {
+      "fileName": "NOWT-0.23.0.zip",
+      "version": "0.23.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.23.0/NOWT-0.23.0.zip",
+      "hash": "sha256:12aef6e65d83592e449bd93bf020e079625dbfe33c83707b6684fd7bb42c3e45"
+    },
+    {
+      "fileName": "NOWT-0.22.1.zip",
+      "version": "0.22.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.22.1/NOWT-0.22.1.zip",
+      "hash": "sha256:63c75a5c5d66f857852ae517e85fe09b899c4b08c19dc0d9bb4e3e1c52332ae7"
+    }
+  ],
+  "downloadCount": 290
+}

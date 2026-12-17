@@ -21,6 +21,42 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NuclearOptionDetents-v0.8.0-nomm.zip",
+      "version": "0.8.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Throttle-Detents/releases/download/v0.8.0/NuclearOptionDetents-v0.8.0-nomm.zip",
+      "hash": "sha256:879c15f7014a46df5c401444cfb7f4d7ec2e12885810741faa2bee51e14b0769"
+    },
+    {
+      "fileName": "NuclearOptionDetents-v0.7.0-nomm.zip",
+      "version": "0.7.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Throttle-Detents/releases/download/v0.7.0/NuclearOptionDetents-v0.7.0-nomm.zip",
+      "hash": "sha256:0dacd8dfe0074088e57cff210aa3fb398d9849f75494589f646e7da5ede30eac"
+    },
+    {
+      "fileName": "NuclearOptionDetents-v0.6.0-nomm.zip",
+      "version": "0.6.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Throttle-Detents/releases/download/v0.6.0/NuclearOptionDetents-v0.6.0-nomm.zip",
+      "hash": "sha256:bca4020cb60b556402f287a7b70095b460217b2bea53094d6469d66b4903a2d0"
+    },
+    {
+      "fileName": "NuclearOptionDetents-v0.5.2-nomm.zip",
+      "version": "0.5.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Throttle-Detents/releases/download/v0.5.2/NuclearOptionDetents-v0.5.2-nomm.zip",
+      "hash": "sha256:eea41690a6bf7a3786858c6764382e4f6e9bca458fead239ffc153c8883a3246"
+    },
+    {
       "fileName": "NuclearOptionDetents-v0.5.1-nomm.zip",
       "version": "0.5.1",
       "category": "preRelease",
@@ -93,5 +129,6 @@
       "hash": "sha256:b57ff0cae168fccb1b6e927d4b9bc2681f244b70c5c6e40b28d6d01eb82d3011"
     }
   ],
-  "downloadCount": 656
+  "downloadCount": 1098,
+  "isAiAssisted": "False"
 }

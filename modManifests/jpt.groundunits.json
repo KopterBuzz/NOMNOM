@@ -1,0 +1,127 @@
+{
+  "id": "jpt.groundunits",
+  "displayName": "Jp.T Ground Units Pack",
+  "description": "Adds 16 ground vehicles and two strategic structures for mission building in Nuclear Option, including AFV8 and LCV variants, air defense, artillery, radar and rocket platforms. Validated in single-player on Nuclear Option 0.34.6.",
+  "tags": [
+    "Ground Vehicles",
+    "Blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack"
+    },
+    {
+      "name": "release notes",
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/releases/tag/v0.1"
+    },
+    {
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/tree/39408ee370817fd9f8890b798aeccc5c535e2c06/runtime",
+      "name": "source"
+    },
+    {
+      "url": "https://github.com/jptecr2314/Ground-Units-Pack/blob/39408ee370817fd9f8890b798aeccc5c535e2c06/THIRD-PARTY-NOTICES.md",
+      "name": "credits"
+    }
+  ],
+  "authors": [
+    "jptecr2314"
+  ],
+  "githubOwner": "jptecr2314",
+  "githubRepoName": "Ground-Units-Pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.5-NOMM.zip",
+      "version": "0.1.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.5/Jp.T-Ground-Units-Pack-0.1.5-NOMM.zip",
+      "hash": "sha256:ad0a62fc34cc780228a7410af08a5f6e701e8d39e64a4600bd65388060958dc0",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.4-NOMM.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.4/Jp.T-Ground-Units-Pack-0.1.4-NOMM.zip",
+      "hash": "sha256:27c732510bb692f16f86ba32120edc09302d291d627290270b4542b980b711c6",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.3-NOMM.zip",
+      "version": "0.1.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.3/Jp.T-Ground-Units-Pack-0.1.3-NOMM.zip",
+      "hash": "sha256:74f01187a3856973ccd12388357b86b1fd8424fb8d57a5b50b270f4bc62fca92",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.2-NOMM.zip",
+      "version": "0.1.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.2/Jp.T-Ground-Units-Pack-0.1.2-NOMM.zip",
+      "hash": "sha256:3d2d87a2cf0aac6d04cbf5abccc9bccac538cb31edcab3114eb8181731013f7a",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.1-NOMM.zip",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.1/Jp.T-Ground-Units-Pack-0.1.1-NOMM.zip",
+      "hash": "sha256:8cf76e89b6de9590306127f4c69c4552f2c38f35f68faa038b21633d9cef5582",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1-NOMM.zip",
+      "version": "0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1/Jp.T-Ground-Units-Pack-0.1-NOMM.zip",
+      "hash": "sha256:8f0457346c8f605508dd6aedc19a96e36166bd44342b419d204f85f6a562ad44",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 583
+}

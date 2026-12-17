@@ -1,0 +1,434 @@
+{
+  "id": "fs20vortexfamily",
+  "displayName": "FS 20 Vortex Family",
+  "description": "FS-20 A/B/C/T/NA family with integrated-delta VTOL T, Night Attack NA, variant-specific prices and ownership, revised A/C pitch assistance and a loadout-aware takeoff advisor. Experimental matching-install multiplayer requires host/client opt-in and identical builds; real two-installation flight acceptance remains pending. Version numbering resumes at 0.6.9: existing 6.0.7/6.x users must select/reinstall 0.6.9 once, then subsequent versions advance normally.",
+  "authors": [
+    "Jpgamer4045d"
+  ],
+  "tags": [
+    "Aircraft",
+    "Singleplayer",
+    "Multiplayer"
+  ],
+  "isClientOrServer": "Both",
+  "isAiAssisted": "True",
+  "githubOwner": "jptecr2314",
+  "githubRepoName": "FS-20-Vortex-Family",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "FS-20-Vortex-Family.zip",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/jptecr2314/FS-20-Vortex-Family"
+    }
+  ],
+  "artifacts": [
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.8.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.8.0/FS-20-Vortex-Family.zip",
+      "hash": "sha256:5fdc33bc272873c40e7d89f89462088bbcd32421528e2b72087dca130fede487",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7.9",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7.9/FS-20-Vortex-Family.zip",
+      "hash": "sha256:52d7981551b6f4ac3216a9f05f74401c6c37ea29e4544bc92676a221cd5b896a",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7.8",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7.8/FS-20-Vortex-Family.zip",
+      "hash": "sha256:0b13873e26c58678c0e07c2ecf71ca4f8bf0625afa53474edef2fad269538a28",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7.7",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7.7/FS-20-Vortex-Family.zip",
+      "hash": "sha256:2f6e3965f860dbd22787b5b549748d93ec9ca616edc506e7e0dd46c5ceef6dcb",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7.6",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7.6/FS-20-Vortex-Family.zip",
+      "hash": "sha256:6a334d9231b7af4b1399cb79655fd8369ab162d4c9f2d17aa644e288f6566af7",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7.5/FS-20-Vortex-Family.zip",
+      "hash": "sha256:25ee266f2c79ca489358156adab6d4c9f21fc89b26b7fb7172cec89418c0f12d",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.7",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.7/FS-20-Vortex-Family.zip",
+      "hash": "sha256:5476a1e2ba8edab67f715c8df55de95c3b86cf107e48d8cf5011993c73a7c4d2",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.9",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.9/FS-20-Vortex-Family.zip",
+      "hash": "sha256:6eb74c608f650dd67ce5cfb6895c6224ef4befe864f9f94fa7e428379604b870",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.8",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.8/FS-20-Vortex-Family.zip",
+      "hash": "sha256:90741d0e24b5d7db29af19d1487c51647542c3bbca3ac46c36e68f133c32fac6",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.7",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.7/FS-20-Vortex-Family.zip",
+      "hash": "sha256:05dcb5dba112ecd208d452e7e1a87ad1bffd364d3454317c6247f479ba4a7ffc",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.6",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.6/FS-20-Vortex-Family.zip",
+      "hash": "sha256:bc2075827c18fd77efa98483e93afef14e6cc955915883e87d9f241bc07f5d28",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.5/FS-20-Vortex-Family.zip",
+      "hash": "sha256:47ffdc631643748481212101c1ce1cff62e0ec0319ab5c343f3f0cd3761fd8a2",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.4/FS-20-Vortex-Family.zip",
+      "hash": "sha256:f1391f0483ecc686a1b1ef0bce86d1780b03bea112469825b73789bcdabb2a36",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.3/FS-20-Vortex-Family.zip",
+      "hash": "sha256:353f0762b5418ebec8882369305f93090e5e802473fbf61211d1873e03b918e4",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.2/FS-20-Vortex-Family.zip",
+      "hash": "sha256:fe7433575e8ec1481c8d84583df20a3fa8e82750aab05f7310ecc7c2855bd225",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6.1/FS-20-Vortex-Family.zip",
+      "hash": "sha256:1d2e8c9a8ad2a246dfdc815db26d6fb1970d8154e2aa2d4baead887583a196e4",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.6",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.6/FS-20-Vortex-Family.zip",
+      "hash": "sha256:8fa248c7393abc8fc79fa84e38e7149101ce8f0c104f81ddf5168fb20413669f",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.5.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.5.5/FS-20-Vortex-Family.zip",
+      "hash": "sha256:33ae24daac6b2485046ddd39e267cd81ecd0005b793c28eb4e490d261f79c662",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.5/FS-20-Vortex-Family.zip",
+      "hash": "sha256:d383c6d55e49ec24a48de30acb4ec7b7080ab1bb27f67d25d2012ec812a491b1",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.4/FS-20-Vortex-Family.zip",
+      "hash": "sha256:778d7b33b4c5b64a1c0602957d5a1400e49cc80962292c615d56066011e9adeb",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.3/FS-20-Vortex-Family.zip",
+      "hash": "sha256:4647366886dc3a368cb26a3a2ee020f582d2d553100e593c266f5868cc304e36",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.2/FS-20-Vortex-Family.zip",
+      "hash": "sha256:2053ba56ad710117251516582458434993261a8b7bcb0d0ccbf872693d6fdb13",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.1/FS-20-Vortex-Family.zip",
+      "hash": "sha256:6731da84d5de3a265345d132506278e76cab14dd54d0dfeb7a39bcc4b5147fdb",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.0/FS-20-Vortex-Family.zip",
+      "hash": "sha256:9e94feee4b1484b27b1884f59569330c6b5308280b3122bab3746f17ad070f08",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.1"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.6.9",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.1"
+        }
+      ],
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.6.9/FS-20-Vortex-Family.zip",
+      "hash": "sha256:ae74946aeb5670fdfbaede828d8fc5840906ae1364dcae0392e4f692deae027f"
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.6.8",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.1"
+        }
+      ],
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/v0.6.8/FS-20-Vortex-Family.zip",
+      "hash": "sha256:96fe813346e0528ad7472eedda9079132f05e15d1a71993aad493f9da83adc44"
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.5.10",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.1"
+        }
+      ],
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/v0.5.10/FS-20-Vortex-Family.zip",
+      "hash": "sha256:a51a0166c498626ec3440caf0c672d70c257d9dd710d07c3aa6cd23fd7beaef2"
+    }
+  ],
+  "releaseTagPrefix": "fs20-v",
+  "downloadCount": 12830
+}

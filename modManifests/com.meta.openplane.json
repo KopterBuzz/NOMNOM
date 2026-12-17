@@ -1,0 +1,88 @@
+{
+  "id": "com.meta.openplane",
+  "displayName": "OpenPlane",
+  "description": "Fly planes you converted from Flyout or built yourself with the OpenPlane app (.oplane files). Each plane is built on a stock airframe, with its own shape, flight model, colours, cockpit and weapon stations. Blueprinter add-on.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/metasprojects/OpenPlane"
+    }
+  ],
+  "authors": [
+    "Meta"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "metasprojects",
+  "githubRepoName": "OpenPlane",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "OpenPlane-nomm.zip",
+  "artifacts": [
+    {
+      "fileName": "OpenPlane-nomm.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.2.1/OpenPlane-nomm.zip",
+      "hash": "sha256:32d1b684289365e722abe04797d35a7329e94dd235f66a2a3aefc6777f69106f",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "OpenPlane-nomm.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.2.0/OpenPlane-nomm.zip",
+      "hash": "sha256:cf53a0852acdc27bbb26efc293c7d262a0b6da179dfbf6fab4c746a10480c028",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "OpenPlane-nomm.zip",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.1.1/OpenPlane-nomm.zip",
+      "hash": "sha256:f9b86a2a3ec9da65ff4751123d8e9c565954c23a557277997cf7797f2be65e4e",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "OpenPlane-nomm.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.1.0/OpenPlane-nomm.zip",
+      "hash": "sha256:ce9acfaaaa4e89a5d5367d8ed39dd18d108fe5c1ad735d9ae2db6662386498c4",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.1.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 664
+}

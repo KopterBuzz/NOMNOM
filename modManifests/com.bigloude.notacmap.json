@@ -1,7 +1,7 @@
 {
   "id": "com.bigloude.notacmap",
   "displayName": "NOTacMap",
-  "description": "Second-screen tactical map for HOTAS pilots. Install it, start the game, and the map opens in your browser by itself (or open http://127.0.0.1:8123/). Drag that tab to your second monitor. A plugin inside the game reads only what your client already knows and shows your position, tracked units, airbases, incoming-missile warnings, lock lines, your marked targets and your weapon's range. Works in multiplayer and sends nothing to the server. FILTER and DISPLAY (top right) change what is shown and the colors. Other settings (port, auto-open, update rate) are in BepInEx/config/com.bigloude.notacmap.cfg. Optional phone or tablet view on your home network, off by default: pick \"On another device\" when the map page asks.",
+  "description": "Second-screen tactical map, made for HOTAS pilots and anyone who wants more information on a second monitor, a tablet or a phone. Install it, start the game, and the map opens in your browser by itself (or open http://127.0.0.1:8123/). Drag that tab to your second monitor. A plugin inside the game reads only what your client already knows and shows your position, tracked units, airbases, incoming-missile warnings, lock lines, your marked targets and your weapon's range. Works in multiplayer and sends nothing to the server. FILTER and DISPLAY (top right) change what is shown and the colors. Other settings (port, auto-open, update rate) are in BepInEx/config/com.bigloude.notacmap.cfg. Optional phone or tablet view on your home network, off by default: pick \"On another device\" when the map page asks.",
   "tags": [
     "QoL",
     "Utility"
@@ -24,6 +24,24 @@
   "githubRepoName": "NOTacMap",
   "autoUpdateArtifacts": "True",
   "artifacts": [
+    {
+      "fileName": "com.bigloude.notacmap_v1.4.0.zip",
+      "version": "1.4.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.4.0/com.bigloude.notacmap_v1.4.0.zip",
+      "hash": "sha256:6beb7e00f2c0f0361751dd20f247dd4868f37e95c7061b50245a54b379b278f0"
+    },
+    {
+      "fileName": "com.bigloude.notacmap_v1.3.0.zip",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.3.0/com.bigloude.notacmap_v1.3.0.zip",
+      "hash": "sha256:4a657b14d3b2a7037cefbac93ef1020698d72988080770968b95c2e5acbe5ed1"
+    },
     {
       "fileName": "com.bigloude.notacmap_v1.2.4.zip",
       "version": "1.2.4",
@@ -97,7 +115,8 @@
       "category": "Release"
     }
   ],
-  "downloadCount": 606,
+  "downloadCount": 1529,
   "imageUrl": "https://raw.githubusercontent.com/Big-LouDE/NOTacMap/63b7a4b1dde6dca567f041b475d57cd90fcdfcc9/thunderstore/icon.png",
-  "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359"
+  "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359",
+  "isAiAssisted": "False"
 }

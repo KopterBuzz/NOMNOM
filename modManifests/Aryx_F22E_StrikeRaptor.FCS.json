@@ -23,6 +23,216 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "F22E-StrikeRaptor-FCS-5.7.6.zip",
+      "version": "5.7.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.7.6/F22E-StrikeRaptor-FCS-5.7.6.zip",
+      "hash": "sha256:6ea82001aac8c58d7eeceba91e5223c4f292363dc0df245ac117e1491575df66",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-5.6.2.zip",
+      "version": "5.6.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.6.2/F22E-StrikeRaptor-FCS-5.6.2.zip",
+      "hash": "sha256:d53bd9a5cf1529bdef2824280fa3eca44a0e84c0366278964aba72bcad86b7a3",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-5.6.0.zip",
+      "version": "5.6.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.6.0/F22E-StrikeRaptor-FCS-5.6.0.zip",
+      "hash": "sha256:d7e2f28900571469236ae9e1260a09f16282b908284b4c3d97eafb588ffdb1ad",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-5.5.2.zip",
+      "version": "5.5.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.5.2/F22E-StrikeRaptor-FCS-5.5.2.zip",
+      "hash": "sha256:ac0145a8fad7631dfe86eb0845c9acbd82e69bc86fd39714a155c6b439a333c0",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-5.2.0.zip",
+      "version": "5.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.2.0/F22E-StrikeRaptor-FCS-5.2.0.zip",
+      "hash": "sha256:9bf995c922644b4fe461ea2f219c1445be597592a0ac3a539216f7a778b2585b",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-5.1.1-Optional-Dev.zip",
+      "version": "5.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v5.1.1/F22E-StrikeRaptor-FCS-5.1.1-Optional-Dev.zip",
+      "hash": "sha256:9ea1ed5f25f76513bd2420ac341ed70b577e544d69b8e7e9dd059925cacb2085",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.7.1.zip",
+      "version": "4.7.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.7.1/F22E-StrikeRaptor-FCS-4.7.1.zip",
+      "hash": "sha256:88249d905622e8ce6dbb8b3d1a055b8902571bf978fa9ab44d13793992672725",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.7.0.zip",
+      "version": "4.7.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.7.0/F22E-StrikeRaptor-FCS-4.7.0.zip",
+      "hash": "sha256:b615e8d44411d70e1f79efa1997a40c3a599126ac7619ac2fa8e914fa71535c4",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.6.6.zip",
+      "version": "4.6.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.6.6/F22E-StrikeRaptor-FCS-4.6.6.zip",
+      "hash": "sha256:7a8b5b5deecdb8c11fccc59a447eca528a8c61688660124aaa93d416a03d3acc",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.5.1.zip",
+      "version": "4.5.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.5.1/F22E-StrikeRaptor-FCS-4.5.1.zip",
+      "hash": "sha256:68d0103885a09569bf0b502662c9e73ff1d939a551bfcee7949985cdda43860f",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.3.0.zip",
+      "version": "4.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.3.0/F22E-StrikeRaptor-FCS-4.3.0.zip",
+      "hash": "sha256:b89c09b8bd7172ae2f6910d1e21298e90216213e7e8e1b8ae78c007bd76252f8",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.2.0.zip",
+      "version": "4.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.2.0/F22E-StrikeRaptor-FCS-4.2.0.zip",
+      "hash": "sha256:9fa08fcfcc0b3445fa66f32ae9de60e83d405df62aa931b8953e4ca14510be2b",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-4.1.4.zip",
+      "version": "4.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v4.1.4/F22E-StrikeRaptor-FCS-4.1.4.zip",
+      "hash": "sha256:fd79d5e5e86d4361897005d1d55bf04929173a3f37e91e640bb7c8ec011f6343",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "fileName": "F22E-StrikeRaptor-FCS-3.2.1.zip",
+      "version": "3.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/duythinh2022-ui/Advanced-flight-controls-addon-for-Aryx-s-F-22E-mod-for-Nuclear-Option./releases/download/v3.2.1/F22E-StrikeRaptor-FCS-3.2.1.zip",
+      "hash": "sha256:df6e9ca1fd16c6a45f55645ca59242e33264aa7a2953a5ffd3ed478a160650de",
+      "dependencies": [
+        {
+          "id": "aryx.f22e",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
       "fileName": "F22E-StrikeRaptor-FCS-3.1.9.zip",
       "version": "3.1.9",
       "category": "release",
@@ -323,5 +533,6 @@
       ]
     }
   ],
-  "downloadCount": 7906
+  "downloadCount": 21566,
+  "isAiAssisted": "True"
 }

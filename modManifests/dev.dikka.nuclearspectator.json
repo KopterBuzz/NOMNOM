@@ -10,18 +10,18 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/dikkadev/nuclear-option-client-mods/tree/main/NuclearSpectator"
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearSpectator"
     },
     {
       "name": "source",
-      "url": "https://github.com/dikkadev/nuclear-option-client-mods"
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
     }
   ],
   "authors": [
     "dikkadev"
   ],
   "isClientOrServer": "Client",
-  "githubOwner": "dikkadev",
+  "githubOwner": "scramd",
   "githubRepoName": "nuclear-option-client-mods",
   "autoUpdateArtifacts": "True",
   "releaseTagPrefix": "NuclearSpectator-v",
@@ -29,6 +29,15 @@
   "imageUrl": "https://raw.githubusercontent.com/dikkadev/nuclear-option-client-mods/9c3876c1f7a1abb99361a9bcb1a58521f24e63e4/NuclearSpectator/docs/assets/icon.png",
   "imageHash": "55555f391977a6ee8853716b40106e6cd5612fe5854ea4661283911657607418",
   "artifacts": [
+    {
+      "fileName": "NuclearSpectator.zip",
+      "version": "0.1.14",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearSpectator-v0.1.14/NuclearSpectator.zip",
+      "hash": "sha256:ff026f1b275578f55e3bcc554d0906c96815f598dc4453ab4f9accc207aa8422"
+    },
     {
       "fileName": "NuclearSpectator.zip",
       "version": "0.1.13",
@@ -48,5 +57,6 @@
       "hash": "sha256:dab3172dbddbeb698e206a336739adf67c04e551d4d05e798b524252fd712314"
     }
   ],
-  "downloadCount": 23
+  "isAiAssisted": "True",
+  "downloadCount": 318
 }

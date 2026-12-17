@@ -1,0 +1,131 @@
+{
+  "id": "HeritagePairs",
+  "displayName": "Heritage Pairs",
+  "description": "Eight new flyable aircraft: four pairs of a historical aircraft and its rebuild with the game's 2080s technology (B-25H Mitchell and GA-25X, Hawker Nimrod Mk I and FD-32 Nimrod, B-17G Flying Fortress and MSB-17, A6M2 Zero Model 21 and LF-40 Zero). Own models, cockpits with working instruments and screens, flight and damage models, BDF and PALA liveries, stock weapons plus a few period guns. Needs Blueprinter; every player in a lobby and the host are expected to need the mod (multiplayer untested). Made with AI assistance (see the README).",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "riseofthewolfremake-lgtm"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "riseofthewolfremake-lgtm",
+  "githubRepoName": "HeritagePairs-NuclearOption",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "HeritagePairs_1.9.17.zip",
+      "version": "1.9.17",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.17/HeritagePairs_1.9.17.zip",
+      "hash": "sha256:96764db4b79d13a4863b54899fd8a529db138c4946172da7405b014d46f0329d",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.16.zip",
+      "version": "1.9.16",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.16/HeritagePairs_1.9.16.zip",
+      "hash": "sha256:f07bb10dbd96bd809aa25ed12d8d476fb77f256ace900e15ae9fa21bad3607df",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.15.zip",
+      "version": "1.9.15",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.15/HeritagePairs_1.9.15.zip",
+      "hash": "sha256:dc550e51cb32a4c86f3d6d32ccf7304dd1e51d8ef45d7a5b240bc3aba855b0c7",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.14.zip",
+      "version": "1.9.14",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.14/HeritagePairs_1.9.14.zip",
+      "hash": "sha256:6a10bcbb4df8dbd4ca59c9a6ab8b060cb02a92b53e51f80a5b000938b314ae04",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.13.zip",
+      "version": "1.9.13",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.13/HeritagePairs_1.9.13.zip",
+      "hash": "sha256:f99437b7b380fd0d361d5c6e4780a12da398ba3e53b990ab5fc5a7982534e8e0",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.12.zip",
+      "version": "1.9.12",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.12/HeritagePairs_1.9.12.zip",
+      "hash": "sha256:98a9a101569b80c6f9a1b988ad6554769b1ac898cc2224ab6fea3b29389921d4",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.11.zip",
+      "version": "1.9.11",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.11/HeritagePairs_1.9.11.zip",
+      "hash": "sha256:ff1a332df7deee467f1ebee9346dd9ffc272c495e04efa4491e6abe7b391b064",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    },
+    {
+      "fileName": "HeritagePairs_1.9.10.zip",
+      "version": "1.9.10",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.10/HeritagePairs_1.9.10.zip",
+      "hash": "sha256:1eda2cab98f8ea4d1ec9d58eb0ba6799b3d07bb0f8bd78bdba3fd93094fde8be",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      }
+    }
+  ],
+  "downloadCount": 7369
+}
