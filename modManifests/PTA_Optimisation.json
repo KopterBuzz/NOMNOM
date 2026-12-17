@@ -1,0 +1,44 @@
+{
+  "id": "PTA_Optimisation",
+  "displayName": "PTA Optimisation and Fixes Pack",
+  "description": "NO Optimisation by Appulcake brought up to game 0.35, with SoundLimit built in. Client and server.",
+  "tags": [
+    "mod",
+    "Performance",
+    "Optimisation",
+    "Optimization",
+    "Audio"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack"
+    }
+  ],
+  "authors": [
+    "TomosBombos",
+    "Appulcake"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Tomosnuclearbombos",
+  "githubRepoName": "pta-optimisation-and-fixes-pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "PTA_Optimisation.zip",
+      "version": "0.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack/releases/download/v0.0.1/PTA_Optimisation.zip",
+      "hash": "sha256:518dabf09f4af66c3cd513283d15a4c0cee187501d9ca20bef2c0f7e01756c9e",
+      "incompatibilities": [
+        {
+          "id": "Apul.NO_Optimisation",
+          "version": "0.34.2.3"
+        }
+      ]
+    }
+  ]
+}
