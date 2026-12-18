@@ -27,7 +27,7 @@
       "version": "1.2.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.1",
+      "gameVersion": "0.35.0",
       "downloadUrl": "https://github.com/ghost225/NOnaval_power/releases/download/v1.2.0/NavalPower.dll",
       "hash": "sha256:43850503b25c98006843e5b6b55c97198ce158e86fd72f0c8c1c48b0fcc5402c",
       "incompatibilities": [
@@ -233,6 +233,6 @@
       ]
     }
   ],
-  "downloadCount": 2466,
+  "downloadCount": 2546,
   "isAiAssisted": "False"
 }
