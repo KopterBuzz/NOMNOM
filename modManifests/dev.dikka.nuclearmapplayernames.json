@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearMapPlayerNames.zip",
+      "version": "0.2.9",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMapPlayerNames-v0.2.9/NuclearMapPlayerNames.zip",
+      "hash": "sha256:f185cf6440e6e318adc8900bf8e0720b0cf42e15cf8069e43b1269b1b8dc2f52"
+    },
+    {
+      "fileName": "NuclearMapPlayerNames.zip",
       "version": "0.2.8",
       "category": "release",
       "type": "plugin",
@@ -94,5 +103,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 911
+  "downloadCount": 915
 }

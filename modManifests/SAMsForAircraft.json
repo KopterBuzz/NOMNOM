@@ -21,6 +21,25 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "SAMs.for.aircraft_0.3.3.dll",
+      "version": "0.3.3",
+      "category": "release",
+      "type": "addOn",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/EMTmastash/SAMs-for-aircraft/releases/download/0.3.3/SAMs.for.aircraft_0.3.3.dll",
+      "hash": "sha256:12be10cad14619afb81598ba5adca1d96c71d72afcd2f24adf1146d6fc243bab",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
       "fileName": "SAMs.for.aircraft_0.3.2.dll",
       "version": "0.3.2",
       "category": "release",
@@ -154,6 +173,6 @@
       ]
     }
   ],
-  "downloadCount": 2011,
+  "downloadCount": 2015,
   "isAiAssisted": "False"
 }

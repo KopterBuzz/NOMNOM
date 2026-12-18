@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearSpectator.zip",
+      "version": "0.1.16",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearSpectator-v0.1.16/NuclearSpectator.zip",
+      "hash": "sha256:4ff63dbccacff2ff9452d846b1ef78a4ea2e82b5f6551f4a252298ca8f7fa8a4"
+    },
+    {
+      "fileName": "NuclearSpectator.zip",
       "version": "0.1.14",
       "category": "release",
       "type": "plugin",
@@ -58,5 +67,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 325
+  "downloadCount": 327
 }

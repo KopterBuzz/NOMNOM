@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearDelivery.zip",
+      "version": "0.1.9",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearDelivery-v0.1.9/NuclearDelivery.zip",
+      "hash": "sha256:bd0be42a87adb753493a69c18e872eba25e97f34cd2fd2dc0190b2bf0ec86b2d"
+    },
+    {
+      "fileName": "NuclearDelivery.zip",
       "version": "0.1.8",
       "category": "release",
       "type": "plugin",
@@ -84,6 +93,6 @@
       "hash": "sha256:7735bd4cda0cd26193a39b7e7bef67eb83ab4eaedec36eef452a56f640bdbd16"
     }
   ],
-  "downloadCount": 1025,
+  "downloadCount": 1029,
   "isAiAssisted": "True"
 }

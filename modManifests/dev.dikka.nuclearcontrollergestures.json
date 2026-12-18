@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearControllerGestures.zip",
+      "version": "0.2.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearControllerGestures-v0.2.3/NuclearControllerGestures.zip",
+      "hash": "sha256:c3ef0bb5c66ecd84956f58dea17cf645e801c7ec2a45242828f6597a6f321efe"
+    },
+    {
+      "fileName": "NuclearControllerGestures.zip",
       "version": "0.2.2",
       "category": "release",
       "type": "plugin",
@@ -83,6 +92,6 @@
       "hash": "sha256:1f572f62540d4cc7da88bf4555930330cc2540c323c64368f1fb53f29fa2a285"
     }
   ],
-  "downloadCount": 230,
+  "downloadCount": 234,
   "isAiAssisted": "True"
 }

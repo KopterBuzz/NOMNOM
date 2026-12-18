@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearUnits.zip",
+      "version": "1.2.10",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearUnits-v1.2.10/NuclearUnits.zip",
+      "hash": "sha256:0aa5eaa2f8c8ac76e8b33ce5ddc6cf5a3ee137c432f9d46d14b990f17fb9274e"
+    },
+    {
+      "fileName": "NuclearUnits.zip",
       "version": "1.2.8",
       "category": "release",
       "type": "plugin",
@@ -84,5 +93,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 484
+  "downloadCount": 487
 }
