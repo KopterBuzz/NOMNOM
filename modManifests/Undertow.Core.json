@@ -28,16 +28,16 @@
   "artifacts": [
     {
       "fileName": "Undertow.zip",
-      "version": "0.0.58.0",
+      "version": "0.0.59.0",
       "category": "preRelease",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.58.0/Undertow.zip",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.59.0/Undertow.zip",
       "hash": "sha256:2db40ac71b7dcc899315fc210f9b2e2791fb836f3e5864de696738f8c0eb8f1c",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "0.0.59.0"
         }
       ]
     }
