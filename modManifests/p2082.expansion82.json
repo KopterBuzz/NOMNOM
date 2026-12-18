@@ -25,6 +25,15 @@
   "artifacts": [
     {
       "fileName": "p2082.expansion82.dll",
+      "version": "1.0.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.3/p2082.expansion82.dll",
+      "hash": "sha256:2e78b8013db0c17b9d23b0bff4e340994fda1291ccd1150bed373f2b924ec05c"
+    },
+    {
+      "fileName": "p2082.expansion82.dll",
       "version": "1.0.2",
       "category": "release",
       "type": "plugin",
@@ -52,5 +61,5 @@
     }
   ],
   "isAiAssisted": "False",
-  "downloadCount": 9810
+  "downloadCount": 9942
 }
