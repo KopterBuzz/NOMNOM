@@ -28,7 +28,7 @@
       "version": "2.1.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35",
       "downloadUrl": "https://github.com/muhimin01/no-rita-rvws/releases/download/2.1.0/RITA_RVWS_2.1.0.zip",
       "hash": "sha256:7a5ed7c0f350e529db4c2b81460847a4cf9ee776f57e7b945f14e27d3486ec26",
       "incompatibilities": [
@@ -80,7 +80,7 @@
       ]
     }
   ],
-  "downloadCount": 3822,
+  "downloadCount": 3840,
   "isClientOrServer": "Client",
   "imageUrl": "https://raw.githubusercontent.com/muhimin01/no-rita-rvws/refs/heads/main/RITA_icon.webp",
   "imageHash": "8856b86dd147008bf6589ceee72bcb092c64e61db742d6a1b671ecdd7d0ef2eb",
