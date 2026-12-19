@@ -22,6 +22,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Icarus-v0.6.2-nomm.zip",
+      "version": "0.6.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.6.2/Icarus-v0.6.2-nomm.zip",
+      "hash": "sha256:2849db5838c91343b1140f7f57e0deac1503cdcdfc491002e6798b91a17e80c1",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
       "fileName": "Icarus-v0.6.1-nomm.zip",
       "version": "0.6.1",
       "category": "preRelease",
@@ -187,6 +202,6 @@
       ]
     }
   ],
-  "downloadCount": 22265,
+  "downloadCount": 22531,
   "isAiAssisted": "False"
 }
