@@ -1,7 +1,7 @@
 {
   "id": "ShortFinal",
   "displayName": "Short Final - ILS Landing HUD",
-  "description": "Adds an ILS-style landing HUD for any friendly airfield, including VTOL pads and short strips. Client-side and guidance only: it does not fly the aircraft.",
+  "description": "Adds an ILS-style landing HUD for any friendly airfield, including VTOL pads and short strips. Client-side and guidance only: it does not fly the aircraft. Controls: F6 next airfield, Shift+F6 previous, F7 next runway or pad, F10 off.",
   "tags": [
     "mod",
     "QoL",
@@ -26,12 +26,12 @@
   "artifacts": [
     {
       "fileName": "ShortFinal.dll",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/RAGessler/ShortFinal/releases/download/v1.0.0/ShortFinal.dll",
-      "hash": "sha256:32affba2bcf1775c105bd934a554dc0f6049042a66d061b15e73e69dc8185eac"
+      "downloadUrl": "https://github.com/RAGessler/ShortFinal/releases/download/v1.0.1/ShortFinal.dll",
+      "hash": "sha256:f07e00e22a83738cc10febb21ad5cb294d6bf01126e7150898c930eb1fe04949"
     }
   ]
 }
