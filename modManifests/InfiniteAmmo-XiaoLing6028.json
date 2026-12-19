@@ -1,0 +1,36 @@
+{
+  "id": "InfiniteAmmo-XiaoLing6028",
+  "displayName": "Infinite Ammo (XiaoLing6028 fork)",
+  "description": "Rearms ALL weapon stations (including linked guns and AI-gunner stations) and ALL countermeasure dispensers when empty, restores dropped cargo, keeps the ECM capacitor at 100%, and refuels at low fuel. Per-ammo-type reload timers with an optional on-screen countdown. SINGLEPLAYER ONLY - rearm/refuel writes are server-authoritative and ignored on real multiplayer servers. Fork of cosistra's BepInEx port, updated for Nuclear Option 0.35.",
+  "tags": [
+    "cheat",
+    "singleplayer",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/XiaoLing6028/nuclear-option-infinite-ammo"
+    }
+  ],
+  "authors": [
+    "cosistra",
+    "XiaoLing6028",
+    "DaBlackPantha"
+  ],
+  "githubOwner": "XiaoLing6028",
+  "githubRepoName": "nuclear-option-infinite-ammo",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "NuclearOption-InfiniteAmmo.dll",
+      "version": "1.5.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/XiaoLing6028/nuclear-option-infinite-ammo/releases/download/v1.5.1/NuclearOption-InfiniteAmmo.dll",
+      "hash": "sha256:5e70f0f0448b1f74b18424f4cc3ee940702af751612d978d664aa8bbe1cf58f7"
+    }
+  ],
+  "isAiAssisted": "True"
+}
