@@ -24,6 +24,21 @@
   "artifacts": [
     {
       "fileName": "NavalPower.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/ghost225/NOnaval_power/releases/download/v1.2.0/NavalPower.dll",
+      "hash": "sha256:43850503b25c98006843e5b6b55c97198ce158e86fd72f0c8c1c48b0fcc5402c",
+      "incompatibilities": [
+        {
+          "id": "com.resolute.command",
+          "version": "0.1.8"
+        }
+      ]
+    },
+    {
+      "fileName": "NavalPower.dll",
       "version": "1.1.0",
       "category": "release",
       "type": "plugin",
@@ -218,6 +233,6 @@
       ]
     }
   ],
-  "downloadCount": 2408,
+  "downloadCount": 2749,
   "isAiAssisted": "False"
 }

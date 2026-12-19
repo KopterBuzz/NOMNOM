@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearDeathBlackout.zip",
+      "version": "0.2.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearDeathBlackout-v0.2.8/NuclearDeathBlackout.zip",
+      "hash": "sha256:a8ad69025db4439739252d6c5f50129862e408402650c4c8504809240a442bc8"
+    },
+    {
+      "fileName": "NuclearDeathBlackout.zip",
       "version": "0.2.7",
       "category": "release",
       "type": "plugin",
@@ -84,6 +93,6 @@
       "hash": "sha256:e6ae546f635beb2e37b8b2fc6e193689eb39cb13c46d8a1861f6e6ed0cd637bd"
     }
   ],
-  "downloadCount": 2801,
+  "downloadCount": 3190,
   "isAiAssisted": "True"
 }

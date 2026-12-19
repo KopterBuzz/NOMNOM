@@ -22,6 +22,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "KaceyTronic-RWR-1.6.0.dll",
+      "version": "1.6.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/KcTries/KaceyTronic-RWR/releases/download/v1.6.0/KaceyTronic-RWR-1.6.0.dll",
+      "hash": "sha256:681c71829668e42557d6fa46c8cbea3bf46254c34eb5b2051e755b9beeaf2774"
+    },
+    {
       "fileName": "KaceyTronic-RWR-1.5.0.dll",
       "version": "1.5.0",
       "category": "release",
@@ -58,6 +67,6 @@
       "hash": "sha256:571ad2daa961de9cdd9c56df23a983369ed06423452306433c410ddb331e8b50"
     }
   ],
-  "downloadCount": 12650,
+  "downloadCount": 14609,
   "isAiAssisted": "False"
 }

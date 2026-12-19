@@ -21,6 +21,15 @@
   "artifacts": [
     {
       "fileName": "NOCV.zip",
+      "version": "0.35.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.35.0.0/NOCV.zip",
+      "hash": "sha256:3a1901967ae96adb0291279363566cd8bcdaf4e4fc808a63eedac13c52ba9e88"
+    },
+    {
+      "fileName": "NOCV.zip",
       "version": "0.34.6.1",
       "category": "release",
       "type": "plugin",
@@ -173,6 +182,6 @@
       "hash": "sha256:0d65fdb6fb55601346750c0e9251bcd14e52a631bf4fa540aba835d781401d74"
     }
   ],
-  "downloadCount": 2513,
+  "downloadCount": 2679,
   "isAiAssisted": "False"
 }

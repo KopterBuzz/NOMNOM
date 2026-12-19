@@ -30,6 +30,21 @@
   "artifacts": [
     {
       "fileName": "NuclearOptionBuilder.zip",
+      "version": "1.1.12",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/cdavenport1/BuildingPlacement/releases/download/v1.1.12/NuclearOptionBuilder.zip",
+      "hash": "sha256:2fcfba1e4dfa8dcf8463ebf7213a73533cc92e4a64c4e4551aa6e9bbb3501044",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NuclearOptionBuilder.zip",
       "version": "1.1.8",
       "category": "release",
       "type": "plugin",
@@ -59,6 +74,6 @@
       ]
     }
   ],
-  "downloadCount": 1488,
-  "isAiAssisted": "False"
+  "downloadCount": 1732,
+  "isAiAssisted": "True"
 }

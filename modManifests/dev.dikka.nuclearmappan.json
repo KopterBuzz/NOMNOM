@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearMapPan.zip",
+      "version": "0.1.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMapPan-v0.1.2/NuclearMapPan.zip",
+      "hash": "sha256:7cb2278c82eb3ca196a2f156e8bc80da62858290647c87dcca208c0a885b2006"
+    },
+    {
+      "fileName": "NuclearMapPan.zip",
       "version": "0.1.1",
       "category": "release",
       "type": "plugin",
@@ -39,5 +48,5 @@
       "hash": "sha256:57ed0c2c3a0577d437f3de4cebc859ed4d81f856e5c49935037e780d2b103d98"
     }
   ],
-  "downloadCount": 148
+  "downloadCount": 198
 }

@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx.Naval.Expansion.1.0.5.dll",
+      "version": "1.0.5",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-Naval-Expansion/releases/download/1.0.5/Aryx.Naval.Expansion.1.0.5.dll",
+      "hash": "sha256:9138bfd3c16047a283661e6773d86d568c2ae3e0ffb1d0ae0b4d12f32ba6cf73",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.19"
+      }
+    },
+    {
       "fileName": "Aryx.Naval.Expansion_1.0.4.dll",
       "version": "1.0.4",
       "category": "release",
@@ -78,6 +91,6 @@
       }
     }
   ],
-  "downloadCount": 45916,
+  "downloadCount": 48270,
   "isAiAssisted": "False"
 }

@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearMapTrails.zip",
+      "version": "0.1.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMapTrails-v0.1.7/NuclearMapTrails.zip",
+      "hash": "sha256:50eb89e969cf61fbe6221eeac321f2dc2cdcc3143b7d91677ea648395bbe4d31"
+    },
+    {
+      "fileName": "NuclearMapTrails.zip",
       "version": "0.1.6",
       "category": "release",
       "type": "plugin",
@@ -93,5 +102,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 517
+  "downloadCount": 623
 }

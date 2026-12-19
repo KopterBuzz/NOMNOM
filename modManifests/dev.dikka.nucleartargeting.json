@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearTargeting.zip",
+      "version": "0.2.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearTargeting-v0.2.8/NuclearTargeting.zip",
+      "hash": "sha256:0cc3b642e851829f8f30ab773241803e7bec4c271dfc232ec929e01945e9f00a"
+    },
+    {
+      "fileName": "NuclearTargeting.zip",
       "version": "0.2.6",
       "category": "release",
       "type": "plugin",
@@ -84,5 +93,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 367
+  "downloadCount": 418
 }

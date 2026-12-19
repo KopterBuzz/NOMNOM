@@ -21,6 +21,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NoMissileIndicators-v0.2.1-nomm.zip",
+      "version": "0.2.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Missile-Indicators/releases/download/v0.2.1/NoMissileIndicators-v0.2.1-nomm.zip",
+      "hash": "sha256:40db878e5032ef1b848d68b6ec15b1fa974c9f4e849e9fc7c482a7d1fb209d17"
+    },
+    {
       "fileName": "NoMissileIndicators-v0.2.0-nomm.zip",
       "version": "0.2.0",
       "category": "preRelease",
@@ -39,6 +48,6 @@
       "hash": "sha256:b2a46d825f3c3d16fa2d08759e1a76ca05d999ca8999cf58de444e01db6bc7bb"
     }
   ],
-  "downloadCount": 540,
+  "downloadCount": 674,
   "isAiAssisted": "False"
 }

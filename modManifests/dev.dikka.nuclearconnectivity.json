@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearConnectivity.zip",
+      "version": "0.2.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearConnectivity-v0.2.8/NuclearConnectivity.zip",
+      "hash": "sha256:496aa3f0d52fe0c32ea19aff24e86b85ff30fdfe0d797fa08aec412f20825a21"
+    },
+    {
+      "fileName": "NuclearConnectivity.zip",
       "version": "0.2.7",
       "category": "release",
       "type": "plugin",
@@ -83,6 +92,6 @@
       "hash": "sha256:0511ebb64fd6da8fef8780c4dcd81d8b9bc7e54d203ac55503b0813fe22c022b"
     }
   ],
-  "downloadCount": 210,
+  "downloadCount": 250,
   "isAiAssisted": "True"
 }

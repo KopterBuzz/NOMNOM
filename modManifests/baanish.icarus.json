@@ -22,6 +22,66 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Icarus-v0.6.2-nomm.zip",
+      "version": "0.6.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.6.2/Icarus-v0.6.2-nomm.zip",
+      "hash": "sha256:2849db5838c91343b1140f7f57e0deac1503cdcdfc491002e6798b91a17e80c1",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "Icarus-v0.6.1-nomm.zip",
+      "version": "0.6.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.6.1/Icarus-v0.6.1-nomm.zip",
+      "hash": "sha256:1bc3f08ec94f53672906cd091779ef7d23553fe55b91d7ca577f2e31d87406d5",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "Icarus-v0.6.0-nomm.zip",
+      "version": "0.6.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.6.0/Icarus-v0.6.0-nomm.zip",
+      "hash": "sha256:a0306e197be15513a6ddca9ce40213db9203651f6967f243b566fe2a0f825c01",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "Icarus-v0.5.0-nomm.zip",
+      "version": "0.5.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.5.0/Icarus-v0.5.0-nomm.zip",
+      "hash": "sha256:5d4bda3a5fa5d4caf52c5eae288877597881835f337d6e3175aa7ebc1eff4648",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
       "fileName": "Icarus-v0.4.4-nomm.zip",
       "version": "0.4.4",
       "category": "preRelease",
@@ -142,6 +202,6 @@
       ]
     }
   ],
-  "downloadCount": 17781,
+  "downloadCount": 23137,
   "isAiAssisted": "False"
 }

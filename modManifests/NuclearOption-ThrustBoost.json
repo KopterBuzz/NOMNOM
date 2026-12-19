@@ -26,12 +26,12 @@
       "version": "1.1.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34",
+      "gameVersion": "0.35",
       "downloadUrl": "https://github.com/HillMangYo/NuclearOption-ThrustBoost/releases/download/1.1.0/NuclearOption-ThrustBoost-v1.1.0.zip",
       "hash": "sha256:0f3dd416f1f21b342ac55a8ab62b10516063c844f1eed2c694c65be19cd7fb37",
       "dependencies": []
     }
   ],
-  "downloadCount": 1078,
-  "isAiAssisted": "False"
+  "downloadCount": 1153,
+  "isAiAssisted": "True"
 }
