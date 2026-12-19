@@ -1,7 +1,7 @@
 {
   "id": "ShortFinal",
   "displayName": "Short Final - ILS Landing HUD",
-  "description": "Adds an ILS-style landing HUD to the game's 3D HUD. Pick any friendly airfield with F6 and get a heading to fly, centreline and glide slope, plus a target speed for your weight and a target sink rate. Works for VTOL aircraft, landing pads and short strips where the game gives no landing guidance. Guidance only, it does not fly the aircraft.",
+  "description": "Adds an ILS-style landing HUD for any friendly airfield, including VTOL pads and short strips. Client-side and guidance only: it does not fly the aircraft.",
   "tags": [
     "mod",
     "QoL",
