@@ -1,0 +1,35 @@
+{
+  "id": "com.milten225.WSOYappinator",
+  "displayName": "WSOYappinator (0.35.2 Fix)",
+  "description": "Core framework required for custom WSO Voice Packs. Updated for 0.35.2.",
+  "tags": [
+    "mod",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/milten225/NO-WSO-Yappinator-0.34"
+    }
+  ],
+  "authors": [
+    "nikkorap",
+    "milten225"
+  ],
+  "githubOwner": "milten225",
+  "githubRepoName": "NO-WSO-Yappinator-0.34",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "com.nikkorap.WSOYappinator.dll",
+      "version": "1.3.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/milten225/NO-WSO-Yappinator-0.34/releases/download/v1.3.2/com.nikkorap.WSOYappinator.dll",
+      "hash": null
+    }
+  ],
+  "downloadCount": 0,
+  "isAiAssisted": "True"
+}
