@@ -25,6 +25,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "SARHControl-v0.5.4.zip",
+      "version": "0.5.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.4/SARHControl-v0.5.4.zip",
+      "hash": "sha256:a9c228ebcb6910188246d4e807e115d214e1bca5a4842204c480fb6a0e9d8cc9"
+    },
+    {
       "fileName": "SARHControl-v0.5.3.zip",
       "version": "0.5.3",
       "category": "release",
@@ -63,6 +72,6 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 876,
+  "downloadCount": 878,
   "isAiAssisted": "False"
 }

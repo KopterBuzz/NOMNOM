@@ -24,6 +24,52 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "NOVR-Interactive-0.5.0.11.zip",
+      "version": "0.5.0.11",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.11/NOVR-Interactive-0.5.0.11.zip",
+      "hash": "sha256:11a5ceb17a111442ffa7702950920a4f77d634bcae6069a19e3c2a02fe043096",
+      "incompatibilities": [
+        {
+          "id": "uuvr",
+          "version": "0.4.0"
+        },
+        {
+          "id": "NOVRMod",
+          "version": "1.35"
+        },
+        {
+          "id": "NuclearOptionVRFix",
+          "version": "1.0"
+        }
+      ]
+    },
+    {
+      "fileName": "NOVR-Interactive-0.5.0.10.zip",
+      "version": "0.5.0.10",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.10/NOVR-Interactive-0.5.0.10.zip",
+      "hash": "sha256:302efcb50f3b431c18d8780861b9ef51612eb1da3fb734a7fd68b58138927b4a",
+      "incompatibilities": [
+        {
+          "id": "uuvr",
+          "version": "0.4.0"
+        },
+        {
+          "id": "NOVRMod",
+          "version": "1.35"
+        },
+        {
+          "id": "NuclearOptionVRFix",
+          "version": "1.0"
+        }
+      ]
+    },
+    {
       "fileName": "NOVR-Interactive-0.4.9.0.zip",
       "version": "0.4.9.0",
       "category": "release",
@@ -47,5 +93,5 @@
       ]
     }
   ],
-  "downloadCount": 444
+  "downloadCount": 461
 }
