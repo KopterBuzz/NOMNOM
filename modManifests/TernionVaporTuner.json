@@ -33,7 +33,7 @@
       "dependencies": [
         {
           "id": "blueprinter.ternion",
-          "version": "1.0.1"
+          "version": "1.1.0"
         }
       ]
     },
@@ -68,6 +68,6 @@
       ]
     }
   ],
-  "downloadCount": 4866,
+  "downloadCount": 4868,
   "isAiAssisted": "False"
 }
