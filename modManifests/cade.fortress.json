@@ -1,0 +1,30 @@
+{
+  "id": "cade.fortress",
+  "displayName": "Fortress Pack",
+  "description": "Fly the HB-6 Citadel with ten underwing Q-4D stations, the KT-6 Mammoth cargo and radar aircraft, and the Mi-26T2 Halo heavy-lift helicopter. Includes 54 loadouts. Solo play recommended for this preview.",
+  "tags": ["Aircraft", "Bomber", "Transport", "Helicopter", "Blueprinter"],
+  "urls": [
+    {"name": "info", "url": "https://github.com/JStahl02/nuclear-option-fortress"},
+    {"name": "releases", "url": "https://github.com/JStahl02/nuclear-option-fortress/releases"}
+  ],
+  "authors": ["Cade"],
+  "isClientOrServer": "Both",
+  "githubOwner": "JStahl02",
+  "githubRepoName": "nuclear-option-fortress",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "Fortress-NOMM.zip",
+  "artifacts": [
+    {
+      "fileName": "Fortress-NOMM.zip",
+      "version": "0.9.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/JStahl02/nuclear-option-fortress/releases/download/v0.9.0/Fortress-NOMM.zip",
+      "hash": "sha256:fd906bafa12efe0a8396e6e4c84f39e07736aec886e5de25051f2ce3b5d45d59",
+      "dependencies": [{"id": "com.nikkorap.blueprinter", "version": "2.2.0"}],
+      "incompatibilities": []
+    }
+  ]
+}
