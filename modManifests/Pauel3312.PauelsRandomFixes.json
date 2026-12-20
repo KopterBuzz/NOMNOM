@@ -30,6 +30,15 @@
       "hash": "sha256:98180245ad0ecc77361d7c8450022cc98916072cd037661c4fd9ac31550ef8af"
     },
     {
+      "fileName": "PRF.zip",
+      "version": "0.35.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/PRF.zip",
+      "hash": "sha256:d78b210828c129f60997f4d27646b0c48db431f6a659f420c7038448c552ac63"
+    },
+    {
       "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
       "version": "0.35.0.0",
       "category": "release",
