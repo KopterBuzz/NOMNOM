@@ -18,6 +18,7 @@
   "githubOwner": "pauel3312",
   "githubRepoName": "UDPHeadTrackClient",
   "autoUpdateArtifacts": "True",
+  "releaseAssetName": "Pauel3312.UDPHeadtrack.dll",
   "artifacts": [
     {
       "fileName": "Pauel3312.UDPHeadtrack.dll",
