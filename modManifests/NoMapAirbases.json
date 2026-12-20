@@ -1,7 +1,7 @@
 {
   "id": "NoMapAirbases",
   "displayName": "NoMapAirbases",
-  "description": "Airbases on the in-flight map with working facility counts.\n\n- **Airbases in flight** - airbases are shown on the maximized map while you are in an aircraft.\n- **Facility status** - airbase tooltips show working/total counts for helipads, revetments, medium and heavy hangars; carrier tooltips do the same for ship hangars.\n- **Color coding** - a row is white when everything works, warning-colored when some facilities are damaged, and gray when all of them are destroyed.",
+  "description": "Airbases on the in-flight map with working facility counts.\n\n- **Airbases in flight** - airbases are shown on the maximized map while you are in an aircraft.\n- **Facility status** - tooltips of your own faction's airbases show working/total counts for helipads, revetments, medium and heavy hangars; your carriers do the same for ship hangars.\n- **Color coding** - a row is white when everything works, warning-colored when some facilities are damaged, and gray when all of them are destroyed.",
   "tags": [
     "mod",
     "QoL",
@@ -26,12 +26,12 @@
   "artifacts": [
     {
       "fileName": "NoMapAirbases.dll",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.2",
-      "downloadUrl": "https://github.com/NiJeTi/NoMapAirbases/releases/download/v1.0.0/NoMapAirbases.dll",
-      "hash": "sha256:16646d56ca4a423886397a74c333d679c40dda55ce8e4dcfd202e8aeb3dc6295"
+      "downloadUrl": "https://github.com/NiJeTi/NoMapAirbases/releases/download/v1.0.1/NoMapAirbases.dll",
+      "hash": "sha256:954fe3e6c8b37a8a296b340e164bcfec3674ad035d6b8c917dd11e360ddd96cc"
     }
   ]
 }
