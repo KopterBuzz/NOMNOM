@@ -28,7 +28,7 @@
       "version": "0.5.0.11",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35",
       "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.11/NOVR-Interactive-0.5.0.11.zip",
       "hash": "sha256:11a5ceb17a111442ffa7702950920a4f77d634bcae6069a19e3c2a02fe043096",
       "incompatibilities": [
@@ -93,5 +93,5 @@
       ]
     }
   ],
-  "downloadCount": 474
+  "downloadCount": 486
 }
