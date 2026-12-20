@@ -1,0 +1,33 @@
+{
+  "id": "CinemaCinematicCameraMode",
+  "displayName": "CinemaCinematicCameraMode",
+  "description": "Reworks Nuclear Option's TV camera with 60 configurable cinematic shots, dynamic shot selection, manual playback, and customizable camera composition, zoom, FOV and roll settings.",
+  "tags": [
+    "Camera",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/SudoRav/CinemaCinematicCameraMode"
+    }
+  ],
+  "authors": [
+    "SudoRav"
+  ],
+  "githubOwner": "SudoRav",
+  "githubRepoName": "CinemaCinematicCameraMode",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "CinemaCinematicCameraMode_0.8.17.7z",
+      "version": "0.8.17",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/SudoRav/CinemaCinematicCameraMode/releases/download/v0.8.17/CinemaCinematicCameraMode_0.8.17.7z",
+      "hash": "sha256:35E33A486136EE56648AA7292D2EC0700AD596BEDE8FE60B6B23E72CA99CEC40"
+    }
+  ]
+}
