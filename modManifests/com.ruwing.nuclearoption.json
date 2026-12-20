@@ -25,6 +25,25 @@
   "artifacts": [
     {
       "fileName": "RuWing.dll",
+      "version": "0.2.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/kor1chW/RuWing/releases/download/v0.2.5/RuWing.dll",
+      "hash": "sha256:3226670f436cf955402a8212cf206be7302b1126cb49761b2164e35cf91220de",
+      "incompatibilities": [
+        {
+          "id": "Rusifikator-NuclearOption-GroundControl",
+          "version": "1.0.1"
+        },
+        {
+          "id": "LocalizationPatch.Russian",
+          "version": "3.5.1"
+        }
+      ]
+    },
+    {
+      "fileName": "RuWing.dll",
       "version": "0.2.3",
       "category": "preRelease",
       "type": "plugin",
@@ -44,5 +63,5 @@
       ]
     }
   ],
-  "downloadCount": 3
+  "downloadCount": 9
 }
