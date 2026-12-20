@@ -1,7 +1,7 @@
 {
   "id": "NoMapAirbases",
   "displayName": "NoMapAirbases",
-  "description": "Airbases on the in-flight map with working facility counts.\n\n- **Airbases in flight** - airbases are shown on the maximized map while you are in an aircraft.\n- **Facility status** - tooltips of your own faction's airbases show working/total counts for helipads, revetments, medium and heavy hangars; your carriers do the same for ship hangars.\n- **Color coding** - a row is white when everything works, warning-colored when some facilities are damaged, and gray when all of them are destroyed.",
+  "description": "Airbases on the in-flight map with working facility counts.\n\n- **Airbases in flight** - airbases are shown on the maximized map while you are in an aircraft.\n- **Facility status** - airbase tooltips show working/total counts for helipads, revetments, medium and heavy hangars; carrier tooltips do the same for ship hangars.\n- **Color coding** - a row is white when everything works, warning-colored when some facilities are damaged, and gray when all of them are destroyed.",
   "tags": [
     "mod",
     "QoL",
