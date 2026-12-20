@@ -10,13 +10,13 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/MrKotomay/RuWing"
+      "url": "https://github.com/kor1chW/RuWing"
     }
   ],
   "authors": [
-    "MrKotomay"
+    "kor1chW"
   ],
-  "githubOwner": "MrKotomay",
+  "githubOwner": "kor1chW",
   "githubRepoName": "RuWing",
   "autoUpdateArtifacts": "True",
   "isClientOrServer": "Client",
@@ -29,7 +29,7 @@
       "category": "preRelease",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/MrKotomay/RuWing/releases/download/v0.2.3/RuWing.dll",
+      "downloadUrl": "https://github.com/kor1chW/RuWing/releases/download/v0.2.3/RuWing.dll",
       "hash": "sha256:d14b17a752995dfe567edf6ed0a02d4c9e4518035a87b7bad85a0037f354cbc4",
       "dependencies": [],
       "incompatibilities": [
