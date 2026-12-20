@@ -24,12 +24,12 @@
   "artifacts": [
     {
       "fileName": "TargetingTools.dll",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/anomaly44/NO-TargetingTools/releases/download/v1.0.0/TargetingTools.dll",
-      "hash": "sha256:8b586aeda0894b365f6066221dc8ef92bee0353a47910fa97a742c9284ae352a",
+      "downloadUrl": "https://github.com/anomaly44/NO-TargetingTools/releases/download/v1.0.1/TargetingTools.dll",
+      "hash": "sha256:e0e0a7f5a8102a62a4a35abb9f6723953c8ef8cccac473e34f3498ac0275e8c",
       "dependencies": [
         {
           "id": "BepInEx.ConfigurationManager",
