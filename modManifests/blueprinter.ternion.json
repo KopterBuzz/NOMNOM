@@ -37,6 +37,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "FS-3.Ternion_1.1.1.nobp",
+      "version": "1.1.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.1.1/FS-3.Ternion_1.1.1.nobp",
+      "hash": "sha256:f63e1ada4e0896a57ee4972d161a929f731efd716fcfc48fa0510d4b6796c069",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
       "fileName": "FS-3.Ternion_1.1.0.nobp",
       "version": "1.1.0",
       "category": "release",
@@ -63,7 +76,7 @@
       }
     }
   ],
-  "downloadCount": 39584,
+  "downloadCount": 39931,
   "isClientOrServer": "Both",
   "isAiAssisted": "False"
 }

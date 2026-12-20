@@ -2,9 +2,18 @@
   "id": "HammerheadEyeball",
   "displayName": "Hammerhead Eyeball",
   "description": "Lets the Q-4D Hammerhead carry the Eyeball Mk.II: two in the inner bay, one in the outer bay. In multiplayer, the server and every player must have it installed.",
-  "tags": ["Aircraft"],
-  "urls": [{ "name": "info", "url": "https://github.com/RAGessler/HammerheadEyeball" }],
-  "authors": ["RAGessler"],
+  "tags": [
+    "Aircraft"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/RAGessler/HammerheadEyeball"
+    }
+  ],
+  "authors": [
+    "RAGessler"
+  ],
   "isClientOrServer": "Both",
   "githubOwner": "RAGessler",
   "githubRepoName": "HammerheadEyeball",
@@ -22,5 +31,6 @@
       "dependencies": [],
       "incompatibilities": []
     }
-  ]
+  ],
+  "downloadCount": 7
 }
