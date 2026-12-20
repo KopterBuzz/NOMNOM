@@ -22,7 +22,7 @@
       "type": "plugin",
       "gameVersion": "0.35.2",
       "downloadUrl": "https://github.com/JStahl02/nuclear-option-fortress/releases/download/v0.10.9/Fortress-NOMM.zip",
-      "hash": "sha256:ed07255781350364b64d84affc86c2d619987cf2f55ead2c54b633b5ec493fc2",
+      "hash": "sha256:50790dc68e0fe5ee5c6ff2a9685256201d8a0b6980ea62b5fb4a7b9e784bab91",
       "dependencies": [{"id": "com.nikkorap.blueprinter", "version": "2.2.1"}],
       "incompatibilities": []
     }
