@@ -1,0 +1,45 @@
+{
+  "id": "Undertow.Core",
+  "displayName": "Undertow",
+  "description": "Underwater and anti-submarine warfare (ASW) expansion for Nuclear Option: playable and AI submarines (Murmur, Scylla, Warden, Maelstrom, and unique flagship K-99B Abyssal Lance), ASW ships (Fathom, Dynamo-S) and aircraft (SH-52 Angler, Skua MR-7, VL-49 sonobuoys), underwater acoustics, VLF and SOSUS stations, torpedoes, depth charges, SLBMs, countermeasures, and 4 built-in missions. Requires Blueprinter; host and every client must run the mod in multiplayer.",
+  "tags": [
+    "submarines",
+    "naval",
+    "asw",
+    "weapons",
+    "missions",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/worldfish5212-design/Undertow"
+    }
+  ],
+  "authors": [
+    "worldfish5212-design"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "worldfish5212-design",
+  "githubRepoName": "Undertow",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "Undertow.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Undertow.zip",
+      "version": "0.0.63.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.63.0/Undertow.zip",
+      "hash": "sha256:c2102aeaa672a7bff20de5de6e259bce5b9ba42fda5b76887d7d4ca709850326",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    }
+  ]
+}
