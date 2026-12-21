@@ -1,0 +1,38 @@
+{
+  "id": "Su34Fullback",
+  "displayName": "Su-34 Fullback",
+  "description": "Playable Su-34 Fullback strike fighter ported natively to Nuclear Option 0.35 (Unity 6) — no compatibility bridge required.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bepinex",
+    "0.35",
+    "nonze"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/Su-34-Fullback/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "Su-34-Fullback",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Su34Fullback.dll",
+      "version": "2.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/nonze-inz8/Su-34-Fullback/releases/download/v2.0.0/Su34Fullback.dll",
+      "hash": "sha256:b79a00786540b682671d3d76eca83d8ea105f14a63af4e4b9fbcf3d24396ee22",
+      "dependencies": []
+    }
+  ]
+}
