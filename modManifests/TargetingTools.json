@@ -1,0 +1,41 @@
+{
+  "id": "TargetingTools",
+  "displayName": "Targeting Tools",
+  "description": "Hold a button while selecting targets to pick only anti-air units and radars, without changing your MFD filters. Save your current target selection and recall it later with a key or joystick button.",
+  "tags": [
+    "mod",
+    "QoL",
+    "HUD"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/anomaly44/NO-TargetingTools"
+    }
+  ],
+  "authors": [
+    "anomaly44"
+  ],
+  "githubOwner": "anomaly44",
+  "githubRepoName": "NO-TargetingTools",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "isClientOrServer": "Client",
+  "artifacts": [
+    {
+      "fileName": "TargetingTools.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/anomaly44/NO-TargetingTools/releases/download/v1.0.1/TargetingTools.dll",
+      "hash": "sha256:e0e0a7f5a8102a62a4a35abb9f6723953c8ef8cccac473e34f3498ac0275e8c2",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    }
+  ]
+}
