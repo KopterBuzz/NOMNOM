@@ -10,11 +10,11 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/Leopodeo/NOInfantry/releases/tag/noeditortools-v0.8.9"
+      "url": "https://github.com/Leopodeo/NOEditorTools/releases/tag/noeditortools-v0.8.9"
     },
     {
       "name": "source",
-      "url": "https://github.com/Leopodeo/NOInfantry/tree/noeditortools-v0.8.9/Development/NOEditorTools"
+      "url": "https://github.com/Leopodeo/NOEditorTools/tree/noeditortools-v0.8.9"
     },
     {
       "name": "Discord",
@@ -26,7 +26,7 @@
   ],
   "isClientOrServer": "Client",
   "githubOwner": "Leopodeo",
-  "githubRepoName": "NOInfantry",
+  "githubRepoName": "NOEditorTools",
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
   "releaseTagPrefix": "noeditortools-v",
@@ -38,7 +38,7 @@
       "category": "preRelease",
       "type": "plugin",
       "gameVersion": "0.35.2",
-      "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noeditortools-v0.8.9/NOEditorTools.zip",
+      "downloadUrl": "https://github.com/Leopodeo/NOEditorTools/releases/download/noeditortools-v0.8.9/NOEditorTools.zip",
       "hash": "sha256:6071da1252e67ccc11460426dc31d0cd71d78b568cfa9bf5fa7a5a491057dfc9"
     }
   ]
