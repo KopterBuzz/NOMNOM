@@ -1,0 +1,45 @@
+{
+  "id": "leo.nuclearoption.missionmodchecker",
+  "displayName": "AMMDD",
+  "description": "Automatic Modded Mission Dependency Downloader: checks mission requirements and offers installation and restart. Standalone playtest; already bundled with NOInfantry Complete.",
+  "tags": [
+    "mod",
+    "utility",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Leopodeo/NOInfantry/releases/tag/ammdd-v0.6.11"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/Leopodeo/NOInfantry/tree/ammdd-v0.6.11/Development/BundledAMMDD"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/nkkTasDyQF"
+    }
+  ],
+  "authors": [
+    "Leopodeo"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Leopodeo",
+  "githubRepoName": "NOInfantry",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "ammdd-v",
+  "releaseAssetName": "AMMDD.zip",
+  "artifacts": [
+    {
+      "fileName": "AMMDD.zip",
+      "version": "0.6.11",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/ammdd-v0.6.11/AMMDD.zip",
+      "hash": "sha256:b9d2ecae0ae86eb29d18f421f58939ecb520a77ec551e1ae5e43932542fa77a4"
+    }
+  ]
+}
