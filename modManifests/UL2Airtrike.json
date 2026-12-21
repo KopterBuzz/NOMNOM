@@ -28,7 +28,7 @@
       "version": "1.2.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.2",
       "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-UL2-Airtrike/releases/download/v1.2.0/UL2Airtrike.dll",
       "hash": "sha256:933fbdb81dd568e56285c87fe69414092f68a954b3b199927d068c41ec85254b",
       "dependencies": [
@@ -84,5 +84,5 @@
       ]
     }
   ],
-  "downloadCount": 5228
+  "downloadCount": 5341
 }

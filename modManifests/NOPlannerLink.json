@@ -28,6 +28,15 @@
   "artifacts": [
     {
       "fileName": "NOPlannerLink.dll",
+      "version": "1.10.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.10.1/NOPlannerLink.dll",
+      "hash": "sha256:653458dcc3230addfdf29b634227a9b0b895ac59241e2f2500bddb1b10df3f28"
+    },
+    {
+      "fileName": "NOPlannerLink.dll",
       "version": "1.10.0",
       "category": "release",
       "type": "plugin",
@@ -156,5 +165,5 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 63
+  "downloadCount": 65
 }
