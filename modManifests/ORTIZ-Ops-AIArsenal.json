@@ -23,6 +23,15 @@
   "artifacts": [
     {
       "fileName": "ORTIZ-Ops-AIArsenal.dll",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/ortizdevelop/ORTIZ-Ops-AIArsenal/releases/download/v0.2.0/ORTIZ-Ops-AIArsenal.dll",
+      "hash": "sha256:0b1e59587617e836ce96b0e1d6c91052567de07fad54c6a4a238c70f1c705915"
+    },
+    {
+      "fileName": "ORTIZ-Ops-AIArsenal.dll",
       "version": "0.1.0",
       "category": "release",
       "type": "plugin",
@@ -31,6 +40,6 @@
       "hash": "sha256:295535c345327aaf3f4a9e91ff51f635ef3a4bda8b4ffcf1337841e32b718ee4"
     }
   ],
-  "downloadCount": 694,
+  "downloadCount": 702,
   "isAiAssisted": "False"
 }

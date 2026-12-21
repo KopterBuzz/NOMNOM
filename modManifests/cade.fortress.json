@@ -2,12 +2,26 @@
   "id": "cade.fortress",
   "displayName": "J_Stahls Vehicle and Weapon pack",
   "description": "Six aircraft with 102 loadouts and five finishes each. Fly the HB-6 Citadel, KT-6 Mammoth, Mi-26T2 Halo, VT-22 Petrel, MP-41 Kittiwake and DSB-LK Vesper. Includes six-engine reheat for the Vesper, revised landing gear and more responsive local damage. Solo play recommended.",
-  "tags": ["Aircraft", "Bomber", "Transport", "Helicopter", "Blueprinter"],
-  "urls": [
-    {"name": "info", "url": "https://github.com/JStahl02/nuclear-option-fortress"},
-    {"name": "releases", "url": "https://github.com/JStahl02/nuclear-option-fortress/releases"}
+  "tags": [
+    "Aircraft",
+    "Bomber",
+    "Transport",
+    "Helicopter",
+    "Blueprinter"
   ],
-  "authors": ["Cade"],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/JStahl02/nuclear-option-fortress"
+    },
+    {
+      "name": "releases",
+      "url": "https://github.com/JStahl02/nuclear-option-fortress/releases"
+    }
+  ],
+  "authors": [
+    "Cade"
+  ],
   "isClientOrServer": "Both",
   "githubOwner": "JStahl02",
   "githubRepoName": "nuclear-option-fortress",
@@ -23,8 +37,14 @@
       "gameVersion": "0.35.2",
       "downloadUrl": "https://github.com/JStahl02/nuclear-option-fortress/releases/download/v0.10.9/Fortress-NOMM.zip",
       "hash": "sha256:50790dc68e0fe5ee5c6ff2a9685256201d8a0b6980ea62b5fb4a7b9e784bab91",
-      "dependencies": [{"id": "com.nikkorap.blueprinter", "version": "2.2.1"}],
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
       "incompatibilities": []
     }
-  ]
+  ],
+  "downloadCount": 19
 }

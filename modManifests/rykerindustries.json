@@ -26,7 +26,7 @@
       "version": "0.1.4",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.2",
       "downloadUrl": "https://github.com/TheStrykerMGS/RykerIndustries-munition-pack/releases/download/v0.1.4/Stryker_MunitionsPack_0.1.4.nobp",
       "hash": "sha256:668b390ab6304822ad6e6dffbf092ba0a61489d8683d585e294af3942d113b76",
       "dependencies": [
@@ -67,6 +67,6 @@
       ]
     }
   ],
-  "downloadCount": 5682,
+  "downloadCount": 5892,
   "isAiAssisted": "False"
 }

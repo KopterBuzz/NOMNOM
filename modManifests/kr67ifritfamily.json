@@ -45,11 +45,12 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "2.2.1"
         }
       ],
       "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.12/KR-67-Ifrit-Family.zip",
       "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
     }
-  ]
+  ],
+  "downloadCount": 1105
 }
