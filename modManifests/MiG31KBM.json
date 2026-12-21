@@ -1,0 +1,38 @@
+{
+  "id": "MiG31KBM",
+  "displayName": "MiG-31KBM Foxhound",
+  "description": "Playable MiG-31KBM Foxhound interceptor ported natively to Nuclear Option 0.35 (Unity 6) — no compatibility bridge required.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bepinex",
+    "0.35",
+    "nonze"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/MiG-31KBM/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "MiG-31KBM",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "MiG31KBM.dll",
+      "version": "2.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/nonze-inz8/MiG-31KBM/releases/download/v2.0.0/MiG31KBM.dll",
+      "hash": "sha256:f82aa69887e6a1d488c96f693d15fec20f8fddb7f7cc084ba64bbe0be2452297",
+      "dependencies": []
+    }
+  ]
+}
