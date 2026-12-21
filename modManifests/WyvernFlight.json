@@ -14,11 +14,11 @@
     },
     {
       "name": "source",
-      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/tree/v0.9.42/tools/first-flight"
+      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/tree/main/tools/first-flight"
     },
     {
       "name": "license",
-      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/blob/v0.9.42/LICENSE.md"
+      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/blob/main/LICENSE.md"
     }
   ],
   "authors": [
@@ -26,17 +26,17 @@
   ],
   "githubOwner": "lastrideronthestorm",
   "githubRepoName": "NO-X02S-SkrikeWyvern",
-  "autoUpdateArtifacts": "False",
+  "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "X02S-Strike-Wyvern-v0.9.42.zip",
-      "version": "0.9.42",
+      "fileName": "X02S-Strike-Wyvern-v0.9.43.zip",
+      "version": "0.9.43",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/releases/download/v0.9.42/X02S-Strike-Wyvern-v0.9.42.zip",
-      "hash": "sha256:7e993ddf5feb898ba8dfc3a3f8139ac8d0b5f2f9e96dbc430cf631ced4cb3fe2",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/releases/download/v0.9.43/X02S-Strike-Wyvern-v0.9.43.zip",
+      "hash": "sha256:7c8fd61985851351e4db2825f97dd2326af9b253f9deeaeb5e0e73e21a788bec",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
