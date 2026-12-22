@@ -1,40 +1,40 @@
 {
-    "id":  "ChicaneExpandedArsenal",
-    "displayName":  "Chicane Expanded Arsenal (CEA)",
-    "description":  "Expanded weapon options for the SAH-46 Chicane, including two chin turrets and AGR-32 Warhammer. Multiplayer compatibility has not been validated.",
-    "tags":  [
-                 "Aircraft",
-                 "Weapons"
-             ],
-    "urls":  [
-                 {
-                     "name":  "info",
-                     "url":  "https://github.com/Forneus93/Chicane-Expanded-Arsenal"
-                 }
-             ],
-    "authors":  [
-                    "Forneus93"
-                ],
-    "githubOwner":  "Forneus93",
-    "githubRepoName":  "Chicane-Expanded-Arsenal",
-    "autoUpdateArtifacts":  "True",
-    "isAiAssisted":  "True",
-    "releaseAssetName":  "ChicaneExpandedArsenal.dll",
-    "artifacts":  [
-                      {
-                          "fileName":  "ChicaneExpandedArsenal.dll",
-                          "version":  "0.1.0",
-                          "category":  "release",
-                          "type":  "plugin",
-                          "gameVersion":  "0.35",
-                          "downloadUrl":  "https://github.com/Forneus93/Chicane-Expanded-Arsenal/releases/download/v0.1.0/ChicaneExpandedArsenal.dll",
-                          "hash":  "sha256:767506c0ac41605b26b0b2fb8581bfd7b0d29cbbe92987216758fd9145264f33",
-                          "dependencies":  [
-                                               {
-                                                   "id":  "com.nikkorap.blueprinter",
-                                                   "version":  "2.2.0"
-                                               }
-                                           ]
-                      }
-                  ]
+    "id": "ChicaneExpandedArsenal",
+    "displayName": "Chicane Expanded Arsenal (CEA)",
+    "description": "Expanded weapon options for the SAH-46 Chicane, including two chin turrets and AGR-32 Warhammer. Multiplayer compatibility has not been validated.",
+    "tags": [
+        "Aircraft",
+        "Weapons"
+    ],
+    "urls": [
+        {
+            "name": "info",
+            "url": "https://github.com/Forneus93/Chicane-Expanded-Arsenal"
+        }
+    ],
+    "authors": [
+        "Forneus93"
+    ],
+    "githubOwner": "Forneus93",
+    "githubRepoName": "Chicane-Expanded-Arsenal",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "ChicaneExpandedArsenal.dll",
+    "artifacts": [
+        {
+            "fileName": "ChicaneExpandedArsenal.dll",
+            "version": "0.1.1",
+            "category": "release",
+            "type": "plugin",
+            "gameVersion": "0.35",
+            "downloadUrl": "https://github.com/Forneus93/Chicane-Expanded-Arsenal/releases/download/v0.1.1/ChicaneExpandedArsenal.dll",
+            "hash": "sha256:154d146dbcf4a809e11a1ddc154d2ff0deeb7d7633363d26e644ba7420e94cdd",
+            "dependencies": [
+                {
+                    "id": "com.nikkorap.blueprinter",
+                    "version": "2.2.0"
+                }
+            ]
+        }
+    ]
 }
