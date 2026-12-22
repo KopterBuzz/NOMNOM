@@ -1,7 +1,7 @@
 {
   "id": "nukeops.huntsmen",
   "displayName": "FR-80 Huntsman",
-  "description": "A single-seat sixth-generation stealth fighter added through Blueprinter. Internal weapon bays and hardpoints with its own weapons built in (Archangel, Stratos, Sea Wraith and the Maul family), folding tail fins, tail hook, bay doors that wait for the gear, its own cockpit and tactical screens, and a belly laser turret with an optional automatic missile defence (single player only). Eight liveries. Spawns on the Aryx Supercarrier when that mod is installed. Weapons from the Aryx Weapon Pack are offered as extra bay options when that pack is installed.",
+  "description": "A single-seat sixth-generation stealth fighter without vertical tails, added through Blueprinter. Internal bays with its own weapons (Archangel, Stratos, Sea Wraith, Maul family, M92 Kestrel, Helios family, stealth jammer pod), side-looking radars, TAC map, D19 see-through visor, ARGUS missile-defence cues, DIRCM turrets, ECHO towed decoy and a belly laser turret. In multiplayer its automatic defences are off unless the host has the mod and allows them. Spawns on the Aryx Supercarrier, Aryx Helion and p2082 Aethel carriers when those mods are installed.",
   "tags": [
     "mod",
     "aircraft",
@@ -20,18 +20,19 @@
   "githubOwner": "oxygenwalrus",
   "githubRepoName": "FR-80-Huntsman",
   "autoUpdateArtifacts": "True",
+  "releaseAssetName": "NukeOps_Huntsmen.zip",
   "artifacts": [
     {
       "fileName": "NukeOps_Huntsmen.zip",
       "version": "0.5.31",
       "category": "preRelease",
       "type": "addon",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35",
       "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.5.31/NukeOps_Huntsmen.zip",
       "hash": "sha256:53a94b6d409a2d4237603fc86bfa5c15f9a4fc375d3dfdd754e5c1ad9b2674ff",
       "extends": {
         "id": "com.nikkorap.blueprinter",
-        "version": "2.0.1"
+        "version": "2.2.0"
       }
     },
     {
@@ -39,12 +40,12 @@
       "version": "0.5.24",
       "category": "preRelease",
       "type": "addon",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35",
       "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.5.24/NukeOps_Huntsmen.zip",
       "hash": "sha256:68e3ab465483547eb19ba08f7c23ce412e54b9a033ef3de679cebaf04d11d4b4",
       "extends": {
         "id": "com.nikkorap.blueprinter",
-        "version": "2.0.1"
+        "version": "2.2.0"
       }
     },
     {
