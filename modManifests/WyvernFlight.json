@@ -30,6 +30,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "X02S-Strike-Wyvern-v0.9.44.zip",
+      "version": "0.9.44",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/releases/download/v0.9.44/X02S-Strike-Wyvern-v0.9.44.zip",
+      "hash": "sha256:de5422b1c5a31f5de7269d25370aa9ad593aa7066f5e66bdc4619f9ee85796fa",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
       "fileName": "X02S-Strike-Wyvern-v0.9.43.zip",
       "version": "0.9.43",
       "category": "release",
@@ -45,5 +60,5 @@
       ]
     }
   ],
-  "downloadCount": 659
+  "downloadCount": 806
 }
