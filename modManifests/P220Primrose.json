@@ -25,6 +25,36 @@
   "artifacts": [
     {
       "fileName": "P220Primrose.dll",
+      "version": "1.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-P220-Primrose-Aircraft-Mod/releases/download/v1.1.1/P220Primrose.dll",
+      "hash": "sha256:4b50a232398e8e96c0cf6f77d34e63cbe936006c58385a2617f5b39157236648",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "P220Primrose.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-P220-Primrose-Aircraft-Mod/releases/download/v1.1.0/P220Primrose.dll",
+      "hash": "sha256:d15c730f054acc072d0f293accbcfa1f79dab3b14e934eea8074789d0f7e27ce",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "P220Primrose.dll",
       "version": "1.0.2",
       "category": "release",
       "type": "plugin",
@@ -34,7 +64,7 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "2.2.1"
         }
       ]
     },
@@ -54,5 +84,5 @@
       ]
     }
   ],
-  "downloadCount": 7203
+  "downloadCount": 8728
 }

@@ -25,44 +25,62 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
-      "fileName": "SARHControl-v0.5.3.zip",
+      "fileName": "SARHControl-v0.5.5.zip",
+      "version": "0.5.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.5/SARHControl-v0.5.5.zip",
+      "hash": "sha256:a92a5ea0a88c81839cb5b6cb71fb1a5ef7e9d00a7e4e0ac9c86f14a560523700"
+    },
+    {
+      "fileName": "SARHControl-v0.5.4r2.zip",
+      "version": "0.5.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.4/SARHControl-v0.5.4r2.zip",
+      "hash": "sha256:cb39f44f084ce1e2d05e4b731600e308a68c756890995fa9eaee30996c68edf2"
+    },
+    {
+      "fileName": "SARHControl-v0.5.3r2.zip",
       "version": "0.5.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.3/SARHControl-v0.5.3.zip",
-      "hash": "sha256:aa67f946062076845d1042f6d24397287451e07725610ca1735378b85b264eda"
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.3/SARHControl-v0.5.3r2.zip",
+      "hash": "sha256:a5f694c55023b6fd0817b5eca6d3021eca9c573b6aa6fce27e88ad4f79eecaf8"
     },
     {
-      "fileName": "SARHControl-v0.5.2.zip",
+      "fileName": "SARHControl-v0.5.2r2.zip",
       "version": "0.5.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.2/SARHControl-v0.5.2.zip",
-      "hash": "sha256:24215328d5b8a41542fe877bd081e5689be41017fa5183bbe7536ec8de30ddf6"
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.2/SARHControl-v0.5.2r2.zip",
+      "hash": "sha256:1afee6a4294a9964c18ff4f4e86d34be9ab78b664d55e26c054b705624116557"
     },
     {
-      "fileName": "SARHControl-v0.5.1.zip",
+      "fileName": "SARHControl-v0.5.1r2.zip",
       "version": "0.5.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.1",
-      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.1/SARHControl-v0.5.1.zip",
-      "hash": "sha256:eb96fee5f5d05229d4473f42c40e613d444b38f43a3caf001862592c811b1fed"
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.1/SARHControl-v0.5.1r2.zip",
+      "hash": "sha256:94dc5012617879d2fd1e02376356f17d76fa2ded946138af37a00dc70a8b75ad"
     },
     {
-      "fileName": "SARHControl-v0.5.0.zip",
+      "fileName": "SARHControl-v0.5.0r2.zip",
       "version": "0.5.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.1",
-      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.0/SARHControl-v0.5.0.zip",
-      "hash": "sha256:f7c7aa9a0d83c92cadcdf53a80fc171372662070f086e14a9cb855c982c725ba",
+      "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.0/SARHControl-v0.5.0r2.zip",
+      "hash": "sha256:54e2abee93b5f1e69f92e08c2b61df5f479d99a45fc571c5e51cdf607bbb735a",
       "dependencies": [],
       "incompatibilities": []
     }
   ],
-  "downloadCount": 874,
+  "downloadCount": 90,
   "isAiAssisted": "False"
 }

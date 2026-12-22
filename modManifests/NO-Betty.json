@@ -1,0 +1,38 @@
+{
+  "id": "NO-Betty",
+  "displayName": "NO-Betty",
+  "description": "Choose which cockpit warnings you hear. A Customize button next to the Interface volume slider opens one checkbox per sound: the voice warnings (Pull up, Stall, Overspeed, gear, Low fuel, Missile launch, Engine failure), the stall horn and other warning tones, and the radar warning receiver tones. Everything starts on except Pull up. Client-side only.",
+  "tags": [
+    "mod",
+    "QoL",
+    "Sound"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/GeraldHofbauerWeb/NO-Betty"
+    }
+  ],
+  "authors": [
+    "Gerry3010"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "GeraldHofbauerWeb",
+  "githubRepoName": "NO-Betty",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NO-Betty-0.1.0.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-Betty/releases/download/v0.1.0/NO-Betty-0.1.0.zip",
+      "hash": "sha256:897c06d3559bd45e0504c991114c06468f214045c7ed752ba7ac7677eef8a1f0",
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "downloadCount": 34
+}

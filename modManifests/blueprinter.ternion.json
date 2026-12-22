@@ -11,7 +11,7 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/Combat787/ternion/blob/main/README.md"
+      "url": "https://github.com/Primeva2082/ternion/blob/main/README.md"
     },
     {
       "name": "2082 discord",
@@ -32,25 +32,51 @@
     "olivefox",
     "the 2082 science team"
   ],
-  "githubOwner": "Combat787",
+  "githubOwner": "Primeva2082",
   "githubRepoName": "ternion",
   "autoUpdateArtifacts": "True",
   "artifacts": [
+    {
+      "fileName": "FS-3.Ternion_1.1.1.nobp",
+      "version": "1.1.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.1.1/FS-3.Ternion_1.1.1.nobp",
+      "hash": "sha256:f63e1ada4e0896a57ee4972d161a929f731efd716fcfc48fa0510d4b6796c069",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
+      "fileName": "FS-3.Ternion_1.1.0.nobp",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.1.0/FS-3.Ternion_1.1.0.nobp",
+      "hash": "sha256:da13b4ea32f84ac888c9c1f877d7f26617a68dbc0eef3ab874dc15f9a13f8bfe",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
     {
       "fileName": "FS-3.Ternion_1.0.1.nobp",
       "version": "1.0.1",
       "category": "release",
       "type": "addon",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/Combat787/ternion/releases/download/1.0.1/FS-3.Ternion_1.0.1.nobp",
+      "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.0.1/FS-3.Ternion_1.0.1.nobp",
       "hash": "sha256:f8ddd073b7590f4e801edb11a3facc9fefa58e53260b4524ba7b271d0739b1fd",
       "extends": {
         "id": "com.nikkorap.blueprinter",
-        "version": "1.8.21"
+        "version": "2.2.1"
       }
     }
   ],
-  "downloadCount": 38135,
+  "downloadCount": 45055,
   "isClientOrServer": "Both",
   "isAiAssisted": "False"
 }

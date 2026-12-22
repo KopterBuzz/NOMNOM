@@ -26,6 +26,32 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx_MC260_Chimera_1.2.7.1.dll",
+      "version": "1.2.7.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-MC260-Chimera/releases/download/1.2.7.1/Aryx_MC260_Chimera_1.2.7.1.dll",
+      "hash": "sha256:964f9ad04ac6602e20e80c4974217d5dbfb865f05782df78f01c0af83d2e7af1",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      }
+    },
+    {
+      "fileName": "Aryx_MC260_Chimera_1.2.7.dll",
+      "version": "1.2.7",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-MC260-Chimera/releases/download/1.2.7/Aryx_MC260_Chimera_1.2.7.dll",
+      "hash": "sha256:5fc1655115246adb017fa9aea2af4a0f98e416fe15f87e01497d4be1c57c997a",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      }
+    },
+    {
       "fileName": "Aryx_MC260_Chimera_1.2.6.dll",
       "version": "1.2.6",
       "category": "release",
@@ -416,6 +442,6 @@
       }
     }
   ],
-  "downloadCount": 165088,
+  "downloadCount": 174955,
   "isAiAssisted": "False"
 }

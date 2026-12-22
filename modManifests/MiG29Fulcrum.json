@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "MiG-29-Fulcrum_0.9.6.zip",
+      "version": "0.9.6",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/IornMan1213/MiG29-NuclearOption/releases/download/v0.9.6/MiG-29-Fulcrum_0.9.6.zip",
+      "hash": "sha256:88bb8d7b10205425ba16fbd5ff96878a994a1d671c0dec247d6b7ea8f63bf89a",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      }
+    },
+    {
       "fileName": "MiG-29-Fulcrum_0.9.5.zip",
       "version": "0.9.5",
       "category": "release",
@@ -234,6 +247,6 @@
       }
     }
   ],
-  "downloadCount": 32645,
+  "downloadCount": 35085,
   "isAiAssisted": "False"
 }

@@ -1,0 +1,49 @@
+{
+  "id": "WyvernFlight",
+  "displayName": "X-02S Strike Wyvern",
+  "description": "Adds the X-02S Strike Wyvern from Ace Combat 7 as a playable aircraft with folding wings, a custom cockpit and six exterior liveries.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/tree/main/tools/first-flight"
+    },
+    {
+      "name": "license",
+      "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/blob/main/LICENSE.md"
+    }
+  ],
+  "authors": [
+    "lastrideronthestorm"
+  ],
+  "githubOwner": "lastrideronthestorm",
+  "githubRepoName": "NO-X02S-SkrikeWyvern",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "X02S-Strike-Wyvern-v0.9.43.zip",
+      "version": "0.9.43",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/releases/download/v0.9.43/X02S-Strike-Wyvern-v0.9.43.zip",
+      "hash": "sha256:7c8fd61985851351e4db2825f97dd2326af9b253f9deeaeb5e0e73e21a788bec",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 247
+}

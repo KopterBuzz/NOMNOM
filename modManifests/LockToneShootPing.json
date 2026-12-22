@@ -22,6 +22,15 @@
   "artifacts": [
     {
       "fileName": "Lock_Shoot_Tone_Ping.dll",
+      "version": "1.2.7",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.1",
+      "downloadUrl": "https://github.com/Aeriicatmeow/Lock-Shoot-Tone-Ping/releases/download/v1.2.7/Lock_Shoot_Tone_Ping.dll",
+      "hash": "sha256:9f66b3bba1ccbaa471cae3d4877925468d41de1d9d504126604d5cbc98181363"
+    },
+    {
+      "fileName": "Lock_Shoot_Tone_Ping.dll",
       "version": "1.2.6",
       "category": "release",
       "type": "plugin",
@@ -75,6 +84,6 @@
       "hash": "sha256:E78F676FA04AB9F3E4338ACC760AAC99A05E7192098715B3C5D18A29A73B4C15"
     }
   ],
-  "downloadCount": 10476,
+  "downloadCount": 11626,
   "isAiAssisted": "False"
 }

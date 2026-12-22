@@ -1,0 +1,50 @@
+{
+  "id": "blueprinter.hydra",
+  "displayName": "FQ-102 Hydra",
+  "description": "The FQ-102 Hydra is a small, single-engine combat drone designed to operate without a runway. Boosted into the air by rockets, it can be deployed from forward airstrips, helipads and destroyers where conventional aircraft cannot operate. Though lightly armed and fragile, it is cheap and hard to spot on radar, making it effective at supporting crewed aircraft in combat.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "p2082"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Primeva2082/hydra/blob/main/README.md"
+    },
+    {
+      "name": "2082 discord",
+      "url": "https://discord.gg/qqMwyr2qxR"
+    }
+  ],
+  "authors": [
+    "Dani",
+    "offiry",
+    "errorbyte",
+    "javiairplane",
+    "Phoenix1509",
+    "the 2082 science team"
+  ],
+  "githubOwner": "Primeva2082",
+  "githubRepoName": "hydra",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "Hydra.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Primeva2082/hydra/releases/download/1.0.0/Hydra.dll",
+      "hash": "sha256:08292aeb461ce94588621699f4951a5aa795b39c982ff8967fca83ef7f210ffa",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    }
+  ],
+  "isClientOrServer": "Both",
+  "isAiAssisted": "False",
+  "downloadCount": 2008
+}

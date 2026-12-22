@@ -27,6 +27,24 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Horus_Mod_Starter_v1.4.5.zip",
+      "version": "1.4.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.33.3",
+      "downloadUrl": "https://github.com/ReapeRAlan/Horus-Mod/releases/download/v1.4.5/Horus_Mod_Starter_v1.4.5.zip",
+      "hash": "sha256:d9906d3c3ec4b5d486e3ea7aa7646dd18fb2cc25cf753556d09bbf03b8b050a4"
+    },
+    {
+      "fileName": "Horus_Mod_Starter_v1.4.4.zip",
+      "version": "1.4.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.33.3",
+      "downloadUrl": "https://github.com/ReapeRAlan/Horus-Mod/releases/download/v1.4.4/Horus_Mod_Starter_v1.4.4.zip",
+      "hash": "sha256:8dd9e72d82835461186e8b38636fb25425f4206c15502b8af1e8a26d106e0283"
+    },
+    {
       "fileName": "Horus_Mod_Starter_v1.4.3.zip",
       "version": "1.4.3",
       "category": "release",
@@ -99,6 +117,6 @@
       "hash": "sha256:f6414b84d1df84c691cdb80fa9db75cce592e066d66fe807e9e379f36449c5fe"
     }
   ],
-  "downloadCount": 4599,
+  "downloadCount": 4809,
   "isAiAssisted": "False"
 }

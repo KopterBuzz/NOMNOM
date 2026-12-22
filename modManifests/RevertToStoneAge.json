@@ -24,6 +24,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "RevertToStoneAge-v1.11.2.zip",
+      "version": "1.11.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.1",
+      "downloadUrl": "https://github.com/XBarni999/Revert-To-Stone-Age/releases/download/v1.11.2/RevertToStoneAge-v1.11.2.zip",
+      "hash": "sha256:a440cfa197587d64d8afbfd1da0bc6ae3acf2152bf10c4ce7e99619776f4628f"
+    },
+    {
       "fileName": "RevertToStoneAge-1.10.0.zip",
       "version": "1.10.0",
       "category": "release",
@@ -51,6 +60,6 @@
       "hash": "sha256:990fb5a50eaabe43659331c93a0d0d6e3b4fb1e0b5e07de355aa28a7102aebe1"
     }
   ],
-  "downloadCount": 1419,
+  "downloadCount": 1617,
   "isAiAssisted": "False"
 }

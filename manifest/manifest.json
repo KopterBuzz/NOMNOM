@@ -65,7 +65,7 @@
         }
       }
     ],
-    "downloadCount": 26968,
+    "downloadCount": 27909,
     "isAiAssisted": "False"
   },
   {
@@ -144,7 +144,7 @@
         }
       }
     ],
-    "downloadCount": 16410,
+    "downloadCount": 16653,
     "isAiAssisted": "False"
   },
   {
@@ -187,7 +187,7 @@
         }
       }
     ],
-    "downloadCount": 10819,
+    "downloadCount": 10904,
     "isAiAssisted": "False"
   },
   {
@@ -233,7 +233,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -268,7 +268,7 @@
         ]
       }
     ],
-    "downloadCount": 5780
+    "downloadCount": 6037
   },
   {
     "id": "AceCombatReloads",
@@ -322,7 +322,7 @@
         "hash": "sha256:f41a51c3597f1b465d4c1c0f2fb2cab0481478754953deeb8971faf57666acc7"
       }
     ],
-    "downloadCount": 936
+    "downloadCount": 1017
   },
   {
     "id": "AceOption",
@@ -411,7 +411,7 @@
         ]
       }
     ],
-    "downloadCount": 513
+    "downloadCount": 548
   },
   {
     "id": "AGR31Tenpin",
@@ -447,7 +447,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -602,7 +602,7 @@
         ]
       }
     ],
-    "downloadCount": 20066,
+    "downloadCount": 20394,
     "isAiAssisted": "False"
   },
   {
@@ -636,7 +636,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 10560,
+    "downloadCount": 10698,
     "isAiAssisted": "False"
   },
   {
@@ -678,7 +678,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-AircraftWaypoints/releases/download/v2.1.0/AircraftWaypoints.zip"
       }
     ],
-    "downloadCount": 3656,
+    "downloadCount": 3671,
     "isAiAssisted": "False"
   },
   {
@@ -738,7 +738,7 @@
         "hash": "bbcffdcba57d78f653a3f979ccf6c5280fc57501e8d314d032f7ea1a5ab50e9f"
       }
     ],
-    "downloadCount": 3234,
+    "downloadCount": 3278,
     "isAiAssisted": "False"
   },
   {
@@ -767,6 +767,15 @@
     "artifacts": [
       {
         "fileName": "AnyFactionLiveries.dll",
+        "version": "1.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/thexboxpc1/NO-any-faction-liverys/releases/download/1.1.0/AnyFactionLiveries.dll",
+        "hash": "sha256:d8c00455d4348f12c7fcf44c0e5c9a4a5b4c046bc8e12d23e597ee7ef35b6417"
+      },
+      {
+        "fileName": "AnyFactionLiveries.dll",
         "version": "1.0.0",
         "category": "release",
         "type": "plugin",
@@ -775,7 +784,7 @@
         "hash": "sha256:3d5f31c35999f79f86d1a4fb232ac0a347b2413a9fbaea8c3503256c1bc204fe"
       }
     ],
-    "downloadCount": 301
+    "downloadCount": 397
   },
   {
     "id": "Apex-6",
@@ -812,12 +821,12 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       }
     ],
-    "downloadCount": 7699,
+    "downloadCount": 7906,
     "isAiAssisted": "False"
   },
   {
@@ -932,7 +941,7 @@
         ]
       }
     ],
-    "downloadCount": 2208,
+    "downloadCount": 2253,
     "isAiAssisted": "False"
   },
   {
@@ -1107,7 +1116,7 @@
         ]
       }
     ],
-    "downloadCount": 667,
+    "downloadCount": 680,
     "isAiAssisted": "False"
   },
   {
@@ -1150,7 +1159,7 @@
         ]
       }
     ],
-    "downloadCount": 3789,
+    "downloadCount": 3865,
     "isAiAssisted": "False"
   },
   {
@@ -1285,7 +1294,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 2670
+    "downloadCount": 2934
   },
   {
     "id": "Aryx_F22E_StrikeRaptor.FCS",
@@ -1322,7 +1331,7 @@
         "dependencies": [
           {
             "id": "aryx.f22e",
-            "version": "1.0.5"
+            "version": "1.0.6"
           }
         ]
       },
@@ -1822,7 +1831,7 @@
         ]
       }
     ],
-    "downloadCount": 22222,
+    "downloadCount": 22872,
     "isAiAssisted": "True"
   },
   {
@@ -1852,6 +1861,19 @@
     "githubRepoName": "Aryx-F-16M",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Aryx_F16M_KingViper_1.2.6.dll",
+        "version": "1.2.6",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-F-16M/releases/download/1.2.6/Aryx_F16M_KingViper_1.2.6.dll",
+        "hash": "sha256:69187cb3b1a2b16de560ccc3f6cfebc68c497bcc7f090125d9331b4172bcaa4a",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.17"
+        }
+      },
       {
         "fileName": "Aryx_F16M_KingViper_1.2.5.dll",
         "version": "1.2.5",
@@ -2204,7 +2226,7 @@
         }
       }
     ],
-    "downloadCount": 134673,
+    "downloadCount": 140904,
     "isAiAssisted": "False"
   },
   {
@@ -2234,6 +2256,19 @@
     "githubRepoName": "Aryx_F22E_StrikeRaptor",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Aryx_F22E_StrikeRaptor_1.0.6.dll",
+        "version": "1.0.6",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx_F22E_StrikeRaptor/releases/download/1.0.6/Aryx_F22E_StrikeRaptor_1.0.6.dll",
+        "hash": "sha256:b2af1def7e84b05be5dddeca72b47471d07c4caf759d76b7a27cd3abcb314bd0",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.21"
+        }
+      },
       {
         "fileName": "Aryx_F22E_StrikeRaptor_1.0.5.dll",
         "version": "1.0.5",
@@ -2313,7 +2348,7 @@
         }
       }
     ],
-    "downloadCount": 45390,
+    "downloadCount": 51298,
     "isAiAssisted": "False"
   },
   {
@@ -2343,6 +2378,45 @@
     "githubRepoName": "Aryx-s-F-99-Shrike",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Aryx_F99_Shrike_1.1.7.dll",
+        "version": "1.1.7",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-s-F-99-Shrike/releases/download/1.1.7/Aryx_F99_Shrike_1.1.7.dll",
+        "hash": "sha256:13956e2b75d15b63e543ed911c55f2d09ad34c5bb9320366fc258f5edc54bf9e",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.19"
+        }
+      },
+      {
+        "fileName": "Aryx_F99_Shrike_1.1.6.dll",
+        "version": "1.1.6",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-s-F-99-Shrike/releases/download/1.1.6/Aryx_F99_Shrike_1.1.6.dll",
+        "hash": "sha256:6e53f29e1f0e0c23322adcbef7cd97ab60cc9a8eadfb9aa88cf3f36c36f13d8c",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.19"
+        }
+      },
+      {
+        "fileName": "Aryx_F99_Shrike_1.1.5.dll",
+        "version": "1.1.5",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-s-F-99-Shrike/releases/download/1.1.5/Aryx_F99_Shrike_1.1.5.dll",
+        "hash": "sha256:f6789d6422b3e653eb40b5b705e78867fc9d3d1a21b482226031275ca670ad4b",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.19"
+        }
+      },
       {
         "fileName": "Aryx_F99_Shrike_1.1.4.dll",
         "version": "1.1.4",
@@ -2500,7 +2574,7 @@
         }
       }
     ],
-    "downloadCount": 100228,
+    "downloadCount": 105545,
     "isAiAssisted": "False"
   },
   {
@@ -2843,7 +2917,7 @@
         }
       }
     ],
-    "downloadCount": 124671,
+    "downloadCount": 131129,
     "isAiAssisted": "False"
   },
   {
@@ -2873,6 +2947,32 @@
     "githubRepoName": "Aryx-MC260-Chimera",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Aryx_MC260_Chimera_1.2.7.1.dll",
+        "version": "1.2.7.1",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.0",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-MC260-Chimera/releases/download/1.2.7.1/Aryx_MC260_Chimera_1.2.7.1.dll",
+        "hash": "sha256:964f9ad04ac6602e20e80c4974217d5dbfb865f05782df78f01c0af83d2e7af1",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      },
+      {
+        "fileName": "Aryx_MC260_Chimera_1.2.7.dll",
+        "version": "1.2.7",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.0",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-MC260-Chimera/releases/download/1.2.7/Aryx_MC260_Chimera_1.2.7.dll",
+        "hash": "sha256:5fc1655115246adb017fa9aea2af4a0f98e416fe15f87e01497d4be1c57c997a",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      },
       {
         "fileName": "Aryx_MC260_Chimera_1.2.6.dll",
         "version": "1.2.6",
@@ -3264,7 +3364,7 @@
         }
       }
     ],
-    "downloadCount": 165088,
+    "downloadCount": 174955,
     "isAiAssisted": "False"
   },
   {
@@ -3399,7 +3499,7 @@
         }
       }
     ],
-    "downloadCount": 60365,
+    "downloadCount": 61114,
     "isAiAssisted": "False"
   },
   {
@@ -3495,7 +3595,7 @@
         }
       }
     ],
-    "downloadCount": 46859,
+    "downloadCount": 51877,
     "isAiAssisted": "False"
   },
   {
@@ -3578,7 +3678,7 @@
         }
       }
     ],
-    "downloadCount": 39809,
+    "downloadCount": 40765,
     "isAiAssisted": "False"
   },
   {
@@ -3608,6 +3708,19 @@
     "githubRepoName": "Aryx-RAH-72-Knockout",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Aryx_RAH_72_Knockout_1.1.3.dll",
+        "version": "1.1.3",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/Aryx-RAH-72-Knockout/releases/download/1.1.3/Aryx_RAH_72_Knockout_1.1.3.dll",
+        "hash": "sha256:9a3b747d065b356c8b65736f3892b56db064bc91c928dd1a57d2d0c0058d1b99",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.19"
+        }
+      },
       {
         "fileName": "Aryx_RAH_72_Knockout_1.1.2.dll",
         "version": "1.1.2",
@@ -3778,7 +3891,7 @@
         }
       }
     ],
-    "downloadCount": 101511,
+    "downloadCount": 103985,
     "isAiAssisted": "False"
   },
   {
@@ -3808,6 +3921,19 @@
     "githubRepoName": "AryxWeaponryPack",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "AryxWeaponsPack_1.1.4.dll",
+        "version": "1.1.4",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Aryx3D/AryxWeaponryPack/releases/download/1.1.4/AryxWeaponsPack_1.1.4.dll",
+        "hash": "sha256:474a10837da1152e3a1b266995904f798219b53548de8fb6c13c7415c1d402c0",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "1.8.21"
+        }
+      },
       {
         "fileName": "AryxWeaponsPack_1.1.3.dll",
         "version": "1.1.3",
@@ -4069,7 +4195,7 @@
         }
       }
     ],
-    "downloadCount": 80801,
+    "downloadCount": 89667,
     "isAiAssisted": "False"
   },
   {
@@ -4121,7 +4247,7 @@
         }
       }
     ],
-    "downloadCount": 6353,
+    "downloadCount": 6445,
     "isAiAssisted": "False"
   },
   {
@@ -4167,6 +4293,93 @@
     "isAiAssisted": "False"
   },
   {
+    "id": "baanish-armory",
+    "displayName": "baanish-armory",
+    "description": "Experimental weapons: the Eyeball-XL scout missile for the Medusa, the AGK-4 Lance laser-guided anti-armor rocket, the SAAM-18 Karambit cruise missile interceptor, and the LRMC carriers, which fly missiles to a distant target and release them close in. Needs Blueprinter; every player in a lobby needs the mod.",
+    "tags": [
+      "mod",
+      "weapons",
+      "blueprinter"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/baanish/baanish-armory#readme"
+      }
+    ],
+    "authors": [
+      "baanish"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "baanish",
+    "githubRepoName": "baanish-armory",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "baanish-armory-v0.6.1-nomm.zip",
+        "version": "0.6.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.6.1/baanish-armory-v0.6.1-nomm.zip",
+        "hash": "sha256:958537ea0106e1f2c2ab82fdb5b99831b077d053ec38de5174a66f45686e0caa",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "baanish-armory-v0.6.0-nomm.zip",
+        "version": "0.6.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.6.0/baanish-armory-v0.6.0-nomm.zip",
+        "hash": "sha256:ef0b311a98a0e92b6b260807b2eddb50370b2a81d58b5e33864c691d2a959fb0",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "baanish-armory-v0.5.3-nomm.zip",
+        "version": "0.5.3",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.5.3/baanish-armory-v0.5.3-nomm.zip",
+        "hash": "sha256:6fe428835942e8d2c04d775dba4268233d79d78c62750e38c9ca187673f0f3e5",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.0"
+          }
+        ]
+      },
+      {
+        "fileName": "baanish-armory-v0.5.1-nomm.zip",
+        "version": "0.5.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.5.1/baanish-armory-v0.5.1-nomm.zip",
+        "hash": "sha256:715b9920345eccd3903c3a60b494b8ff830990979dc35f7b3640447aacb5bc86",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.0.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 436
+  },
+  {
     "id": "baanish.centurion",
     "displayName": "MRB-100 Centurion",
     "description": "A heavy bomber and AWACS with a telescoping truss-braced wing, a laser C-RAM and nose, tail and dorsal radars. Spawns from medium hangars for both factions. Needs Blueprinter; every player in a lobby needs the mod.",
@@ -4190,6 +4403,36 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "Centurion-v0.4.1-nomm.zip",
+        "version": "0.4.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/baanish/MRB-100-Centurion/releases/download/v0.4.1/Centurion-v0.4.1-nomm.zip",
+        "hash": "sha256:6a6b9818fdd534f06a70e8e17e77976fdd17caf5987d9ab20b86a4f51da6015d",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "Centurion-v0.4.0-nomm.zip",
+        "version": "0.4.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/baanish/MRB-100-Centurion/releases/download/v0.4.0/Centurion-v0.4.0-nomm.zip",
+        "hash": "sha256:c0e2a09947cb2ecb8b82e3cd6525eb202504ccda7ff8e5cdf67d50a7297f1ac2",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
         "fileName": "Centurion-v0.3.1-nomm.zip",
         "version": "0.3.1",
         "category": "preRelease",
@@ -4200,7 +4443,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -4265,7 +4508,7 @@
         ]
       }
     ],
-    "downloadCount": 20162,
+    "downloadCount": 23853,
     "isAiAssisted": "False"
   },
   {
@@ -4302,7 +4545,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -4472,7 +4715,7 @@
         ]
       }
     ],
-    "downloadCount": 22531,
+    "downloadCount": 25060,
     "isAiAssisted": "False"
   },
   {
@@ -4514,7 +4757,7 @@
         ]
       }
     ],
-    "downloadCount": 1377,
+    "downloadCount": 1411,
     "imageUrl": "https://raw.githubusercontent.com/mosdef31/NO-Bay-Doors/main/images/baydoors_icon_512.png",
     "imageHash": "e1176dd966942df347c6a1724f351eac7114295a9bfe3e05fc3dd2bcd245d293",
     "isAiAssisted": "False"
@@ -4549,7 +4792,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 4519,
+    "downloadCount": 4530,
     "isAiAssisted": "False"
   },
   {
@@ -4715,7 +4958,7 @@
         }
       }
     ],
-    "downloadCount": 9586,
+    "downloadCount": 9797,
     "isAiAssisted": "False"
   },
   {
@@ -4744,28 +4987,43 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
-        "fileName": "F-117A-Nighthawk-v0.6.4.zip",
+        "fileName": "F-117A-Nighthawk-v0.9.0.zip",
+        "version": "0.9.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.9.0/F-117A-Nighthawk-v0.9.0.zip",
+        "hash": "sha256:e11e7794db35f93028ba116506e8401227e18b082bf046c794f80bb362ced00f",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "F-117A-Nighthawk-v0.6.4r2.zip",
         "version": "0.6.4",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.4/F-117A-Nighthawk-v0.6.4.zip",
-        "hash": "sha256:b7681ad63819725b0ce26929c523f048eb281f6527f436074e26f076572f2d21",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.4/F-117A-Nighthawk-v0.6.4r2.zip",
+        "hash": "sha256:1c3c0907d7556d03669659f46c9585e7f42051a112370c5a71aadf8f3930fc7a",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.6.0.zip",
+        "fileName": "F-117A-Nighthawk-v0.6.0r2.zip",
         "version": "0.6.0",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.0/F-117A-Nighthawk-v0.6.0.zip",
-        "hash": "sha256:0a571ebf95d908be718505d5c66922020f9fd6a6485b06ecdc80b401761999e8",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.0/F-117A-Nighthawk-v0.6.0r2.zip",
+        "hash": "sha256:eb61a7761b2daceda79e1785b813be503e847be56d78dbdd035a5810ac315d1c",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4774,13 +5032,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.5.1.zip",
+        "fileName": "F-117A-Nighthawk-v0.5.1r2.zip",
         "version": "0.5.1",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.1/F-117A-Nighthawk-v0.5.1.zip",
-        "hash": "sha256:c5e232b9f8a7c7f1290d322fe768f8182e1e9da8c16c50d286d3043117ca2fc2",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.1/F-117A-Nighthawk-v0.5.1r2.zip",
+        "hash": "sha256:13a9a3a52690d9a5835469a443cda62c70be1c04c4eaa0034b734438c61803d2",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4789,13 +5047,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.5.0.zip",
+        "fileName": "F-117A-Nighthawk-v0.5.0r2.zip",
         "version": "0.5.0",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.0/F-117A-Nighthawk-v0.5.0.zip",
-        "hash": "sha256:df7b1dfb7c0fd6387fbf210d4e0dbfd93a3fc948b515b28b2f4b76b488e29f81",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.0/F-117A-Nighthawk-v0.5.0r2.zip",
+        "hash": "sha256:7eaa90588bcbcc8c6c6599f226aa4c6be075d8542846572ce19057875aa04bd2",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4804,13 +5062,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.4.100.zip",
+        "fileName": "F-117A-Nighthawk-v0.4.100r2.zip",
         "version": "0.4.100",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.100/F-117A-Nighthawk-v0.4.100.zip",
-        "hash": "sha256:3647c7ff25b20ecf8d7bbb04d174905175720cd7b13b5d8850aed8bf76aaa871",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.100/F-117A-Nighthawk-v0.4.100r2.zip",
+        "hash": "sha256:746a2ed0fded42015c957044305d59968939b022892f5c7ab4d43d01dbacb264",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4819,13 +5077,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.4.99.zip",
+        "fileName": "F-117A-Nighthawk-v0.4.99r2.zip",
         "version": "0.4.99",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.99/F-117A-Nighthawk-v0.4.99.zip",
-        "hash": "sha256:a0c8164f84746639e51eac6fcc74dbf0372c9e05093992d2cadde05522e7a398",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.99/F-117A-Nighthawk-v0.4.99r2.zip",
+        "hash": "sha256:c0280204865d8be45c3f7c1fd20f363cd5c5d6fa75124a027db5b9d912f15c6f",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4834,13 +5092,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.4.92.zip",
+        "fileName": "F-117A-Nighthawk-v0.4.92r2.zip",
         "version": "0.4.92",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.92/F-117A-Nighthawk-v0.4.92.zip",
-        "hash": "sha256:0f368dcc027caf75e16ccf99f8306b95748880289a15173090d5155cae0c52e8",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.92/F-117A-Nighthawk-v0.4.92r2.zip",
+        "hash": "sha256:e39beebc4753aa979d8a0e12e0965a47618db554aa383c2a1b0fc8a2edabdaf6",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4849,13 +5107,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.4.91.zip",
+        "fileName": "F-117A-Nighthawk-v0.4.91r2.zip",
         "version": "0.4.91",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.91/F-117A-Nighthawk-v0.4.91.zip",
-        "hash": "sha256:b911d183c51997288ce9db12f60791388ad4a5adb434711153154ee0969547dd",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.91/F-117A-Nighthawk-v0.4.91r2.zip",
+        "hash": "sha256:d8370d99962207ad079395c347ed7c1cf0eed5a0b9b3019888fa3581f05c71b1",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4864,13 +5122,13 @@
         ]
       },
       {
-        "fileName": "F-117A-Nighthawk-v0.4.90.zip",
+        "fileName": "F-117A-Nighthawk-v0.4.90r2.zip",
         "version": "0.4.90",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.90/F-117A-Nighthawk-v0.4.90.zip",
-        "hash": "sha256:9947641c9be635be081b2c6b2dc54beaf44c364ddaa2725827475c0475d7a1b0",
+        "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.90/F-117A-Nighthawk-v0.4.90r2.zip",
+        "hash": "sha256:b58bf2042cd93af521fff40e10bfaac250a7843682cb9f4f06eb11669cfa8982",
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
@@ -4879,10 +5137,10 @@
         ]
       }
     ],
-    "downloadCount": 27320,
-    "imageUrl": "https://raw.githubusercontent.com/blacknight2u/nuclear-option-f117/cceb334cf031e52d9bce063043d6e1da6191b268/Store/F117A-Nighthawk-NOMM.png",
-    "imageHash": "174ed28bfccdf5aeb623940144b9f2c3763305f86088256fed9abf89a34f5728",
-    "isAiAssisted": "False"
+    "downloadCount": 883,
+    "isAiAssisted": "False",
+    "imageUrl": "https://raw.githubusercontent.com/blacknight2u/nuclear-option-f117/v0.6.4/Store/F117A-Nighthawk-NOMM.png",
+    "imageHash": "174ed28bfccdf5aeb623940144b9f2c3763305f86088256fed9abf89a34f5728"
   },
   {
     "id": "blacknight2u.sarhcontrol",
@@ -4911,45 +5169,63 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
-        "fileName": "SARHControl-v0.5.3.zip",
+        "fileName": "SARHControl-v0.5.5.zip",
+        "version": "0.5.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.5/SARHControl-v0.5.5.zip",
+        "hash": "sha256:a92a5ea0a88c81839cb5b6cb71fb1a5ef7e9d00a7e4e0ac9c86f14a560523700"
+      },
+      {
+        "fileName": "SARHControl-v0.5.4r2.zip",
+        "version": "0.5.4",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.4/SARHControl-v0.5.4r2.zip",
+        "hash": "sha256:cb39f44f084ce1e2d05e4b731600e308a68c756890995fa9eaee30996c68edf2"
+      },
+      {
+        "fileName": "SARHControl-v0.5.3r2.zip",
         "version": "0.5.3",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.3/SARHControl-v0.5.3.zip",
-        "hash": "sha256:aa67f946062076845d1042f6d24397287451e07725610ca1735378b85b264eda"
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.3/SARHControl-v0.5.3r2.zip",
+        "hash": "sha256:a5f694c55023b6fd0817b5eca6d3021eca9c573b6aa6fce27e88ad4f79eecaf8"
       },
       {
-        "fileName": "SARHControl-v0.5.2.zip",
+        "fileName": "SARHControl-v0.5.2r2.zip",
         "version": "0.5.2",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.2/SARHControl-v0.5.2.zip",
-        "hash": "sha256:24215328d5b8a41542fe877bd081e5689be41017fa5183bbe7536ec8de30ddf6"
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.2/SARHControl-v0.5.2r2.zip",
+        "hash": "sha256:1afee6a4294a9964c18ff4f4e86d34be9ab78b664d55e26c054b705624116557"
       },
       {
-        "fileName": "SARHControl-v0.5.1.zip",
+        "fileName": "SARHControl-v0.5.1r2.zip",
         "version": "0.5.1",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.1",
-        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.1/SARHControl-v0.5.1.zip",
-        "hash": "sha256:eb96fee5f5d05229d4473f42c40e613d444b38f43a3caf001862592c811b1fed"
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.1/SARHControl-v0.5.1r2.zip",
+        "hash": "sha256:94dc5012617879d2fd1e02376356f17d76fa2ded946138af37a00dc70a8b75ad"
       },
       {
-        "fileName": "SARHControl-v0.5.0.zip",
+        "fileName": "SARHControl-v0.5.0r2.zip",
         "version": "0.5.0",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.1",
-        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.0/SARHControl-v0.5.0.zip",
-        "hash": "sha256:f7c7aa9a0d83c92cadcdf53a80fc171372662070f086e14a9cb855c982c725ba",
+        "downloadUrl": "https://github.com/blacknight2u/NuclearOption-RadarMissileControl/releases/download/v0.5.0/SARHControl-v0.5.0r2.zip",
+        "hash": "sha256:54e2abee93b5f1e69f92e08c2b61df5f479d99a45fc571c5e51cdf607bbb735a",
         "dependencies": [],
         "incompatibilities": []
       }
     ],
-    "downloadCount": 874,
+    "downloadCount": 90,
     "isAiAssisted": "False"
   },
   {
@@ -5029,7 +5305,57 @@
         "hash": "sha256:d97a04ddad4d6109de624329e0f61cf2d7624f67cdef57b087836c020bfc24df"
       }
     ],
-    "downloadCount": 1001
+    "downloadCount": 1246
+  },
+  {
+    "id": "blueprinter.hydra",
+    "displayName": "FQ-102 Hydra",
+    "description": "The FQ-102 Hydra is a small, single-engine combat drone designed to operate without a runway. Boosted into the air by rockets, it can be deployed from forward airstrips, helipads and destroyers where conventional aircraft cannot operate. Though lightly armed and fragile, it is cheap and hard to spot on radar, making it effective at supporting crewed aircraft in combat.",
+    "tags": [
+      "mod",
+      "aircraft",
+      "blueprinter",
+      "p2082"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Primeva2082/hydra/blob/main/README.md"
+      },
+      {
+        "name": "2082 discord",
+        "url": "https://discord.gg/qqMwyr2qxR"
+      }
+    ],
+    "authors": [
+      "Dani",
+      "offiry",
+      "errorbyte",
+      "javiairplane",
+      "Phoenix1509",
+      "the 2082 science team"
+    ],
+    "githubOwner": "Primeva2082",
+    "githubRepoName": "hydra",
+    "autoUpdateArtifacts": "True",
+    "artifacts": [
+      {
+        "fileName": "Hydra.dll",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Primeva2082/hydra/releases/download/1.0.0/Hydra.dll",
+        "hash": "sha256:08292aeb461ce94588621699f4951a5aa795b39c982ff8967fca83ef7f210ffa",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      }
+    ],
+    "isClientOrServer": "Both",
+    "isAiAssisted": "False",
+    "downloadCount": 2008
   },
   {
     "id": "blueprinter.kestrel",
@@ -5112,7 +5438,7 @@
         }
       }
     ],
-    "downloadCount": 60225,
+    "downloadCount": 61062,
     "isAiAssisted": "False"
   },
   {
@@ -5128,7 +5454,7 @@
     "urls": [
       {
         "name": "info",
-        "url": "https://github.com/Combat787/ternion/blob/main/README.md"
+        "url": "https://github.com/Primeva2082/ternion/blob/main/README.md"
       },
       {
         "name": "2082 discord",
@@ -5149,25 +5475,51 @@
       "olivefox",
       "the 2082 science team"
     ],
-    "githubOwner": "Combat787",
+    "githubOwner": "Primeva2082",
     "githubRepoName": "ternion",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "FS-3.Ternion_1.1.1.nobp",
+        "version": "1.1.1",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.1.1/FS-3.Ternion_1.1.1.nobp",
+        "hash": "sha256:f63e1ada4e0896a57ee4972d161a929f731efd716fcfc48fa0510d4b6796c069",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      },
+      {
+        "fileName": "FS-3.Ternion_1.1.0.nobp",
+        "version": "1.1.0",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.1.0/FS-3.Ternion_1.1.0.nobp",
+        "hash": "sha256:da13b4ea32f84ac888c9c1f877d7f26617a68dbc0eef3ab874dc15f9a13f8bfe",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      },
       {
         "fileName": "FS-3.Ternion_1.0.1.nobp",
         "version": "1.0.1",
         "category": "release",
         "type": "addon",
         "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/Combat787/ternion/releases/download/1.0.1/FS-3.Ternion_1.0.1.nobp",
+        "downloadUrl": "https://github.com/Primeva2082/ternion/releases/download/1.0.1/FS-3.Ternion_1.0.1.nobp",
         "hash": "sha256:f8ddd073b7590f4e801edb11a3facc9fefa58e53260b4524ba7b271d0739b1fd",
         "extends": {
           "id": "com.nikkorap.blueprinter",
-          "version": "1.8.21"
+          "version": "2.2.1"
         }
       }
     ],
-    "downloadCount": 38135,
+    "downloadCount": 45055,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -5399,7 +5751,7 @@
         }
       }
     ],
-    "downloadCount": 69491,
+    "downloadCount": 70260,
     "isAiAssisted": "False"
   },
   {
@@ -5435,7 +5787,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ],
         "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/v0.5.10/FS-20-Vortex-Family.zip",
@@ -5548,7 +5900,7 @@
         }
       }
     ],
-    "downloadCount": 3126,
+    "downloadCount": 3168,
     "isAiAssisted": "False"
   },
   {
@@ -5578,6 +5930,15 @@
     "isAiAssisted": "False",
     "artifacts": [
       {
+        "fileName": "CCIPNukeArm-v1.0.1.dll",
+        "version": "1.0.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/the-cat-d/CCIPNukeArm/releases/download/v1.0.1/CCIPNukeArm-v1.0.1.dll",
+        "hash": "sha256:e711253f8fe5b472b9578500e4d8ed63d97a18cb500e8ba1de6894546dbb12f0"
+      },
+      {
         "type": "plugin",
         "fileName": "CCIPNukeArm-v1.0.0.dll",
         "downloadUrl": "https://github.com/the-cat-d/CCIPNukeArm/releases/download/v1.0.0/CCIPNukeArm-v1.0.0.dll",
@@ -5587,7 +5948,7 @@
         "hash": "sha256:6212e8d17a925ceb4c08c44aa45aa3293bc75a6867c57cb3ae6f99f167e09df4"
       }
     ],
-    "downloadCount": 748,
+    "downloadCount": 1062,
     "imageUrl": "https://raw.githubusercontent.com/the-cat-d/CCIPNukeArm/refs/heads/master/Assets/modIcon.png",
     "imageHash": "5e0881ced4b17bc76493d89ed3703a5606dd2ef261f50faa5b4d3ddb8ee43bc2"
   },
@@ -5623,7 +5984,7 @@
         "hash": "sha256:6dee4b2501f10dc0339f4e3aa577341c5bb12aebe858a173c1f5333984949f94"
       }
     ],
-    "downloadCount": 1180,
+    "downloadCount": 1202,
     "isAiAssisted": "False"
   },
   {
@@ -5697,8 +6058,58 @@
         "hash": "sha256:3097cf591bfeea1099ff3a5e2bb61ed64a88a4221174d2f80e8a9d6705edeff4"
       }
     ],
-    "downloadCount": 3103,
+    "downloadCount": 3177,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "cade.fortress",
+    "displayName": "J_Stahls Vehicle and Weapon pack",
+    "description": "Six aircraft with 102 loadouts and five finishes each. Fly the HB-6 Citadel, KT-6 Mammoth, Mi-26T2 Halo, VT-22 Petrel, MP-41 Kittiwake and DSB-LK Vesper. Includes six-engine reheat for the Vesper, revised landing gear and more responsive local damage. Solo play recommended.",
+    "tags": [
+      "Aircraft",
+      "Bomber",
+      "Transport",
+      "Helicopter",
+      "Blueprinter"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/JStahl02/nuclear-option-fortress"
+      },
+      {
+        "name": "releases",
+        "url": "https://github.com/JStahl02/nuclear-option-fortress/releases"
+      }
+    ],
+    "authors": [
+      "Cade"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "JStahl02",
+    "githubRepoName": "nuclear-option-fortress",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "Fortress-NOMM.zip",
+    "artifacts": [
+      {
+        "fileName": "Fortress-NOMM.zip",
+        "version": "0.10.9",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/JStahl02/nuclear-option-fortress/releases/download/v0.10.9/Fortress-NOMM.zip",
+        "hash": "sha256:50790dc68e0fe5ee5c6ff2a9685256201d8a0b6980ea62b5fb4a7b9e784bab91",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ],
+        "incompatibilities": []
+      }
+    ],
+    "downloadCount": 219
   },
   {
     "id": "CameraPresets",
@@ -5731,7 +6142,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1218,
+    "downloadCount": 1221,
     "isAiAssisted": "False"
   },
   {
@@ -5773,7 +6184,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 3009,
+    "downloadCount": 3015,
     "isAiAssisted": "False"
   },
   {
@@ -5809,7 +6220,7 @@
         "hash": "sha256:259cd6f69804b68691e20a4e41800db32c5f4daab85e44358b25b0c1221672cf"
       }
     ],
-    "downloadCount": 1214,
+    "downloadCount": 1260,
     "isAiAssisted": "False"
   },
   {
@@ -5991,7 +6402,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 2838,
+    "downloadCount": 2854,
     "isAiAssisted": "False"
   },
   {
@@ -6053,7 +6464,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 2906,
+    "downloadCount": 2925,
     "isAiAssisted": "False"
   },
   {
@@ -6088,7 +6499,7 @@
         "hash": "sha256:08b7cd5ce9a8688de7c3acc4832288a03f4f654de405aadf204283fb03ef75b1"
       }
     ],
-    "downloadCount": 1914,
+    "downloadCount": 1929,
     "isAiAssisted": "False"
   },
   {
@@ -6152,8 +6563,42 @@
         }
       }
     ],
-    "downloadCount": 12743,
+    "downloadCount": 13149,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "CinemaCinematicCameraMode",
+    "displayName": "CinemaCinematicCameraMode",
+    "description": "Reworks Nuclear Option's TV camera with 60 configurable cinematic shots, dynamic shot selection, manual playback, and customizable camera composition, zoom, FOV and roll settings.",
+    "tags": [
+      "Camera",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/SudoRav/CinemaCinematicCameraMode"
+      }
+    ],
+    "authors": [
+      "SudoRav"
+    ],
+    "githubOwner": "SudoRav",
+    "githubRepoName": "CinemaCinematicCameraMode",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "CinemaCinematicCameraMode_0.8.17.7z",
+        "version": "0.8.17",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/SudoRav/CinemaCinematicCameraMode/releases/download/v0.8.17/CinemaCinematicCameraMode_0.8.17.7z",
+        "hash": "sha256:35E33A486136EE56648AA7292D2EC0700AD596BEDE8FE60B6B23E72CA99CEC40"
+      }
+    ],
+    "downloadCount": 14
   },
   {
     "id": "Circuit-Breaker",
@@ -6191,7 +6636,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -6211,7 +6656,7 @@
         ]
       }
     ],
-    "downloadCount": 2273,
+    "downloadCount": 2307,
     "isAiAssisted": "False"
   },
   {
@@ -6243,6 +6688,15 @@
     "artifacts": [
       {
         "fileName": "CNO-EVIL-NOMM.zip",
+        "version": "1.1.8",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/croezus/CNO-EVIL/releases/download/v1.1.8/CNO-EVIL-NOMM.zip",
+        "hash": "sha256:5248619f5aeedf0313a3a480855ec252df1f37b04a0864dc1ff2d046e10189ac"
+      },
+      {
+        "fileName": "CNO-EVIL-NOMM.zip",
         "version": "1.1.7.1",
         "category": "release",
         "type": "plugin",
@@ -6269,7 +6723,7 @@
         "hash": "sha256:d3ee7cf5ad244ee6545df1d87ac2f3e410193c7dee660e575580c60b4b0230e8"
       }
     ],
-    "downloadCount": 558
+    "downloadCount": 782
   },
   {
     "id": "codyrm2014.lah38goshawk",
@@ -6308,7 +6762,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1153
+    "downloadCount": 1456
   },
   {
     "id": "com.basicGrowl",
@@ -6392,7 +6846,7 @@
         "hash": "sha256:837dfb023b5ba23d8ac9683ec23b03b3d6a7d35c3e2c4ed97ac9cd9187baca13"
       }
     ],
-    "downloadCount": 6765,
+    "downloadCount": 6830,
     "isAiAssisted": "False"
   },
   {
@@ -6422,11 +6876,29 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "com.bigloude.notacmap_v1.5.0.zip",
+        "version": "1.5.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.5.0/com.bigloude.notacmap_v1.5.0.zip",
+        "hash": "sha256:843b0100e30b1a7fb9d88b142cf341fc7711958949ab0375bac862112f737321"
+      },
+      {
+        "fileName": "com.bigloude.notacmap_v1.4.2.zip",
+        "version": "1.4.2",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.4.2/com.bigloude.notacmap_v1.4.2.zip",
+        "hash": "sha256:4b6e52dc8d6d5ba0049396070c83684be36f0d4123d45711e90f408e3d20ebe2"
+      },
+      {
         "fileName": "com.bigloude.notacmap_v1.4.1.zip",
         "version": "1.4.1",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35.2",
         "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.4.1/com.bigloude.notacmap_v1.4.1.zip",
         "hash": "sha256:eba89ed1cbc5c27a223ddc27bd6dea3445994a6ffde65dcf262a342434de0a39"
       },
@@ -6521,7 +6993,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 1716,
+    "downloadCount": 1975,
     "imageUrl": "https://raw.githubusercontent.com/Big-LouDE/NOTacMap/63b7a4b1dde6dca567f041b475d57cd90fcdfcc9/thunderstore/icon.png",
     "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359",
     "isAiAssisted": "False"
@@ -6585,7 +7057,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 1578,
+    "downloadCount": 1611,
     "isAiAssisted": "False"
   },
   {
@@ -6633,7 +7105,7 @@
         "hash": "sha256:a8eb2977c421c0082fbfe7ba78d959ee52c54dc3d5e2919a04e9db8cae0736fc"
       }
     ],
-    "downloadCount": 259
+    "downloadCount": 319
   },
   {
     "id": "com.darkskies.factiongate",
@@ -6694,7 +7166,7 @@
         ]
       }
     ],
-    "downloadCount": 141
+    "downloadCount": 151
   },
   {
     "id": "com.dsr.nors",
@@ -6826,7 +7298,7 @@
         "hash": "sha256:4b4211b339eda6c48142bcf9c190ed322acf3cfe2fefdfa3898af379e82dbd47"
       }
     ],
-    "downloadCount": 5546,
+    "downloadCount": 5606,
     "imageUrl": "https://raw.githubusercontent.com/NORehabRocket/NORS---Nuclear-Option-Radio-System/refs/heads/main/icon.png",
     "imageHash": "ea6fda81798f846fbadea9cb6dc55b305277a4418686006cba39100476597a94",
     "isAiAssisted": "False"
@@ -6871,7 +7343,7 @@
         "hash": "sha256:03858353393143de47bf3043910129e803458de6c80fac29b1b3c8f7a868f5ef"
       }
     ],
-    "downloadCount": 3604,
+    "downloadCount": 3641,
     "isAiAssisted": "False"
   },
   {
@@ -6942,7 +7414,7 @@
         "hash": "sha256:1ce74fc011e60199c4f98ca8c05d154e5be21470e0ebc336097890ac9f49a4da"
       }
     ],
-    "downloadCount": 5764,
+    "downloadCount": 5896,
     "isAiAssisted": "False"
   },
   {
@@ -7028,7 +7500,7 @@
         ]
       }
     ],
-    "downloadCount": 2430,
+    "downloadCount": 2460,
     "isAiAssisted": "False"
   },
   {
@@ -7084,7 +7556,7 @@
         ]
       }
     ],
-    "downloadCount": 3227,
+    "downloadCount": 3271,
     "isAiAssisted": "False"
   },
   {
@@ -7155,7 +7627,7 @@
         ]
       }
     ],
-    "downloadCount": 7667,
+    "downloadCount": 7709,
     "isAiAssisted": "False"
   },
   {
@@ -7198,7 +7670,7 @@
         "hash": "sha256:24b75fbcd9b8e930f3edfde6879549d72d90b9083d7a386a9305d4c3e9dc6635"
       }
     ],
-    "downloadCount": 2152,
+    "downloadCount": 2180,
     "isAiAssisted": "False"
   },
   {
@@ -7238,7 +7710,7 @@
         ]
       }
     ],
-    "downloadCount": 727,
+    "downloadCount": 733,
     "isAiAssisted": "False"
   },
   {
@@ -7312,7 +7784,7 @@
         ]
       }
     ],
-    "downloadCount": 856,
+    "downloadCount": 867,
     "isAiAssisted": "False"
   },
   {
@@ -7364,7 +7836,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 4478,
+    "downloadCount": 4563,
     "isAiAssisted": "False"
   },
   {
@@ -7403,7 +7875,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -7453,7 +7925,7 @@
         ]
       }
     ],
-    "downloadCount": 698
+    "downloadCount": 725
   },
   {
     "id": "com.minec.bote2082compat",
@@ -7512,7 +7984,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 2309
+    "downloadCount": 2446
   },
   {
     "id": "com.minec.CameraImprovements",
@@ -7545,7 +8017,7 @@
         "hash": "sha256:ceca2a5c7c816187da113d34dd6d07c2903ddedac0f5f8deefd03388d916b5ef"
       }
     ],
-    "downloadCount": 425,
+    "downloadCount": 433,
     "isAiAssisted": "False"
   },
   {
@@ -7595,7 +8067,7 @@
         ]
       }
     ],
-    "downloadCount": 303,
+    "downloadCount": 311,
     "isAiAssisted": "False"
   },
   {
@@ -7636,7 +8108,7 @@
         ]
       }
     ],
-    "downloadCount": 115,
+    "downloadCount": 118,
     "isAiAssisted": "False"
   },
   {
@@ -7678,7 +8150,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -7713,7 +8185,7 @@
         ]
       }
     ],
-    "downloadCount": 7581,
+    "downloadCount": 7699,
     "isAiAssisted": "False"
   },
   {
@@ -7755,7 +8227,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -7790,7 +8262,7 @@
         ]
       }
     ],
-    "downloadCount": 6852,
+    "downloadCount": 6957,
     "isAiAssisted": "False"
   },
   {
@@ -7832,7 +8304,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -7882,7 +8354,7 @@
         ]
       }
     ],
-    "downloadCount": 10841,
+    "downloadCount": 11000,
     "isAiAssisted": "False"
   },
   {
@@ -7924,7 +8396,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -7989,7 +8461,7 @@
         ]
       }
     ],
-    "downloadCount": 11703,
+    "downloadCount": 11901,
     "isAiAssisted": "False"
   },
   {
@@ -8017,6 +8489,15 @@
     "githubRepoName": "NOBlueprinter-Releases",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Blueprinter_2.2.1.dll",
+        "version": "2.2.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/nikkorap/NOBlueprinter-Releases/releases/download/2.2.1/Blueprinter_2.2.1.dll",
+        "hash": "sha256:e230fd3a2800d3a16123a0d143f27c986386aab4dfe7728c07c591b04ebc7cb8"
+      },
       {
         "fileName": "Blueprinter_2.2.0.dll",
         "version": "2.2.0",
@@ -8126,7 +8607,7 @@
         "hash": "sha256:c5acfa50210aca58ff226b9a07c82f11aed14553c97a31b8d5042862ab0ee1eb"
       }
     ],
-    "downloadCount": 146352,
+    "downloadCount": 155489,
     "isAiAssisted": "False"
   },
   {
@@ -8196,7 +8677,7 @@
         "category": "release"
       }
     ],
-    "downloadCount": 4323,
+    "downloadCount": 4347,
     "isAiAssisted": "False"
   },
   {
@@ -8230,7 +8711,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 6599,
+    "downloadCount": 6727,
     "isAiAssisted": "False"
   },
   {
@@ -8270,7 +8751,7 @@
         ]
       }
     ],
-    "downloadCount": 1864,
+    "downloadCount": 1884,
     "isAiAssisted": "False"
   },
   {
@@ -8312,8 +8793,75 @@
         "hash": "sha256:9306a73e73b2376b69096bc7bbad5b0a81e605f104a10c96755735e0c38bd919"
       }
     ],
-    "downloadCount": 5094,
+    "downloadCount": 5183,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "com.ruwing.nuclearoption",
+    "displayName": "RuWing — Russian Language Pack",
+    "description": "Русификатор Nuclear Option. Переключение языка в настройках игры, кириллица и подгонка подписей под размер элементов интерфейса.",
+    "tags": [
+      "mod",
+      "QoL",
+      "Localization"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/MrKotomay/RuWing"
+      }
+    ],
+    "authors": [
+      "MrKotomay"
+    ],
+    "githubOwner": "MrKotomay",
+    "githubRepoName": "RuWing",
+    "autoUpdateArtifacts": "True",
+    "isClientOrServer": "Client",
+    "isAiAssisted": "True",
+    "releaseAssetName": "RuWing.dll",
+    "artifacts": [
+      {
+        "fileName": "RuWing.dll",
+        "version": "0.2.5",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/kor1chW/RuWing/releases/download/v0.2.5/RuWing.dll",
+        "hash": "sha256:3226670f436cf955402a8212cf206be7302b1126cb49761b2164e35cf91220de",
+        "incompatibilities": [
+          {
+            "id": "Rusifikator-NuclearOption-GroundControl",
+            "version": "1.0.1"
+          },
+          {
+            "id": "LocalizationPatch.Russian",
+            "version": "3.5.1"
+          }
+        ]
+      },
+      {
+        "fileName": "RuWing.dll",
+        "version": "0.2.3",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/MrKotomay/RuWing/releases/download/v0.2.3/RuWing.dll",
+        "hash": "sha256:d14b17a752995dfe567edf6ed0a02d4c9e4518035a87b7bad85a0037f354cbc4",
+        "dependencies": [],
+        "incompatibilities": [
+          {
+            "id": "Rusifikator-NuclearOption-GroundControl",
+            "version": "1.0.1"
+          },
+          {
+            "id": "LocalizationPatch.Russian",
+            "version": "3.5.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 22
   },
   {
     "id": "dani.AH31Kukri",
@@ -8384,7 +8932,7 @@
         "hash": "sha256:1a396e7c9474a7b20333e1b1efb0c34eacedff9b57923ce6e67e680aac6cb014"
       }
     ],
-    "downloadCount": 23593,
+    "downloadCount": 24520,
     "isAiAssisted": "False"
   },
   {
@@ -8421,7 +8969,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 6031
+    "downloadCount": 6605
   },
   {
     "id": "DelamereAerospace_weapons_pack",
@@ -8459,7 +9007,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 4759
+    "downloadCount": 4872
   },
   {
     "id": "dev.dikka.nuclearconnectivity",
@@ -8555,7 +9103,7 @@
         "hash": "sha256:0511ebb64fd6da8fef8780c4dcd81d8b9bc7e54d203ac55503b0813fe22c022b"
       }
     ],
-    "downloadCount": 248,
+    "downloadCount": 263,
     "isAiAssisted": "True"
   },
   {
@@ -8652,7 +9200,7 @@
         "hash": "sha256:1f572f62540d4cc7da88bf4555930330cc2540c323c64368f1fb53f29fa2a285"
       }
     ],
-    "downloadCount": 256,
+    "downloadCount": 281,
     "isAiAssisted": "True"
   },
   {
@@ -8750,7 +9298,7 @@
         "hash": "sha256:e6ae546f635beb2e37b8b2fc6e193689eb39cb13c46d8a1861f6e6ed0cd637bd"
       }
     ],
-    "downloadCount": 3127,
+    "downloadCount": 3429,
     "isAiAssisted": "True"
   },
   {
@@ -8848,7 +9396,7 @@
         "hash": "sha256:7735bd4cda0cd26193a39b7e7bef67eb83ab4eaedec36eef452a56f640bdbd16"
       }
     ],
-    "downloadCount": 1163,
+    "downloadCount": 1336,
     "isAiAssisted": "True"
   },
   {
@@ -8909,7 +9457,7 @@
         "hash": "sha256:e834ad02cfee34de3c256f215b2630c3fc3a93940fe02e9451bc8f3e880dc44c"
       }
     ],
-    "downloadCount": 267,
+    "downloadCount": 281,
     "isAiAssisted": "True"
   },
   {
@@ -8971,7 +9519,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 962
+    "downloadCount": 1131
   },
   {
     "id": "dev.dikka.nuclearmappan",
@@ -9023,7 +9571,7 @@
         "hash": "sha256:57ed0c2c3a0577d437f3de4cebc859ed4d81f856e5c49935037e780d2b103d98"
       }
     ],
-    "downloadCount": 191
+    "downloadCount": 221
   },
   {
     "id": "dev.dikka.nuclearmapplayernames",
@@ -9130,7 +9678,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 994
+    "downloadCount": 1094
   },
   {
     "id": "dev.dikka.nuclearmaptrails",
@@ -9236,7 +9784,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 603
+    "downloadCount": 675
   },
   {
     "id": "dev.dikka.nuclearmfdweapons",
@@ -9325,7 +9873,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 859
+    "downloadCount": 883
   },
   {
     "id": "dev.dikka.nuclearminimap",
@@ -9432,7 +9980,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 694
+    "downloadCount": 794
   },
   {
     "id": "dev.dikka.nuclearnightvision",
@@ -9494,7 +10042,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 516
+    "downloadCount": 604
   },
   {
     "id": "dev.dikka.nuclearsatellitemap",
@@ -9555,7 +10103,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 940
+    "downloadCount": 1083
   },
   {
     "id": "dev.dikka.nuclearsounds",
@@ -9634,7 +10182,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 726
+    "downloadCount": 745
   },
   {
     "id": "dev.dikka.nuclearspectator",
@@ -9705,7 +10253,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 361
+    "downloadCount": 407
   },
   {
     "id": "dev.dikka.nucleartargeting",
@@ -9802,7 +10350,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 415
+    "downloadCount": 458
   },
   {
     "id": "dev.dikka.nucleartrackage",
@@ -9899,7 +10447,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1366
+    "downloadCount": 1537
   },
   {
     "id": "dev.dikka.nuclearunits",
@@ -9996,7 +10544,77 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 532
+    "downloadCount": 575
+  },
+  {
+    "id": "evictor.a55b",
+    "displayName": "A-55B Evictor",
+    "description": "The Evictor is a variable-sweep, twin-engine supersonic Interdictor specializing in high-speed, low-altitude attacks. A crew escape capsule protects the pilot from Mach 1+ speeds, and a spacious bomb bay provides ample room for munitions while its 8 wing pylons allow for a maximum exterior payload of 11,000kg. It also features 2 side bays on the nose for defensive heat-seeking missiles.",
+    "tags": [
+      "mod",
+      "aircraft",
+      "blueprinter",
+      "strike"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/MangoHabanero99/A55B-Evictor"
+      },
+      {
+        "name": "discord",
+        "url": "https://discord.com/channels/1566773809032331327/1583670962082160792"
+      }
+    ],
+    "authors": [
+      "MangoHabanero99"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "MangoHabanero99",
+    "githubRepoName": "A55B-Evictor",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "A-55B_Evictor_0.1.1.dll",
+        "version": "0.1.1",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/0.1.1/A-55B_Evictor_0.1.1.dll",
+        "hash": "sha256:b6a113c5fb493df61891f89312924c0f8bd8372811a0b0c49a7be539d2efc57d",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "A-55B_Evictor_0.1.0.dll",
+        "version": "0.1.0",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/0.1.0/A-55B_Evictor_0.1.0.dll",
+        "hash": "sha256:67518109271839aebf28c23d5c5fc6ac4dd021144840b58f6ca316c23e1db4fb",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.0"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 978
   },
   {
     "id": "F16VaporTuner",
@@ -10031,17 +10649,55 @@
         "dependencies": [
           {
             "id": "aryx.f16m",
-            "version": "1.2.5"
+            "version": "1.2.6"
           },
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       }
     ],
-    "downloadCount": 19491,
+    "downloadCount": 19726,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "F4PhantomMod",
+    "displayName": "Molly's F-4E Phantom II",
+    "description": "Custom McDonnell Douglas F-4E Phantom II aircraft mod with interactive 3D front cockpit, 4-tier rear-cockpit WSO voice and tactical systems, Agile Eagle slats, 12-zone structural break & cockpit battle damage, J79 variable nozzles, Pave Spike, F-4G Wild Weasel chin jammer, SUU-23/A & GPU-5/A gun pods, BLU-27/B napalm, and multiplayer support.",
+    "tags": [
+      "mod",
+      "Aircraft",
+      "multiplayer",
+      "AI assisted"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/mon22144/f4-phantom-mod-for-nuclear-option"
+      }
+    ],
+    "authors": [
+      "molly (mon22144)"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "mon22144",
+    "githubRepoName": "f4-phantom-mod-for-nuclear-option",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "F4PhantomMod.zip",
+    "artifacts": [
+      {
+        "fileName": "F4PhantomMod.zip",
+        "version": "1.4.9",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/mon22144/f4-phantom-mod-for-nuclear-option/releases/download/v1.4.9/F4PhantomMod.zip",
+        "hash": "sha256:0c17f81009bd4877386db09fabe6e1bfea5ccaf3ecbabfe016fce206336ec5e8"
+      }
+    ],
+    "downloadCount": 1129
   },
   {
     "id": "FighterAmmoExpanded",
@@ -10091,7 +10747,7 @@
         }
       }
     ],
-    "downloadCount": 4086,
+    "downloadCount": 4143,
     "isAiAssisted": "False"
   },
   {
@@ -10150,7 +10806,7 @@
         "downloadUrl": "https://github.com/9138noms/FrontlineMap/releases/download/v1.2.1/FrontlineMap.dll"
       }
     ],
-    "downloadCount": 20772,
+    "downloadCount": 20939,
     "isAiAssisted": "False"
   },
   {
@@ -10178,6 +10834,66 @@
       }
     ],
     "artifacts": [
+      {
+        "fileName": "FS-20-Vortex-Family.zip",
+        "version": "0.7.9.3",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.9.3/FS-20-Vortex-Family.zip",
+        "hash": "sha256:cec07b8fdb164b8553cda2ed184476d020f6c08d39092ea8ac6f2d764c2d715f",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "FS-20-Vortex-Family.zip",
+        "version": "0.7.9.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.9.1/FS-20-Vortex-Family.zip",
+        "hash": "sha256:fc582986fdd4d69f89f5d70dbc2659973559cc04cdf34d472f9d2a0f28351918",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "FS-20-Vortex-Family.zip",
+        "version": "0.7.9.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.9.0/FS-20-Vortex-Family.zip",
+        "hash": "sha256:e597537d33d97ea3d47a3cb594f3c234717e0a20337989283e6c04760919ae90",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "FS-20-Vortex-Family.zip",
+        "version": "0.7.8.3",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.8.3/FS-20-Vortex-Family.zip",
+        "hash": "sha256:bb30130d781090f5fd5d0fb76630a5bcfb5d9c55066adcb1557b67fab76d6488",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
       {
         "fileName": "FS-20-Vortex-Family.zip",
         "version": "0.7.8.2",
@@ -10615,7 +11331,7 @@
       }
     ],
     "releaseTagPrefix": "fs20-v",
-    "downloadCount": 14459
+    "downloadCount": 17357
   },
   {
     "id": "FS41JammingPod",
@@ -10656,12 +11372,12 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       }
     ],
-    "downloadCount": 2665,
+    "downloadCount": 2733,
     "isAiAssisted": "False"
   },
   {
@@ -10766,7 +11482,7 @@
         "hash": "sha256:4f8491978cc99c9bdd0c5be8a2e351613f8f0e34887c3954b852ef536ca00676"
       }
     ],
-    "downloadCount": 14899,
+    "downloadCount": 15094,
     "isAiAssisted": "False"
   },
   {
@@ -10859,7 +11575,7 @@
         ]
       }
     ],
-    "downloadCount": 122
+    "downloadCount": 141
   },
   {
     "id": "gen_groundex1",
@@ -10901,12 +11617,50 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       }
     ],
-    "downloadCount": 965
+    "downloadCount": 1008
+  },
+  {
+    "id": "GimbalDisplay",
+    "displayName": "Gimbal Display",
+    "description": "Shows the current turret's real pointing envelope (mechanical gimbal limits and firing cones) as a HUD overlay at infinity and a compact 2D azimuth/elevation panel, including the union when several turrets are slaved together. Read-only and client-side.",
+    "tags": [
+      "mod",
+      "qol",
+      "hud",
+      "ui"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Astervolans/NO-GimbalDisplay"
+      }
+    ],
+    "authors": [
+      "Astervolans"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "Astervolans",
+    "githubRepoName": "NO-GimbalDisplay",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "NO-GimbalDisplay.zip",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "NO-GimbalDisplay.zip",
+        "version": "0.0.1.13",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/Astervolans/NO-GimbalDisplay/releases/download/v0.0.1.13/NO-GimbalDisplay.zip",
+        "hash": "sha256:3c35928d93ecf7ff7a5a371b7dabb9296f8e4fcd63a6f8bf3fdda2a4803f4598"
+      }
+    ],
+    "downloadCount": 43
   },
   {
     "id": "GroundControlFactions",
@@ -10932,6 +11686,15 @@
     "githubRepoName": "Ground-Control-Factions",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "GroundControlFactions.zip",
+        "version": "1.0.0.8",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/simonsimme/Ground-Control-Factions/releases/download/1.0.0.8/GroundControlFactions.zip",
+        "hash": "sha256:672e37e1a7f1a9fc9a58f90d828ea31f5377b09d18c75759aa424e8a874fff79"
+      },
       {
         "fileName": "GroundControlFactions.zip",
         "version": "1.0.0.7",
@@ -10970,7 +11733,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 425
+    "downloadCount": 583
   },
   {
     "id": "GroundControlRts",
@@ -11087,7 +11850,7 @@
         ]
       }
     ],
-    "downloadCount": 10611,
+    "downloadCount": 11163,
     "isAiAssisted": "False"
   },
   {
@@ -11207,7 +11970,107 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 278
+    "downloadCount": 320
+  },
+  {
+    "id": "HammerheadEyeball",
+    "displayName": "Hammerhead Eyeball",
+    "description": "Lets the Q-4D Hammerhead carry the Eyeball Mk.II: two in the inner bay, one in the outer bay. In multiplayer, the server and every player must have it installed.",
+    "tags": [
+      "Aircraft"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/RAGessler/HammerheadEyeball"
+      }
+    ],
+    "authors": [
+      "RAGessler"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "RAGessler",
+    "githubRepoName": "HammerheadEyeball",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "HammerheadEyeball.dll",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/HammerheadEyeball/releases/download/v1.0.0/HammerheadEyeball.dll",
+        "hash": "sha256:ae75215594cf75919b021709453351c1747aea5c63b79693953145ad3cbb01db",
+        "dependencies": [],
+        "incompatibilities": []
+      }
+    ],
+    "downloadCount": 222
+  },
+  {
+    "id": "HammerheadKamikaze",
+    "displayName": "Hammerhead Kamikaze",
+    "description": "Kamikaze warhead for the Q-4D Hammerhead drone (SAFE/ARMED on the fire button, detonates on impact), a UCAV1 (Kamikaze) cassette for the C-75 Mercator and a simulated drone-operator video-link view. The mod is needed on the host and on every player.",
+    "tags": [
+      "Gameplay",
+      "Weapon",
+      "Flavor"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze"
+      }
+    ],
+    "authors": [
+      "AlexandrKobalt"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "AlexandrKobalt",
+    "githubRepoName": "NuclearOption-HammerheadKamikaze",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "HammerheadKamikaze.dll",
+    "artifacts": [
+      {
+        "fileName": "HammerheadKamikaze.dll",
+        "version": "0.3.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.3.0/HammerheadKamikaze.dll",
+        "hash": "sha256:d80d13f7ddc5cb71097042440eae975081bdbffc8f03828a21721f2ad020aba7"
+      },
+      {
+        "fileName": "HammerheadKamikaze.dll",
+        "version": "0.2.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.2.1/HammerheadKamikaze.dll",
+        "hash": "sha256:687ec417006eaca3ae1343d670bb75f8bf5a26bc4c76ba16880dd4b1e3670821"
+      },
+      {
+        "fileName": "HammerheadKamikaze.dll",
+        "version": "0.2.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.2.0/HammerheadKamikaze.dll",
+        "hash": "sha256:2b3bbbfcb0ce16c6d833a928667d34478d9a28eb27637b74bd676a9f3ac4dde6"
+      },
+      {
+        "fileName": "HammerheadKamikaze.dll",
+        "version": "0.1.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.1.0/HammerheadKamikaze.dll",
+        "hash": "sha256:efe92c1fd80ea9d8c05acc65abc80bcc3b6f587e3ee45e41d6d17d858b696e7d"
+      }
+    ],
+    "downloadCount": 348
   },
   {
     "id": "HangballMkII",
@@ -11244,12 +12107,12 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       }
     ],
-    "downloadCount": 8,
+    "downloadCount": 9,
     "isAiAssisted": "False"
   },
   {
@@ -11302,7 +12165,7 @@
         }
       }
     ],
-    "downloadCount": 2806,
+    "downloadCount": 2874,
     "isAiAssisted": "False"
   },
   {
@@ -11337,7 +12200,7 @@
         "hash": "sha256:9a052051a0d563ea1b76fefa60d7ef51cf0721e0cafc58ec189832df1c867b54"
       }
     ],
-    "downloadCount": 152,
+    "downloadCount": 154,
     "isAiAssisted": "False"
   },
   {
@@ -11469,7 +12332,7 @@
         }
       }
     ],
-    "downloadCount": 7592
+    "downloadCount": 7901
   },
   {
     "id": "highfleet_ru_voice",
@@ -11534,6 +12397,24 @@
     "githubRepoName": "Horus-Mod",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Horus_Mod_Starter_v1.4.5.zip",
+        "version": "1.4.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.33.3",
+        "downloadUrl": "https://github.com/ReapeRAlan/Horus-Mod/releases/download/v1.4.5/Horus_Mod_Starter_v1.4.5.zip",
+        "hash": "sha256:d9906d3c3ec4b5d486e3ea7aa7646dd18fb2cc25cf753556d09bbf03b8b050a4"
+      },
+      {
+        "fileName": "Horus_Mod_Starter_v1.4.4.zip",
+        "version": "1.4.4",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.33.3",
+        "downloadUrl": "https://github.com/ReapeRAlan/Horus-Mod/releases/download/v1.4.4/Horus_Mod_Starter_v1.4.4.zip",
+        "hash": "sha256:8dd9e72d82835461186e8b38636fb25425f4206c15502b8af1e8a26d106e0283"
+      },
       {
         "fileName": "Horus_Mod_Starter_v1.4.3.zip",
         "version": "1.4.3",
@@ -11607,7 +12488,7 @@
         "hash": "sha256:f6414b84d1df84c691cdb80fa9db75cce592e066d66fe807e9e379f36449c5fe"
       }
     ],
-    "downloadCount": 4599,
+    "downloadCount": 4809,
     "isAiAssisted": "False"
   },
   {
@@ -11644,7 +12525,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -11664,7 +12545,7 @@
         ]
       }
     ],
-    "downloadCount": 2638,
+    "downloadCount": 2705,
     "isAiAssisted": "False"
   },
   {
@@ -11789,7 +12670,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 3896,
+    "downloadCount": 3927,
     "isAiAssisted": "False"
   },
   {
@@ -11895,7 +12776,7 @@
         "hash": "sha256:10641980a6526e6a49c83b12b8b6acfcb526135e27c7d32d7885b698fd87d86f"
       }
     ],
-    "downloadCount": 3189,
+    "downloadCount": 3217,
     "isAiAssisted": "False"
   },
   {
@@ -12077,7 +12958,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 6295,
+    "downloadCount": 6463,
     "isAiAssisted": "True"
   },
   {
@@ -12229,7 +13110,7 @@
         ]
       }
     ],
-    "downloadCount": 11710,
+    "downloadCount": 11858,
     "isAiAssisted": "False"
   },
   {
@@ -12263,8 +13144,87 @@
         "hash": null
       }
     ],
-    "downloadCount": 843,
+    "downloadCount": 851,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "jp.nuclearoption.mercatorvtol",
+    "displayName": "Mercator Family",
+    "description": "Four single-player variants in the C-75 selector. Land vertically with the C-75V, fly support missions with the AC-75, haul cargo with the thrust-vectoring C-75S or refuel allied FS-20s with the KC-75. Includes Mission Editor support. Disable the plugin before multiplayer.",
+    "authors": [
+      "Jpgamer4045d"
+    ],
+    "tags": [
+      "Aircraft",
+      "Singleplayer",
+      "Blueprinter"
+    ],
+    "isClientOrServer": "Client",
+    "isAiAssisted": "True",
+    "githubOwner": "jptecr2314",
+    "githubRepoName": "Mercator-Family",
+    "autoUpdateArtifacts": "True",
+    "releaseTagPrefix": "v",
+    "releaseAssetName": "Mercator-Family.zip",
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/jptecr2314/Mercator-Family"
+      },
+      {
+        "name": "release notes",
+        "url": "https://github.com/jptecr2314/Mercator-Family/releases"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/jptecr2314/Mercator-Family/tree/main/src"
+      },
+      {
+        "name": "credits",
+        "url": "https://github.com/jptecr2314/Mercator-Family/blob/main/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "name": "asset provenance",
+        "url": "https://github.com/jptecr2314/Mercator-Family/blob/main/ASSET_PROVENANCE.md"
+      },
+      {
+        "name": "AI disclosure",
+        "url": "https://github.com/jptecr2314/Mercator-Family/blob/main/AI_ASSISTANCE.md"
+      }
+    ],
+    "artifacts": [
+      {
+        "fileName": "Mercator-Family.zip",
+        "version": "0.1.2",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/jptecr2314/Mercator-Family/releases/download/v0.1.2/Mercator-Family.zip",
+        "hash": "sha256:1a33dddd1bf0153257ffab5fc7b8a26e0d84e14883d693ca742464cd76965c2a",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "Mercator-Family.zip",
+        "version": "0.1.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ],
+        "downloadUrl": "https://github.com/jptecr2314/Mercator-Family/releases/download/v0.1.1/Mercator-Family.zip",
+        "hash": "sha256:0d9259e3a62a66777318d4caa21b6c240e371aa32244cdb21b87f14ea06edd71"
+      }
+    ],
+    "downloadCount": 563
   },
   {
     "id": "jpt.groundunits",
@@ -12301,6 +13261,21 @@
     "isAiAssisted": "True",
     "artifacts": [
       {
+        "fileName": "Jp.T-Ground-Units-Pack-0.1.6-NOMM.zip",
+        "version": "0.1.6",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.6/Jp.T-Ground-Units-Pack-0.1.6-NOMM.zip",
+        "hash": "sha256:22468b1d1d0933a137e7686550d2120a92319a96e2addec0dc5150f8c045de8e",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
         "fileName": "Jp.T-Ground-Units-Pack-0.1.5-NOMM.zip",
         "version": "0.1.5",
         "category": "release",
@@ -12311,7 +13286,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -12391,7 +13366,7 @@
         ]
       }
     ],
-    "downloadCount": 785
+    "downloadCount": 1029
   },
   {
     "id": "k_HLT_TBM",
@@ -12433,7 +13408,7 @@
         }
       }
     ],
-    "downloadCount": 2140,
+    "downloadCount": 2158,
     "isAiAssisted": "False"
   },
   {
@@ -12490,7 +13465,7 @@
         }
       }
     ],
-    "downloadCount": 4329,
+    "downloadCount": 4396,
     "isAiAssisted": "False"
   },
   {
@@ -12562,7 +13537,7 @@
         "hash": "sha256:571ad2daa961de9cdd9c56df23a983369ed06423452306433c410ddb331e8b50"
       }
     ],
-    "downloadCount": 14420,
+    "downloadCount": 15362,
     "isAiAssisted": "False"
   },
   {
@@ -12642,7 +13617,7 @@
         }
       }
     ],
-    "downloadCount": 49139,
+    "downloadCount": 49539,
     "isAiAssisted": "False"
   },
   {
@@ -12684,7 +13659,7 @@
         ]
       }
     ],
-    "downloadCount": 2157,
+    "downloadCount": 2183,
     "isAiAssisted": "True"
   },
   {
@@ -12807,7 +13782,7 @@
         "hash": "sha256:1cb21af1577180fcaec008f70bc9ca2e191de79335fed9817c64463e2d5b4a8c"
       }
     ],
-    "downloadCount": 18863,
+    "downloadCount": 19108,
     "isAiAssisted": "False"
   },
   {
@@ -12841,8 +13816,79 @@
         "hash": null
       }
     ],
-    "downloadCount": 8824,
+    "downloadCount": 8890,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "kr67ifritfamily",
+    "displayName": "KR-67 Ifrit Family",
+    "description": "Fly with a friend or take the rear seat with an AI pilot. As the Weapon Systems Officer on the KR-67B, KRB-67B or KR-67-X2, manage radar, targets, weapons and countermeasures from a dedicated cockpit. Adds eight variants to the KR-67A selector, including the variable-sweep X2 and forward-swept EKT. Multiplayer is experimental and requires the same version on the host and all clients.",
+    "authors": [
+      "Jpgamer4045d"
+    ],
+    "tags": [
+      "Aircraft",
+      "Singleplayer",
+      "Multiplayer",
+      "Blueprinter"
+    ],
+    "isClientOrServer": "Both",
+    "isAiAssisted": "True",
+    "githubOwner": "jptecr2314",
+    "githubRepoName": "KR-67-Ifrit-Family",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "KR-67-Ifrit-Family.zip",
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family"
+      },
+      {
+        "name": "release notes",
+        "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/tree/main/src"
+      },
+      {
+        "name": "credits",
+        "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/blob/main/NOTICES.md"
+      }
+    ],
+    "artifacts": [
+      {
+        "fileName": "KR-67-Ifrit-Family.zip",
+        "version": "0.1.13",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.13/KR-67-Ifrit-Family.zip",
+        "hash": "sha256:6176a774c359dcaa2363b5fe00f8556fd072a8fe6d9e987da21a74eea9e77285",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "KR-67-Ifrit-Family.zip",
+        "version": "0.1.12",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ],
+        "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.12/KR-67-Ifrit-Family.zip",
+        "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
+      }
+    ],
+    "downloadCount": 1338
   },
   {
     "id": "LaserRocketFix",
@@ -12874,7 +13920,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 14527,
+    "downloadCount": 14706,
     "isAiAssisted": "False"
   },
   {
@@ -12908,8 +13954,258 @@
         "hash": "sha256:b0605039b15a30db94fd09db162d37bad009981e363dcde84fcb67d6fbfa35b8"
       }
     ],
-    "downloadCount": 408,
+    "downloadCount": 424,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "leo.no.infantry",
+    "displayName": "NOInfantry",
+    "description": "Adds infantry squads, aircraft and ground transport, recovery, squad controls, field engineering and three bundled missions. Includes AMMDD; install it separately only if using it without NOInfantry. Matching mod versions recommended for co-op.",
+    "tags": [
+      "mod",
+      "overhaul",
+      "ground vehicles"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Leopodeo/NOInfantry/releases/tag/noinfantry-v0.9.4"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/Leopodeo/NOInfantry/tree/noinfantry-v0.9.4/Development"
+      },
+      {
+        "name": "Discord",
+        "url": "https://discord.gg/nkkTasDyQF"
+      }
+    ],
+    "authors": [
+      "Leopodeo"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "Leopodeo",
+    "githubRepoName": "NOInfantry",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseTagPrefix": "noinfantry-v",
+    "releaseAssetName": "NOInfantry.zip",
+    "artifacts": [
+      {
+        "fileName": "NOInfantry.zip",
+        "version": "0.9.9",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noinfantry-v0.9.9/NOInfantry.zip",
+        "hash": "sha256:3ecdf93c5b543624f15d4348cd819cfd5b3dcb983d3ec871b661b7df80cba757",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "NOInfantry.zip",
+        "version": "0.9.4",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noinfantry-v0.9.4/NOInfantry.zip",
+        "hash": "sha256:91481e54608c1a86896c42d7632d859d621b600ff06d310e9d2e31b5ae800633",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 88
+  },
+  {
+    "id": "leo.nuclearoption.editortools",
+    "displayName": "NO Editor Tools",
+    "description": "Mission editor extension for custom objectives, audio outcomes, random wait timers, transport objectives and dialogue UI. 0.35 compatibility playtest.",
+    "tags": [
+      "mod",
+      "utility",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Leopodeo/NOEditorTools/releases/tag/noeditortools-v0.8.9"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/Leopodeo/NOEditorTools/tree/noeditortools-v0.8.9"
+      },
+      {
+        "name": "Discord",
+        "url": "https://discord.gg/nkkTasDyQF"
+      }
+    ],
+    "authors": [
+      "Leopodeo"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "Leopodeo",
+    "githubRepoName": "NOEditorTools",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseTagPrefix": "noeditortools-v",
+    "releaseAssetName": "NOEditorTools.zip",
+    "artifacts": [
+      {
+        "fileName": "NOEditorTools.zip",
+        "version": "0.8.9",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Leopodeo/NOEditorTools/releases/download/noeditortools-v0.8.9/NOEditorTools.zip",
+        "hash": "sha256:6071da1252e67ccc11460426dc31d0cd71d78b568cfa9bf5fa7a5a491057dfc9"
+      }
+    ],
+    "downloadCount": 7
+  },
+  {
+    "id": "leo.nuclearoption.missionmodchecker",
+    "displayName": "AMMDD",
+    "description": "Automatic Modded Mission Dependency Downloader: checks mission requirements and offers installation and restart. Standalone playtest; already bundled with NOInfantry Complete.",
+    "tags": [
+      "mod",
+      "utility",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Leopodeo/AMMDD/releases/tag/ammdd-v0.6.11"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/Leopodeo/AMMDD/tree/ammdd-v0.6.11"
+      },
+      {
+        "name": "Discord",
+        "url": "https://discord.gg/nkkTasDyQF"
+      }
+    ],
+    "authors": [
+      "Leopodeo"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "Leopodeo",
+    "githubRepoName": "AMMDD",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseTagPrefix": "ammdd-v",
+    "releaseAssetName": "AMMDD.zip",
+    "artifacts": [
+      {
+        "fileName": "AMMDD.zip",
+        "version": "0.6.11",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Leopodeo/AMMDD/releases/download/ammdd-v0.6.11/AMMDD.zip",
+        "hash": "sha256:b9d2ecae0ae86eb29d18f421f58939ecb520a77ec551e1ae5e43932542fa77a4"
+      }
+    ],
+    "downloadCount": 11
+  },
+  {
+    "id": "LittleOwl",
+    "displayName": "AH-16N Little Owl",
+    "description": "A light helicopter with Nightglass helmet vision, twin 7.62 mm rotary guns and four weapon stations. Carry up to 12 AGM-48s, deliver fuel or ammunition, or deploy eight troops by fast rope. Single-player beta for Windows x64.",
+    "tags": [
+      "mod",
+      "aircraft",
+      "helicopter",
+      "blueprinter",
+      "transport",
+      "single-player"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl"
+      }
+    ],
+    "authors": [
+      "Talon-One-Fighter-Squadron"
+    ],
+    "githubOwner": "Talon-One-Fighter-Squadron",
+    "githubRepoName": "AH-16N-Little-Owl",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "imageUrl": "https://raw.githubusercontent.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/2e1504150db3f3cac59c68b49444e036e34984a6/Model/Maps/Status/Airframe.png",
+    "imageHash": "sha256:94aed74b1b06bbd4c17db8f10af4e5b2a74609398930de5c49c117db81babbf8",
+    "artifacts": [
+      {
+        "fileName": "AH-16N-Little-Owl-v1.0.5.zip",
+        "version": "1.0.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/releases/download/v1.0.5/AH-16N-Little-Owl-v1.0.5.zip",
+        "hash": "sha256:474b7160acfbdb170410906d156bf99d319f4c3e3aa38dfee7c63e8ed2ddfe3f",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "AH-16N-Little-Owl-v1.0.4.zip",
+        "version": "1.0.4",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/releases/download/v1.0.4/AH-16N-Little-Owl-v1.0.4.zip",
+        "hash": "sha256:b7dbf9c234ed203986a802223a17d94c6372ea042873c819a9d579a3adfdba91",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "AH-16N-Little-Owl-v1.0.3.zip",
+        "version": "1.0.3",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/releases/download/v1.0.3/AH-16N-Little-Owl-v1.0.3.zip",
+        "hash": "sha256:7fa7fd104b53434bf9263540018ce0b24c9ddc84da557c873acd0fd0ac9611c6",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "AH-16N-Little-Owl-v1.0.1.zip",
+        "version": "1.0.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/releases/download/v1.0.1/AH-16N-Little-Owl-v1.0.1.zip",
+        "hash": "sha256:e8da6a82707485ac4ca3f09e202f4e431959f7c280249065de67f608d3e74474",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 615
   },
   {
     "id": "LiveryDownloader",
@@ -12942,7 +14238,7 @@
         "hash": "sha256:3632f0ebf44e752a506526c95b5cd244356abce8318cb6868f925755b5c08f81"
       }
     ],
-    "downloadCount": 4787,
+    "downloadCount": 4943,
     "isAiAssisted": "False"
   },
   {
@@ -13104,7 +14400,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 12006,
+    "downloadCount": 12236,
     "isAiAssisted": "False"
   },
   {
@@ -13165,7 +14461,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 983,
+    "downloadCount": 984,
     "isAiAssisted": "False"
   },
   {
@@ -13514,7 +14810,7 @@
         ]
       }
     ],
-    "downloadCount": 1225,
+    "downloadCount": 1236,
     "isAiAssisted": "False"
   },
   {
@@ -13863,7 +15159,7 @@
         ]
       }
     ],
-    "downloadCount": 1159,
+    "downloadCount": 1161,
     "isAiAssisted": "False"
   },
   {
@@ -14239,7 +15535,7 @@
         ]
       }
     ],
-    "downloadCount": 866,
+    "downloadCount": 871,
     "isAiAssisted": "False"
   },
   {
@@ -14750,7 +16046,7 @@
         ]
       }
     ],
-    "downloadCount": 1926,
+    "downloadCount": 1947,
     "isAiAssisted": "False"
   },
   {
@@ -15099,7 +16395,7 @@
         ]
       }
     ],
-    "downloadCount": 361,
+    "downloadCount": 363,
     "isAiAssisted": "False"
   },
   {
@@ -15169,7 +16465,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 302,
+    "downloadCount": 304,
     "isAiAssisted": "False"
   },
   {
@@ -15194,6 +16490,15 @@
     "githubRepoName": "Lock-Shoot-Tone-Ping",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "Lock_Shoot_Tone_Ping.dll",
+        "version": "1.2.7",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.1",
+        "downloadUrl": "https://github.com/Aeriicatmeow/Lock-Shoot-Tone-Ping/releases/download/v1.2.7/Lock_Shoot_Tone_Ping.dll",
+        "hash": "sha256:9f66b3bba1ccbaa471cae3d4877925468d41de1d9d504126604d5cbc98181363"
+      },
       {
         "fileName": "Lock_Shoot_Tone_Ping.dll",
         "version": "1.2.6",
@@ -15249,7 +16554,7 @@
         "hash": "sha256:E78F676FA04AB9F3E4338ACC760AAC99A05E7192098715B3C5D18A29A73B4C15"
       }
     ],
-    "downloadCount": 10476,
+    "downloadCount": 11626,
     "isAiAssisted": "False"
   },
   {
@@ -15281,7 +16586,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-CustomMapLoader/releases/download/v3.0.0/MapLoader_v3.0.0.zip"
       }
     ],
-    "downloadCount": 3454,
+    "downloadCount": 3474,
     "isAiAssisted": "False"
   },
   {
@@ -15316,6 +16621,33 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "com.kerbiter.mapmouseselect_v0.3.4.zip",
+        "version": "0.3.4",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.4/com.kerbiter.mapmouseselect_v0.3.4.zip",
+        "hash": "sha256:e689a98b2198dcdbca0e266fe0f15eeb689776fc2cf700e5d1d444535fd5b115"
+      },
+      {
+        "fileName": "com.kerbiter.mapmouseselect_v0.3.3.zip",
+        "version": "0.3.3",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.3/com.kerbiter.mapmouseselect_v0.3.3.zip",
+        "hash": "sha256:6dbb99419135c47f9124445b565c6388c25df9ee8dbe15c6d6604f1f2b5e1993"
+      },
+      {
+        "fileName": "com.kerbiter.mapmouseselect_v0.3.2.zip",
+        "version": "0.3.2",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.2/com.kerbiter.mapmouseselect_v0.3.2.zip",
+        "hash": "sha256:9458de6725092fe5f7544712d0afc46c0a23b9e2283ed8a205531ada7bd2dc98"
+      },
+      {
         "fileName": "com.kerbiter.mapmouseselect_v0.3.1.zip",
         "version": "0.3.1",
         "category": "preRelease",
@@ -15338,7 +16670,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/Metadorius/MapMouseSelect/6e08c30fd6d5315d6ce84650c2f91956e2cb7ab7/docs/media/icon.png",
     "imageHash": "adfedc00aa6e4f1a3f1ed94552dcc9298de1dc2e6663cbd82718a104899352b1",
-    "downloadCount": 1460,
+    "downloadCount": 1655,
     "isAiAssisted": "False"
   },
   {
@@ -15423,7 +16755,48 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 419
+    "downloadCount": 475
+  },
+  {
+    "id": "MercatorTanker",
+    "displayName": "Mercator Tanker",
+    "description": "A C-75 aerial refueling pod with assisted nose contact, a trailing hose and independent fuel reservoir. AI, host and guest tankers; host-controlled gameplay enabled by default. Matching versions required.",
+    "tags": [
+      "Aircraft",
+      "Gameplay",
+      "Multiplayer"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/Patty5-Games/MercatorTanker"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/Patty5-Games/MercatorTanker"
+      }
+    ],
+    "authors": [
+      "Patty5 Games"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "Patty5-Games",
+    "githubRepoName": "MercatorTanker",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "MercatorTanker.dll",
+    "artifacts": [
+      {
+        "fileName": "MercatorTanker.dll",
+        "version": "0.5.2",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Patty5-Games/MercatorTanker/releases/download/v0.5.2/MercatorTanker.dll",
+        "hash": "sha256:b6ac99894592e5fab7bb971adda670bb847e21c33aeb216ff6a0e7eedaf09922"
+      }
+    ],
+    "downloadCount": 106
   },
   {
     "id": "MeridianWorks",
@@ -15459,7 +16832,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -15569,7 +16942,7 @@
         ]
       }
     ],
-    "downloadCount": 17598,
+    "downloadCount": 17956,
     "isAiAssisted": "False"
   },
   {
@@ -15647,7 +17020,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1101,
+    "downloadCount": 1104,
     "isAiAssisted": "False"
   },
   {
@@ -15679,7 +17052,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-MFDVideoPlayer/releases/download/v2.0.0/MFDVideoPlayer.dll"
       }
     ],
-    "downloadCount": 2133,
+    "downloadCount": 2135,
     "isAiAssisted": "False"
   },
   {
@@ -15709,6 +17082,19 @@
     "githubRepoName": "MiG29-NuclearOption",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "MiG-29-Fulcrum_0.9.6.zip",
+        "version": "0.9.6",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/IornMan1213/MiG29-NuclearOption/releases/download/v0.9.6/MiG-29-Fulcrum_0.9.6.zip",
+        "hash": "sha256:88bb8d7b10205425ba16fbd5ff96878a994a1d671c0dec247d6b7ea8f63bf89a",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.0.1"
+        }
+      },
       {
         "fileName": "MiG-29-Fulcrum_0.9.5.zip",
         "version": "0.9.5",
@@ -15918,7 +17304,7 @@
         }
       }
     ],
-    "downloadCount": 32645,
+    "downloadCount": 35085,
     "isAiAssisted": "False"
   },
   {
@@ -15944,6 +17330,19 @@
     "githubRepoName": "MiG29SMT-NuclearOption",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "MiG-29SMT-Mod_0.3.0.zip",
+        "version": "0.3.0",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/IornMan1213/MiG29SMT-NuclearOption/releases/download/v0.3.0/MiG-29SMT-Mod_0.3.0.zip",
+        "hash": "sha256:8b8323cab99b6d59e0370c3dd854755570982b946abfc500fef3e0705b3dcd8f",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.0.1"
+        }
+      },
       {
         "fileName": "MiG-29SMT-Mod_0.2.2.zip",
         "version": "0.2.2",
@@ -16010,7 +17409,7 @@
         }
       }
     ],
-    "downloadCount": 16175,
+    "downloadCount": 18159,
     "isAiAssisted": "False"
   },
   {
@@ -16062,7 +17461,7 @@
         "hash": "sha256:0ece977a524ed76bf99b79704e661fdf9f3dea74cddcaafa9e558d36b0640c56"
       }
     ],
-    "downloadCount": 10475,
+    "downloadCount": 10691,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -16163,7 +17562,7 @@
         ]
       }
     ],
-    "downloadCount": 2495,
+    "downloadCount": 2521,
     "isClientOrServer": "Client",
     "isAiAssisted": "False"
   },
@@ -16216,7 +17615,7 @@
         "hash": "sha256:d2d6b04918625ad889134c850969e917b24ed32dbce47da645fbbe1e74489419"
       }
     ],
-    "downloadCount": 1527,
+    "downloadCount": 1545,
     "isAiAssisted": "False"
   },
   {
@@ -16244,6 +17643,15 @@
     "artifacts": [
       {
         "fileName": "MissionSaveState.dll",
+        "version": "0.8.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/deworadityapanji-ai/MissionSaveState/releases/download/v0.8.0/MissionSaveState.dll",
+        "hash": "sha256:e9e4e157ef6e9b54f961921ef9ba6295870f3419d9e36f00559ba1482b697e93"
+      },
+      {
+        "fileName": "MissionSaveState.dll",
         "version": "0.7.3",
         "category": "release",
         "type": "plugin",
@@ -16254,7 +17662,63 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 127
+    "downloadCount": 189
+  },
+  {
+    "id": "MouseAimFlight",
+    "displayName": "Mouse Aim Flight",
+    "description": "War Thunder style mouse aim: point with the mouse and a virtual instructor flies the aircraft there. Adds a third-person mouse-aim view that keeps the game's HUD and minimap, mouse aim in the cockpit, helicopter support, and ground-avoidance, angle-of-attack and G-LOC protection. Client-side; the instructor only writes the pilot's stick inputs.",
+    "tags": [
+      "flight control",
+      "mouse",
+      "camera",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/worldfish5212-design/MouseAimFlight"
+      }
+    ],
+    "authors": [
+      "worldfish5212-design"
+    ],
+    "githubOwner": "worldfish5212-design",
+    "githubRepoName": "MouseAimFlight",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "MouseAimFlight.dll",
+    "isAiAssisted": "True",
+    "isClientOrServer": "Client",
+    "artifacts": [
+      {
+        "fileName": "MouseAimFlight.dll",
+        "version": "1.5.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.0",
+        "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.5.1/MouseAimFlight.dll",
+        "hash": "sha256:78eab7710d7f903983cfd2021af5cf665ca3dda9e90b8b54b8ba8a63cb8c3458"
+      },
+      {
+        "fileName": "MouseAimFlight.dll",
+        "version": "1.5.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.0",
+        "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.5.0/MouseAimFlight.dll",
+        "hash": "sha256:b27b83e6664682346e750dac0a3b356db48d86671a6e4ee5bcf6c5ccdd48cac7"
+      },
+      {
+        "fileName": "MouseAimFlight.dll",
+        "version": "1.4.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.4.0/MouseAimFlight.dll",
+        "hash": "sha256:7f163f350c972a714e5b6f1701840d7c553a3f6a3ed9d8469f9c923af8eef112"
+      }
+    ],
+    "downloadCount": 137
   },
   {
     "id": "MouseDPI",
@@ -16288,7 +17752,7 @@
         "hash": "sha256:ebf280e432360ac02535eeee6873458c8ac0371ef3c657d8a8c0671d1e087a66"
       }
     ],
-    "downloadCount": 125,
+    "downloadCount": 128,
     "isAiAssisted": "False"
   },
   {
@@ -16459,7 +17923,7 @@
         "hash": "sha256:25710f1307ccff0a3238adf5921ddb5f99229722141d1cdd275d368077908784"
       }
     ],
-    "downloadCount": 21251,
+    "downloadCount": 21710,
     "isAiAssisted": "False"
   },
   {
@@ -16494,6 +17958,15 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "com.kerbiter.multiplayerlobbyfixes_v0.3.1.zip",
+        "version": "0.3.1",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/Metadorius/MultiplayerLobbyFixes/releases/download/v0.3.1/com.kerbiter.multiplayerlobbyfixes_v0.3.1.zip",
+        "hash": "sha256:797b94cfd0a178509062bc10572de0b2d7241f7f30aa2d13af1f73e2d1d6fe46"
+      },
+      {
         "fileName": "com.kerbiter.multiplayerlobbyfixes_v0.3.0.zip",
         "version": "0.3.0",
         "category": "preRelease",
@@ -16525,7 +17998,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/Metadorius/MultiplayerLobbyFixes/e56bbb61957a50018e9244196918bb340b1c86da/icon.png",
     "imageHash": "53b31b20ec71865ae2647606a80e093ab05d89d94c062ac35135aeb1a3e048c2",
-    "downloadCount": 860,
+    "downloadCount": 970,
     "isAiAssisted": "False"
   },
   {
@@ -16577,7 +18050,7 @@
         "hash": "sha256:63ca906086784554adc354fedabc2628e921c36b1aa840a5061f0245bb62c224"
       }
     ],
-    "downloadCount": 484,
+    "downloadCount": 491,
     "isAiAssisted": "False"
   },
   {
@@ -16815,7 +18288,7 @@
         ]
       }
     ],
-    "downloadCount": 2690,
+    "downloadCount": 3022,
     "isAiAssisted": "False"
   },
   {
@@ -16858,7 +18331,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 6577,
+    "downloadCount": 6702,
     "isAiAssisted": "False"
   },
   {
@@ -16933,7 +18406,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 889,
+    "downloadCount": 897,
     "isAiAssisted": "False"
   },
   {
@@ -16999,7 +18472,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 237,
+    "downloadCount": 248,
     "isAiAssisted": "False"
   },
   {
@@ -17051,7 +18524,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 9200,
+    "downloadCount": 9346,
     "isAiAssisted": "False"
   },
   {
@@ -17153,7 +18626,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 1364,
+    "downloadCount": 1407,
     "isAiAssisted": "False"
   },
   {
@@ -17195,7 +18668,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 892,
+    "downloadCount": 909,
     "isAiAssisted": "False"
   },
   {
@@ -17237,7 +18710,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 12121,
+    "downloadCount": 12254,
     "isAiAssisted": "False"
   },
   {
@@ -17317,7 +18790,7 @@
         "hash": "sha256:a31b7b53a21f76c4d98beaa09759a8c3fbf5b59629e49350bc442b9d34d24952"
       }
     ],
-    "downloadCount": 1139,
+    "downloadCount": 1191,
     "isAiAssisted": "False"
   },
   {
@@ -17404,7 +18877,7 @@
         ]
       }
     ],
-    "downloadCount": 518,
+    "downloadCount": 530,
     "isAiAssisted": "False"
   },
   {
@@ -17563,7 +19036,7 @@
         ]
       }
     ],
-    "downloadCount": 1892,
+    "downloadCount": 1975,
     "isAiAssisted": "False"
   },
   {
@@ -17759,8 +19232,48 @@
         ]
       }
     ],
-    "downloadCount": 25640,
+    "downloadCount": 25799,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "NO-AH90",
+    "displayName": "AH-90 Imp",
+    "description": "Adds the AH-90 Imp, an attack helicopter variant of the UH-90 Ibis available at rank 3.",
+    "tags": [
+      "mod",
+      "Aircraft"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/GeraldHofbauerWeb/NO-AH90"
+      }
+    ],
+    "authors": [
+      "Gerry3010",
+      "Seb"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "GeraldHofbauerWeb",
+    "githubRepoName": "NO-AH90",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "NO-AH90-0.14.0.zip",
+        "version": "0.14.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-AH90/releases/download/v0.14.0/NO-AH90-0.14.0.zip",
+        "hash": "sha256:afda2bda57a149fdf0cbaa651023ccc427ac5495a1fb16cc89a7a6a7b8f62089",
+        "dependencies": [],
+        "incompatibilities": []
+      }
+    ],
+    "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-AH90/360183982c0c03d4e6cd88025920f16607005028/docs/images/ah90-nomm-icon.png",
+    "imageHash": "d60df37e60760ca342de64e8007622351e9502871be524e0264e2aecc42d4a2a",
+    "downloadCount": 607
   },
   {
     "id": "no-autopilot-mod",
@@ -18240,8 +19753,46 @@
         "hash": "sha256:f526584e61ed46c25d10a0b46319f9e901fc5917d73dfcccc3aebb5ee0acaa5c"
       }
     ],
-    "downloadCount": 51688,
+    "downloadCount": 52937,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "NO-Betty",
+    "displayName": "NO-Betty",
+    "description": "Choose which cockpit warnings you hear. A Customize button next to the Interface volume slider opens one checkbox per sound: the voice warnings (Pull up, Stall, Overspeed, gear, Low fuel, Missile launch, Engine failure), the stall horn and other warning tones, and the radar warning receiver tones. Everything starts on except Pull up. Client-side only.",
+    "tags": [
+      "mod",
+      "QoL",
+      "Sound"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/GeraldHofbauerWeb/NO-Betty"
+      }
+    ],
+    "authors": [
+      "Gerry3010"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "GeraldHofbauerWeb",
+    "githubRepoName": "NO-Betty",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "NO-Betty-0.1.0.zip",
+        "version": "0.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-Betty/releases/download/v0.1.0/NO-Betty-0.1.0.zip",
+        "hash": "sha256:897c06d3559bd45e0504c991114c06468f214045c7ed752ba7ac7677eef8a1f0",
+        "dependencies": [],
+        "incompatibilities": []
+      }
+    ],
+    "downloadCount": 34
   },
   {
     "id": "NO-Callouts",
@@ -18285,7 +19836,44 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 295
+    "downloadCount": 329
+  },
+  {
+    "id": "NO-cargo-reticule",
+    "displayName": "Cargo Reticle",
+    "description": "Adds a clientside CCIP impact point for cargo that factors in cargo door opening time and parachutes. Selecting a unit switches to CCRP mode, with automatic release timing.",
+    "tags": [
+      "Plugin",
+      "HUD",
+      "Gameplay"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/thexboxpc1/NO-cargo-reticule"
+      }
+    ],
+    "authors": [
+      "thexboxpc1"
+    ],
+    "githubOwner": "thexboxpc1",
+    "githubRepoName": "NO-cargo-reticule",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "isClientOrServer": "Client",
+    "artifacts": [
+      {
+        "fileName": "CargoReticle.dll",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/thexboxpc1/NO-cargo-reticule/releases/download/1.0.0/CargoReticle.dll",
+        "hash": "sha256:5c5e4f79f69fe5a0c5ac3c686d447b2ce7f754c067e35e50cba659d490b51a70",
+        "dependencies": []
+      }
+    ],
+    "downloadCount": 69
   },
   {
     "id": "NO-MissionMenuSearch",
@@ -18317,7 +19905,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1558,
+    "downloadCount": 1569,
     "isAiAssisted": "False"
   },
   {
@@ -18357,7 +19945,7 @@
         ]
       }
     ],
-    "downloadCount": 2307,
+    "downloadCount": 2321,
     "isAiAssisted": "False"
   },
   {
@@ -18432,23 +20020,24 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 2695,
-    "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-RevokerECR/86de143519181ac753a2f69380724a2c4a2bd86e/docs/images/ea12-icon.png",
-    "imageHash": "e5ffb22c2299c2280f0060049ccf2d1017a9c8aae1e7f0c68d90c5e4fe31b8b1"
+    "downloadCount": 3457,
+    "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-RevokerECR/43f8a1705e9469a55b51281ed8235ceb2da572cb/docs/images/ea12-nomm-icon.png",
+    "imageHash": "c8f4fd75fe4fbda52a09f99ae3b80b7ac6b612a9d3dd63a19a210472125439f7"
   },
   {
-    "id": "NO-TargetArrowFix",
-    "displayName": "Target Arrow Fix",
-    "description": "The arrow to an off-screen target points the right way again, also when the target is behind you. In the base game a target 135° to your left-rear often gets its arrow on the right edge. Fixes the airbase markers pinned to the screen edge too. Client-side HUD change only.",
+    "id": "NO-ServerFavorites",
+    "displayName": "Server Favorites",
+    "description": "Star servers in the multiplayer server browser. Starred servers show in a foldable Favorites section at the top of the list, even when the browser's filters would hide them; the search box still applies. Dedicated servers are remembered by address and port, player lobbies by the host. Client-side only.",
     "tags": [
       "mod",
       "QoL",
-      "HUD"
+      "UI",
+      "Multiplayer"
     ],
     "urls": [
       {
         "name": "info",
-        "url": "https://github.com/GeraldHofbauerWeb/NO-TargetArrowFix"
+        "url": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites"
       }
     ],
     "authors": [
@@ -18456,23 +20045,32 @@
     ],
     "isClientOrServer": "Client",
     "githubOwner": "GeraldHofbauerWeb",
-    "githubRepoName": "NO-TargetArrowFix",
+    "githubRepoName": "NO-ServerFavorites",
     "autoUpdateArtifacts": "True",
     "isAiAssisted": "True",
     "artifacts": [
       {
-        "fileName": "NO-TargetArrowFix-1.0.0.zip",
-        "version": "1.0.0",
+        "fileName": "NO-ServerFavorites-0.2.0.zip",
+        "version": "0.2.0",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-TargetArrowFix/releases/download/v1.0.0/NO-TargetArrowFix-1.0.0.zip",
-        "hash": "sha256:9fb9ff53466d2a667698f56c1bc44b9c3306271a85540692c99d118144347417",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites/releases/download/v0.2.0/NO-ServerFavorites-0.2.0.zip",
+        "hash": "sha256:8a0df0c3361c84a81948ec8ad57ad1cf27f6b27b81889c636cbb850caf5e5792"
+      },
+      {
+        "fileName": "NO-ServerFavorites-0.1.0.zip",
+        "version": "0.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites/releases/download/v0.1.0/NO-ServerFavorites-0.1.0.zip",
+        "hash": "sha256:e5f263f6f39e491b82cc24bd7542f027264e8f68af68b2b03e08787dc59ed60f",
         "dependencies": [],
         "incompatibilities": []
       }
     ],
-    "downloadCount": 178
+    "downloadCount": 15
   },
   {
     "id": "NoAbsoluteZoom",
@@ -18505,7 +20103,7 @@
         "version": "1.0.1",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.35.1",
+        "gameVersion": "0.35.3",
         "downloadUrl": "https://github.com/NiJeTi/NoAbsoluteZoom/releases/download/v1.0.1/NoAbsoluteZoom.dll",
         "hash": "sha256:7f1778fe4b74c7429e8892d030df68937560534e0771df5cdb76993ace4b9502"
       },
@@ -18519,7 +20117,7 @@
         "hash": "sha256:8f669bef6cce12b4bbc45621e19a9d064469e05c1bfc2eb4c874a06da4343e1c"
       }
     ],
-    "downloadCount": 313,
+    "downloadCount": 348,
     "isAiAssisted": "False"
   },
   {
@@ -18615,7 +20213,7 @@
         ]
       }
     ],
-    "downloadCount": 836
+    "downloadCount": 881
   },
   {
     "id": "NOAIFlightFix",
@@ -18652,7 +20250,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 351
+    "downloadCount": 362
   },
   {
     "id": "NOAirbaseLightsFix",
@@ -18695,7 +20293,7 @@
         ]
       }
     ],
-    "downloadCount": 316
+    "downloadCount": 330
   },
   {
     "id": "NOBlackBox",
@@ -18782,7 +20380,7 @@
     "imageUrl": "https://www.tacview.net/img/ico-tacview.png",
     "imageHash": "ce9298cdcef30b7694a2dcc58bc50222b9b41954da553ff6588133964df605fa",
     "isClientOrServer": "Both",
-    "downloadCount": 8113,
+    "downloadCount": 8145,
     "isAiAssisted": "False"
   },
   {
@@ -18820,7 +20418,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 239
+    "downloadCount": 243
   },
   {
     "id": "NOCobra",
@@ -18871,194 +20469,7 @@
         "hash": "sha256:f26f4b2da6f8ecfa0e5c383ee2ac26c7bb8cdf793e12446612d34521f3442418"
       }
     ],
-    "downloadCount": 1455,
-    "isAiAssisted": "False"
-  },
-  {
-    "id": "NOControllerVibration",
-    "displayName": "NOControllerVibration",
-    "description": "A mod to allow dynamic vibration feedback in Nuclear Option for any controller.",
-    "tags": [
-      "mod",
-      "ffb"
-    ],
-    "urls": [
-      {
-        "name": "info",
-        "url": "https://github.com/pauel3312/NOControllerVibration"
-      }
-    ],
-    "authors": [
-      "pauel3312"
-    ],
-    "githubOwner": "pauel3312",
-    "githubRepoName": "NOControllerVibration",
-    "autoUpdateArtifacts": "True",
-    "artifacts": [
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.35.0.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.35.1",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.35.0.0/NOCV.zip",
-        "hash": "sha256:3a1901967ae96adb0291279363566cd8bcdaf4e4fc808a63eedac13c52ba9e88"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.34.6.1",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.34.6.1/NOCV.zip",
-        "hash": "sha256:73ce90773bfdccf0b2278f8c22629a388579c949a8be43c6db3527c30d802f9c"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.34.6.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.34.6.0/NOCV.zip",
-        "hash": "sha256:16d8a4c8bbeec5e1b1e32fafa5c6e06ca4216b8ab1d3df7a99cda343a8488a0d"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.34.1.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.34.1.0/NOCV.zip",
-        "hash": "sha256:85e1485874db42d4ef612d9a0f9dec735e7b3d8fb7032e865f2e2e6e88f33635"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.34.0.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.34.0.0/NOCV.zip",
-        "hash": "sha256:63014052a9c917b39884a3378d3ba5fd0ef26a7977aaee535e0f3b50b34926b8"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.4.2",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.4.2/NOCV.zip",
-        "hash": "sha256:d818ef3abd2a6d573947d40c29741d0ac5e0b5cf2f2442ad02d9ed800a4cfef6"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.4.1",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.4.1/NOCV.zip",
-        "hash": "sha256:4d695429c7bc1f142ee20fd9d6688508f89a408ee0d5f3fab2bb7bb99a7f33cc"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.4.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.4.0/NOCV.zip",
-        "hash": "sha256:fdfe602eac1db0fa1d77aa084daf9e776c534a3f70ad6d382e8f2e0d82a85e9c"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.7",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.7/NOCV.zip",
-        "hash": "sha256:2fc0d8e1fabf4e893ea2e7f1d970eb9117c7b6149e03889037f15e92e602c1e4"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.6",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.6/NOCV.zip",
-        "hash": "sha256:f20c7b8e7fc56f4c9a9c39a78e132fe5c3982bbbf987cbf93151d4f6ed7c9813"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.5",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.5/NOCV.zip",
-        "hash": "sha256:0c9e8b1f7e49ea9025230c2133b9cf4aa7525dbdbdb2da06203b7040a9e1d914"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.4",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.4/NOCV.zip",
-        "hash": "sha256:9e1372e9a393cd20c54f018d8244d4f3524789e895094265f8c23f3d3338a76e"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.3",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.3/NOCV.zip",
-        "hash": "sha256:cd4e1828f808c0888d58d08edbc588bd034b16cb069f4f02affd4a9bd5ea4f37"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.2",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.2/NOCV.zip",
-        "hash": "sha256:3fc8eb9ce40b6f07e8423e9eeddda1bf9892f8d404ae22ff2bd5e8bb0e3f8bb9"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.1",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.1/NOCV.zip",
-        "hash": "sha256:b52273ca2156036501ede2f2978fdc8d67305afaa44379858609dc8459c5218b"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.3.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.3.0/NOCV.zip",
-        "hash": "sha256:79b2ef434124146b04134865a1935c498a05d717a0c4678232271ab450151c1c"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.2.3",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.2.3/NOCV.zip",
-        "hash": "sha256:461211606c773ed62cca10dd172738603b03d131e4032e40e9a6ed59da7d3e65"
-      },
-      {
-        "fileName": "NOCV.zip",
-        "version": "0.33.2.2",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.33",
-        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.33.2.2/NOCV.zip",
-        "hash": "sha256:0d65fdb6fb55601346750c0e9251bcd14e52a631bf4fa540aba835d781401d74"
-      }
-    ],
-    "downloadCount": 2669,
+    "downloadCount": 1478,
     "isAiAssisted": "False"
   },
   {
@@ -19144,7 +20555,7 @@
         ]
       }
     ],
-    "downloadCount": 1230,
+    "downloadCount": 1243,
     "isAiAssisted": "False"
   },
   {
@@ -19177,7 +20588,7 @@
         "hash": "sha256:0af5bd580d11285c5723828da014cf99f00e784dd14b7b40ea700a63e127449b"
       }
     ],
-    "downloadCount": 880,
+    "downloadCount": 882,
     "isAiAssisted": "False"
   },
   {
@@ -19222,7 +20633,7 @@
         }
       }
     ],
-    "downloadCount": 999
+    "downloadCount": 1017
   },
   {
     "id": "NOCustomMaps.CascadiaFalling",
@@ -19270,7 +20681,7 @@
         ]
       }
     ],
-    "downloadCount": 8442,
+    "downloadCount": 8549,
     "isAiAssisted": "True"
   },
   {
@@ -19341,7 +20752,7 @@
         "hash": "sha256:dcad92ae51da5b46f38e709c81d07a8f448b2f08243a78b3814a28e137238af7"
       }
     ],
-    "downloadCount": 20350,
+    "downloadCount": 20691,
     "isAiAssisted": "False"
   },
   {
@@ -19387,7 +20798,7 @@
         }
       }
     ],
-    "downloadCount": 2730
+    "downloadCount": 2784
   },
   {
     "id": "NOCustomMaps.OpenSkies.KoreanPeninsula",
@@ -19432,7 +20843,7 @@
         }
       }
     ],
-    "downloadCount": 4222
+    "downloadCount": 4283
   },
   {
     "id": "NOCustomMaps.OpenSkies.LofotenNarvik",
@@ -19477,7 +20888,52 @@
         }
       }
     ],
-    "downloadCount": 2724
+    "downloadCount": 2766
+  },
+  {
+    "id": "NOCustomMaps.OpenSkies.NevadaTestRanges",
+    "displayName": "Nevada Test Ranges (Open Skies)",
+    "description": "The real Nevada Test and Training Range at true scale, a 220 km square from Death Valley to Las Vegas, with real terrain, roads, Las Vegas and 15 airfields: Nellis, Creech, Area 51, Tonopah Test Range and more. A map for NOCustomMaps; its 15 missions (a 2-3 hour co-op war, Storm Area 51, a Death Valley time trial and more) are on the Steam Workshop. The host and every player need the same version. Part of Open Skies. If the download does not finish, get nevada-test-ranges.zip from the info page in your browser and unzip it into BepInEx/plugins/NOCustomMaps/maps.",
+    "tags": [
+      "Terrain",
+      "Map"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/metasprojects/open-skies-releases"
+      },
+      {
+        "name": "Steam Workshop missions",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474"
+      }
+    ],
+    "authors": [
+      "Meta"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "metasprojects",
+    "githubRepoName": "open-skies-releases",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseTagPrefix": "nevada-test-ranges-v",
+    "releaseAssetName": "nevada-test-ranges.zip",
+    "artifacts": [
+      {
+        "fileName": "nevada-test-ranges.zip",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip",
+        "hash": "sha256:22b7160da1d033dd5816b54b53b9da971b957b364f7d5ec1a36b5ab63b920a97",
+        "extends": {
+          "id": "NOCustomMaps",
+          "version": "1.4.2"
+        }
+      }
+    ],
+    "downloadCount": 59
   },
   {
     "id": "NOCustomMaps.OpenSkies.StraitOfHormuz",
@@ -19522,7 +20978,7 @@
         }
       }
     ],
-    "downloadCount": 3875
+    "downloadCount": 3953
   },
   {
     "id": "NOCustomMaps.OpenSkies.TaiwanStrait",
@@ -19567,7 +21023,7 @@
         }
       }
     ],
-    "downloadCount": 2843
+    "downloadCount": 2879
   },
   {
     "id": "NOCustomMaps.SwissAlps",
@@ -19631,7 +21087,7 @@
         }
       }
     ],
-    "downloadCount": 21018,
+    "downloadCount": 21266,
     "isAiAssisted": "False"
   },
   {
@@ -19701,7 +21157,7 @@
         ]
       }
     ],
-    "downloadCount": 1042,
+    "downloadCount": 1043,
     "isAiAssisted": "False"
   },
   {
@@ -19735,7 +21191,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 315,
+    "downloadCount": 316,
     "isAiAssisted": "False"
   },
   {
@@ -19775,7 +21231,7 @@
         ]
       }
     ],
-    "downloadCount": 5574,
+    "downloadCount": 5606,
     "isAiAssisted": "False"
   },
   {
@@ -19813,7 +21269,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 4304,
+    "downloadCount": 4388,
     "isAiAssisted": "True"
   },
   {
@@ -19850,7 +21306,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 566,
+    "downloadCount": 579,
     "isAiAssisted": "False"
   },
   {
@@ -19893,7 +21349,7 @@
         ]
       }
     ],
-    "downloadCount": 323
+    "downloadCount": 338
   },
   {
     "id": "NOLiveryPlus",
@@ -19928,6 +21384,54 @@
     ],
     "downloadCount": 386,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "NoMapAirbases",
+    "displayName": "NoMapAirbases",
+    "description": "Airbases on the in-flight map with working facility counts.\n\n- **Airbases in flight** - airbases are shown on the maximized map while you are in an aircraft.\n- **Facility status** - airbase tooltips show working/total counts for helipads, revetments, medium and heavy hangars; carrier tooltips do the same for ship hangars.\n- **Color coding** - a row is white when everything works, warning-colored when some facilities are damaged, and gray when all of them are destroyed.\n- **CEV repairs** - friendly CEVs get a ring on the map; when one repairs a destroyed building, its tooltip shows the building, the time left and a progress ring.",
+    "tags": [
+      "mod",
+      "QoL",
+      "Map",
+      "airbase",
+      "hangars",
+      "repair"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/NiJeTi/NoMapAirbases"
+      }
+    ],
+    "authors": [
+      "NiJeTi"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "NiJeTi",
+    "githubRepoName": "NoMapAirbases",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "False",
+    "artifacts": [
+      {
+        "fileName": "NoMapAirbases.dll",
+        "version": "1.1.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.3",
+        "downloadUrl": "https://github.com/NiJeTi/NoMapAirbases/releases/download/v1.1.1/NoMapAirbases.dll",
+        "hash": "sha256:f1dc35d7c973478947baf272892f8d757bfba27ff47b68360b7af5df9b13a4b0"
+      },
+      {
+        "fileName": "NoMapAirbases.dll",
+        "version": "1.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.3",
+        "downloadUrl": "https://github.com/NiJeTi/NoMapAirbases/releases/download/v1.1.0/NoMapAirbases.dll",
+        "hash": "sha256:4b810f5ffdf1d1b0272b8d27b6b039a2ef9e6ee7973a0a700faff2f35ec698d2"
+      }
+    ],
+    "downloadCount": 66
   },
   {
     "id": "NOMapLoader",
@@ -20014,7 +21518,7 @@
         "hash": "sha256:d5097c29370682ad2e02ce56baf73de184d9afa2a3ebab8b9116b3bdf2058b3d"
       }
     ],
-    "downloadCount": 10592,
+    "downloadCount": 10770,
     "isAiAssisted": "False"
   },
   {
@@ -20039,6 +21543,24 @@
     "githubRepoName": "NO-Map-Overhaul",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "NoMapOverhaul-v0.7.6-nomm.zip",
+        "version": "0.7.6",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/baanish/NO-Map-Overhaul/releases/download/v0.7.6/NoMapOverhaul-v0.7.6-nomm.zip",
+        "hash": "sha256:176f2e6c15de9ad87d49f4e965d6e84deec8e5522d159cce518b538d829c7d41"
+      },
+      {
+        "fileName": "NoMapOverhaul-v0.7.5-nomm.zip",
+        "version": "0.7.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/baanish/NO-Map-Overhaul/releases/download/v0.7.5/NoMapOverhaul-v0.7.5-nomm.zip",
+        "hash": "sha256:56092a822a5736fc6126c240e229fef6676580fb5479ddd44f5ddef9e6afbc96"
+      },
       {
         "fileName": "NoMapOverhaul-v0.7.4-nomm.zip",
         "version": "0.7.4",
@@ -20121,7 +21643,7 @@
         "hash": "sha256:d7aba3f84cd835eaa5a84ff1e1fd4b068b32c4f5d6742051bdba99c7d57428e7"
       }
     ],
-    "downloadCount": 2767,
+    "downloadCount": 3259,
     "isAiAssisted": "False"
   },
   {
@@ -20184,7 +21706,7 @@
         "hash": "sha256:626645001525a51f2ae93e44af573e4960eb400726c468cc9a5b508eb972a96c"
       }
     ],
-    "downloadCount": 978,
+    "downloadCount": 1000,
     "isAiAssisted": "False"
   },
   {
@@ -20244,7 +21766,7 @@
         "hash": "sha256:f160d8464641126ce271ce594fa1176267f0b72d35b2f9f5989915bfb5467cd7"
       }
     ],
-    "downloadCount": 1123,
+    "downloadCount": 1173,
     "isAiAssisted": "False"
   },
   {
@@ -20297,7 +21819,7 @@
         "hash": "sha256:b2a46d825f3c3d16fa2d08759e1a76ca05d999ca8999cf58de444e01db6bc7bb"
       }
     ],
-    "downloadCount": 660,
+    "downloadCount": 720,
     "isAiAssisted": "False"
   },
   {
@@ -20341,7 +21863,7 @@
         "hash": "sha256:d642242bb836ab78e33f8e50982972a4813d0da2b23328044d833e649ed83393"
       }
     ],
-    "downloadCount": 442,
+    "downloadCount": 450,
     "isAiAssisted": "False"
   },
   {
@@ -20376,7 +21898,7 @@
         "hash": "sha256:b2e0cec81a9588cddeef5f10d27ac4a33187c79921d694b98e2278d5965a6a33"
       }
     ],
-    "downloadCount": 159
+    "downloadCount": 180
   },
   {
     "id": "NoNukeAftermath",
@@ -20435,7 +21957,7 @@
         "hash": "sha256:7e32a546b4ce21d698d23aa54ff872e825e655da65513926d6e6930de7b89c99"
       }
     ],
-    "downloadCount": 4870,
+    "downloadCount": 5028,
     "isAiAssisted": "False"
   },
   {
@@ -20468,10 +21990,19 @@
     "artifacts": [
       {
         "fileName": "NOPlannerLink.dll",
+        "version": "1.10.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.10.1/NOPlannerLink.dll",
+        "hash": "sha256:653458dcc3230addfdf29b634227a9b0b895ac59241e2f2500bddb1b10df3f28"
+      },
+      {
+        "fileName": "NOPlannerLink.dll",
         "version": "1.10.0",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35",
         "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.10.0/NOPlannerLink.dll",
         "hash": "sha256:8f6e796041a6d24afd55b4a0b80d5e1601b4be312d0d69f3683f46def3a249b6"
       },
@@ -20480,7 +22011,7 @@
         "version": "1.9.0",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35",
         "downloadUrl": "https://github.com/Baeloha/NOPlannerLink/releases/download/v1.9.0/NOPlannerLink.dll",
         "hash": "sha256:3c994c9f46a7814befa7ec75f08ea3df714b191b48a2e45d388b43f1395a7d05"
       },
@@ -20596,7 +22127,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 57
+    "downloadCount": 72
   },
   {
     "id": "NOPlayerSlingload",
@@ -20630,7 +22161,7 @@
         "hash": "sha256:8b0e872ccc584840c971255cd849c08d347a86d762d88058592c38243767bfd2"
       }
     ],
-    "downloadCount": 1315,
+    "downloadCount": 1331,
     "isAiAssisted": "False"
   },
   {
@@ -20663,7 +22194,7 @@
         "version": "1.2.2",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.35.1",
+        "gameVersion": "0.35.3",
         "downloadUrl": "https://github.com/NiJeTi/NoSmoothTime/releases/download/v1.2.2/NoSmoothTime.dll",
         "hash": "sha256:ce4d29103765c0153f85999d48a7668edfe24c839dfb8fbaa2d1b1bf8127a692"
       },
@@ -20695,7 +22226,7 @@
         "hash": "sha256:7f4094305adf9fda13233bfb021a706413a50c174a0c7f49d17af5ac58ebfe31"
       }
     ],
-    "downloadCount": 1589,
+    "downloadCount": 1758,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -20742,7 +22273,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 532,
+    "downloadCount": 536,
     "isAiAssisted": "False"
   },
   {
@@ -20796,7 +22327,7 @@
         "hash": "sha256:31df11fc9393423ae952cddb640b8355dd2bad4b8bb714b01d9a2a4685239089"
       }
     ],
-    "downloadCount": 121
+    "downloadCount": 125
   },
   {
     "id": "NOVISR",
@@ -20890,7 +22421,7 @@
         "hash": "sha256:d6eaea23d091965283601695dc08dd39269db7dab30eeef3fa2e047fa033cd0f"
       }
     ],
-    "downloadCount": 542
+    "downloadCount": 665
   },
   {
     "id": "NOVor",
@@ -20934,7 +22465,7 @@
         "hash": "sha256:5b2f92e108a326c96f66b54da1b2c3e89c62e9ec7738a9c1167d9100821ba87e"
       }
     ],
-    "downloadCount": 548,
+    "downloadCount": 554,
     "isAiAssisted": "False"
   },
   {
@@ -20963,6 +22494,98 @@
     "isAiAssisted": "True",
     "artifacts": [
       {
+        "fileName": "NOVR-Interactive-0.5.0.13.zip",
+        "version": "0.5.0.13",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.13/NOVR-Interactive-0.5.0.13.zip",
+        "hash": "sha256:ddfcc242b8cbed7d6deac4888a4095b118465a28bd9f738309faf07893b36311",
+        "incompatibilities": [
+          {
+            "id": "uuvr",
+            "version": "0.4.0"
+          },
+          {
+            "id": "NOVRMod",
+            "version": "1.35"
+          },
+          {
+            "id": "NuclearOptionVRFix",
+            "version": "1.0"
+          }
+        ]
+      },
+      {
+        "fileName": "NOVR-Interactive-0.5.0.12.zip",
+        "version": "0.5.0.12",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.12/NOVR-Interactive-0.5.0.12.zip",
+        "hash": "sha256:9de8d26bc65187de9f9f47370d37bc2ab2d046a9cfc653f2c5a3f45f53ae7ed7",
+        "incompatibilities": [
+          {
+            "id": "uuvr",
+            "version": "0.4.0"
+          },
+          {
+            "id": "NOVRMod",
+            "version": "1.35"
+          },
+          {
+            "id": "NuclearOptionVRFix",
+            "version": "1.0"
+          }
+        ]
+      },
+      {
+        "fileName": "NOVR-Interactive-0.5.0.11.zip",
+        "version": "0.5.0.11",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.11/NOVR-Interactive-0.5.0.11.zip",
+        "hash": "sha256:11a5ceb17a111442ffa7702950920a4f77d634bcae6069a19e3c2a02fe043096",
+        "incompatibilities": [
+          {
+            "id": "uuvr",
+            "version": "0.4.0"
+          },
+          {
+            "id": "NOVRMod",
+            "version": "1.35"
+          },
+          {
+            "id": "NuclearOptionVRFix",
+            "version": "1.0"
+          }
+        ]
+      },
+      {
+        "fileName": "NOVR-Interactive-0.5.0.10.zip",
+        "version": "0.5.0.10",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/SilentHeron/novr-interactive/releases/download/v0.5.0.10/NOVR-Interactive-0.5.0.10.zip",
+        "hash": "sha256:302efcb50f3b431c18d8780861b9ef51612eb1da3fb734a7fd68b58138927b4a",
+        "incompatibilities": [
+          {
+            "id": "uuvr",
+            "version": "0.4.0"
+          },
+          {
+            "id": "NOVRMod",
+            "version": "1.35"
+          },
+          {
+            "id": "NuclearOptionVRFix",
+            "version": "1.0"
+          }
+        ]
+      },
+      {
         "fileName": "NOVR-Interactive-0.4.9.0.zip",
         "version": "0.4.9.0",
         "category": "release",
@@ -20986,7 +22609,7 @@
         ]
       }
     ],
-    "downloadCount": 431
+    "downloadCount": 628
   },
   {
     "id": "NOVRMod",
@@ -21108,7 +22731,7 @@
         "version": "2.2.6",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.35.1",
+        "gameVersion": "0.35.3",
         "downloadUrl": "https://github.com/NiJeTi/NoWingmen/releases/download/v2.2.6/NoWingmen.dll",
         "hash": "sha256:bc2b928e9fc754e3e879ae37604ffdcadcd716d89c516230b7e6af68d65cf833"
       },
@@ -21140,7 +22763,7 @@
         "hash": "sha256:6180d1c9e760b145d5570edca4fa6f06b45c87b7cb0244a0a69d17c6fbeb4301"
       }
     ],
-    "downloadCount": 2606
+    "downloadCount": 2820
   },
   {
     "id": "NOWinWingBridge",
@@ -21208,6 +22831,15 @@
     "isAiAssisted": "True",
     "releaseTagPrefix": "v",
     "artifacts": [
+      {
+        "fileName": "NOWT-0.35.0.zip",
+        "version": "0.35.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.35.0/NOWT-0.35.0.zip",
+        "hash": "sha256:d63c4f431149d023936bdf1def03b6ff840f04cd9b7dea38e9b6f77a9f4bcdd8"
+      },
       {
         "fileName": "NOWT-0.34.0.zip",
         "version": "0.34.0",
@@ -21371,7 +23003,7 @@
         "hash": "sha256:63c75a5c5d66f857852ae517e85fe09b899c4b08c19dc0d9bb4e3e1c52332ae7"
       }
     ],
-    "downloadCount": 399
+    "downloadCount": 522
   },
   {
     "id": "NOX",
@@ -21560,7 +23192,7 @@
         ]
       }
     ],
-    "downloadCount": 25870,
+    "downloadCount": 26077,
     "isAiAssisted": "False"
   },
   {
@@ -21585,11 +23217,20 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "NOXMFD_0.88.2.zip",
+        "version": "0.88.2",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.88.2/NOXMFD_0.88.2.zip",
+        "hash": "sha256:44f16dfceb5ed4847e89bbd99a5835bc1dc6b9c673abba368eddb61c0b7b43ad"
+      },
+      {
         "fileName": "NOXMFD_0.88.1.zip",
         "version": "0.88.1",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35.2",
         "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.88.1/NOXMFD_0.88.1.zip",
         "hash": "sha256:9b21e683b1b9709999cfceed19891b88f1b0d82ffad47635821e4f9d345633e8"
       },
@@ -22919,7 +24560,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/roke77/NOXMFD/main/docs/images/icon.png",
     "imageHash": "c8cbf823cb5147537769080ef8753109bf1bac3515d17d1c70af68c336294de0",
-    "downloadCount": 13645,
+    "downloadCount": 13979,
     "isAiAssisted": "False"
   },
   {
@@ -22971,7 +24612,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 7262,
+    "downloadCount": 7302,
     "isAiAssisted": "False"
   },
   {
@@ -22997,6 +24638,15 @@
     "githubRepoName": "nuclear-option-infinite-ammo",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "NuclearOption-InfiniteAmmo.dll",
+        "version": "1.5.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.33",
+        "downloadUrl": "https://github.com/cosistra/nuclear-option-infinite-ammo/releases/download/v1.5.0/NuclearOption-InfiniteAmmo.dll",
+        "hash": "sha256:67cf4bcb553fd69ab254f4c6885b5d38469eca22c0342b5d8e3118165c1c4431"
+      },
       {
         "fileName": "NuclearOption-InfiniteAmmo.dll",
         "version": "1.4.0",
@@ -23034,7 +24684,7 @@
         "hash": "sha256:2408fe71dbf38ec325cc22feec1a75b59849bd29933a4e6131df62273f4a950e"
       }
     ],
-    "downloadCount": 5186,
+    "downloadCount": 5579,
     "isAiAssisted": "False"
   },
   {
@@ -23068,7 +24718,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 539
+    "downloadCount": 543
   },
   {
     "id": "NuclearOption-MouseAim",
@@ -23092,6 +24742,21 @@
     "githubRepoName": "wt-mouse-aim",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "NuclearOption-MouseAim.dll",
+        "version": "1.0.6",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.33",
+        "downloadUrl": "https://github.com/cosistra/wt-mouse-aim/releases/download/v1.0.6/NuclearOption-MouseAim.dll",
+        "hash": "sha256:236b92003e160c5718865daa5102a5e62f295de31a2639270470e05a1497b1b5",
+        "dependencies": [
+          {
+            "id": "BepInEx.ConfigurationManager",
+            "version": "18.4.1"
+          }
+        ]
+      },
       {
         "fileName": "NuclearOption-MouseAim.dll",
         "version": "0.68.0",
@@ -23273,8 +24938,8 @@
         ]
       }
     ],
-    "downloadCount": 8657,
-    "isAiAssisted": "False"
+    "downloadCount": 8968,
+    "isAiAssisted": "True"
   },
   {
     "id": "NuclearOption-Simple-Missile-Bomb-Tracker-and-Tac-Map-Trails",
@@ -23328,7 +24993,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 2337,
+    "downloadCount": 2744,
     "isAiAssisted": "True"
   },
   {
@@ -23364,7 +25029,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 821,
+    "downloadCount": 900,
     "isAiAssisted": "True"
   },
   {
@@ -23401,7 +25066,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 1146,
+    "downloadCount": 1229,
     "isAiAssisted": "True"
   },
   {
@@ -23480,7 +25145,7 @@
         ]
       }
     ],
-    "downloadCount": 1692,
+    "downloadCount": 1862,
     "isAiAssisted": "True"
   },
   {
@@ -23519,7 +25184,7 @@
         ]
       }
     ],
-    "downloadCount": 3515,
+    "downloadCount": 3544,
     "isAiAssisted": "False"
   },
   {
@@ -23555,7 +25220,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 589,
+    "downloadCount": 590,
     "isAiAssisted": "False"
   },
   {
@@ -23689,7 +25354,7 @@
         "hash": "sha256:b57ff0cae168fccb1b6e927d4b9bc2681f244b70c5c6e40b28d6d01eb82d3011"
       }
     ],
-    "downloadCount": 1185,
+    "downloadCount": 1222,
     "isAiAssisted": "False"
   },
   {
@@ -23925,7 +25590,7 @@
         "hash": "sha256:a9931eab5c593e3d3f5676a16ddf54fd0b5e54e06f226fb7695d698602bad50a"
       }
     ],
-    "downloadCount": 63792,
+    "downloadCount": 67083,
     "isAiAssisted": "False"
   },
   {
@@ -24022,7 +25687,7 @@
         "hash": "sha256:99df596c3eee73e57024d7848e31271a5e4f6cac5b512af77541f0865b6da752"
       }
     ],
-    "downloadCount": 2301,
+    "downloadCount": 2361,
     "isAiAssisted": "False"
   },
   {
@@ -24093,6 +25758,19 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "NukeOps_Huntsmen.zip",
+        "version": "0.5.24",
+        "category": "preRelease",
+        "type": "addon",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.5.24/NukeOps_Huntsmen.zip",
+        "hash": "sha256:68e3ab465483547eb19ba08f7c23ce412e54b9a033ef3de679cebaf04d11d4b4",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.0.1"
+        }
+      },
+      {
         "fileName": "NukeOps_Huntsmen_0.4.86.dll",
         "version": "0.4.86",
         "category": "preRelease",
@@ -24107,7 +25785,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 3159
+    "downloadCount": 5139
   },
   {
     "id": "NVGConfig",
@@ -24148,7 +25826,7 @@
         ]
       }
     ],
-    "downloadCount": 4700,
+    "downloadCount": 4742,
     "isAiAssisted": "False"
   },
   {
@@ -24180,6 +25858,15 @@
     "githubRepoName": "One-Life",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "OneLife.zip",
+        "version": "0.1.7",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/Uniplast/One-Life/releases/download/v0.1.7/OneLife.zip",
+        "hash": "sha256:f54000a5f457232e78cdcb6517f99efcce20e756c8eb399b148c01bf8f417e85"
+      },
       {
         "fileName": "OneLife.zip",
         "version": "0.1.6",
@@ -24235,8 +25922,44 @@
         "hash": "sha256:7cad781255ba7e946c7554c9bc7bbdd01a33b48e8543c0a244d749b1e5a3250e"
       }
     ],
-    "downloadCount": 463,
+    "downloadCount": 499,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "OpticalConversion",
+    "displayName": "Optical Conversion",
+    "description": "Converts laser-guided missiles and rockets into optically guided weapons.",
+    "tags": [
+      "Gameplay",
+      "Weapons"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/thexboxpc1/optical-conversion"
+      }
+    ],
+    "authors": [
+      "thexboxpc1"
+    ],
+    "isClientOrServer": "Server",
+    "githubOwner": "thexboxpc1",
+    "githubRepoName": "optical-conversion",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "optical-conversion.dll",
+    "artifacts": [
+      {
+        "fileName": "optical-conversion.dll",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.3",
+        "downloadUrl": "https://github.com/thexboxpc1/optical-conversion/releases/download/1.0.0/optical-conversion.dll",
+        "hash": "sha256:a5f271a9b85917d5be45c84f8c42e705d4c08d875be2ee58bb349de9bd2cd40e"
+      }
+    ],
+    "downloadCount": 16
   },
   {
     "id": "Oritasy",
@@ -24262,6 +25985,15 @@
     "autoUpdateArtifacts": "True",
     "isClientOrServer": "Both",
     "artifacts": [
+      {
+        "fileName": "OritasySS.dll",
+        "version": "0.1.3.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/iallemege/Oritasy-System/releases/download/v0.1.3.1/OritasySS.dll",
+        "hash": "sha256:40b168d1f86bafdc2b5d93bac9d9f1f6618cbf261ae054b1edebf9f83b9135c7"
+      },
       {
         "fileName": "OritasySS.dll",
         "version": "0.1.3",
@@ -24335,7 +26067,7 @@
         "category": "release"
       }
     ],
-    "downloadCount": 4905,
+    "downloadCount": 5071,
     "isAiAssisted": "False"
   },
   {
@@ -24474,7 +26206,7 @@
         "hash": "sha256:9829adb5135f08d0b129453cb685628a7def130371f8f9770f5d3baf28feb66e"
       }
     ],
-    "downloadCount": 14214,
+    "downloadCount": 14331,
     "isAiAssisted": "False"
   },
   {
@@ -24502,6 +26234,15 @@
     "artifacts": [
       {
         "fileName": "ORTIZ-Ops-AIArsenal.dll",
+        "version": "0.2.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/ortizdevelop/ORTIZ-Ops-AIArsenal/releases/download/v0.2.0/ORTIZ-Ops-AIArsenal.dll",
+        "hash": "sha256:0b1e59587617e836ce96b0e1d6c91052567de07fad54c6a4a238c70f1c705915"
+      },
+      {
+        "fileName": "ORTIZ-Ops-AIArsenal.dll",
         "version": "0.1.0",
         "category": "release",
         "type": "plugin",
@@ -24510,8 +26251,8 @@
         "hash": "sha256:295535c345327aaf3f4a9e91ff51f635ef3a4bda8b4ffcf1337841e32b718ee4"
       }
     ],
-    "downloadCount": 672,
-    "isAiAssisted": "False"
+    "downloadCount": 761,
+    "isAiAssisted": "True"
   },
   {
     "id": "ORTIZ-Ops-FieldCommand",
@@ -24536,6 +26277,15 @@
     "autoUpdateArtifacts": "True",
     "releaseAssetName": "ORTIZ-Ops-FieldCommand.dll",
     "artifacts": [
+      {
+        "fileName": "ORTIZ-Ops-FieldCommand.dll",
+        "version": "0.24.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/ortizdevelop/ORTIZ-Ops-FieldCommand/releases/download/v0.24.0/ORTIZ-Ops-FieldCommand.dll",
+        "hash": "sha256:09d9c891f3316ae14ac0d55d5c440af5abdac1739be34d8adb0c6b4b69bc8cde"
+      },
       {
         "fileName": "ORTIZ-Ops-FieldCommand.dll",
         "version": "0.23.1",
@@ -24744,8 +26494,8 @@
         "hash": "sha256:5dcac9d50851f22d7921835771cb415b66160d7c669a033331fcc5f5ee5e419b"
       }
     ],
-    "downloadCount": 793,
-    "isAiAssisted": "False"
+    "downloadCount": 853,
+    "isAiAssisted": "True"
   },
   {
     "id": "ORTIZ-Ops-MissionPresets",
@@ -24769,6 +26519,15 @@
     "autoUpdateArtifacts": "True",
     "releaseAssetName": "ORTIZ-Ops-MissionPresets.dll",
     "artifacts": [
+      {
+        "fileName": "ORTIZ-Ops-MissionPresets.dll",
+        "version": "1.3.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/ortizdevelop/ORTIZ-Ops-MissionPresets/releases/download/v1.3.0/ORTIZ-Ops-MissionPresets.dll",
+        "hash": "sha256:6e8e1b491973dc747d9e09dc4e2dcc5d25f478509759234f81cfc6fa91a0fbe8"
+      },
       {
         "fileName": "ORTIZ-Ops-MissionPresets.dll",
         "version": "1.2.0",
@@ -24806,8 +26565,8 @@
         "hash": "sha256:0560cf08576a3ed8c0aa103aba3d2b2912d304638651263de0f9998b2ce7dc1f"
       }
     ],
-    "downloadCount": 260,
-    "isAiAssisted": "False"
+    "downloadCount": 281,
+    "isAiAssisted": "True"
   },
   {
     "id": "p2082.expansion82",
@@ -24823,14 +26582,14 @@
     "urls": [
       {
         "name": "info",
-        "url": "https://github.com/kingwixly/Expansion2082/"
+        "url": "https://github.com/Primeva2082/Expansion2082/"
       }
     ],
     "authors": [
       "Primeva 2082 Team"
     ],
     "isClientOrServer": "Both",
-    "githubOwner": "kingwixly",
+    "githubOwner": "Primeva2082",
     "githubRepoName": "Expansion2082",
     "autoUpdateArtifacts": "True",
     "artifacts": [
@@ -24840,7 +26599,7 @@
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.3/p2082.expansion82.dll",
+        "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.3/p2082.expansion82.dll",
         "hash": "sha256:2e78b8013db0c17b9d23b0bff4e340994fda1291ccd1150bed373f2b924ec05c"
       },
       {
@@ -24849,7 +26608,7 @@
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.2/p2082.expansion82.dll",
+        "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.2/p2082.expansion82.dll",
         "hash": "sha256:87f3d528d9add4c87b46dbc7db37af6270e9dbdd05d3722f7c27d4bea88fdfab"
       },
       {
@@ -24858,7 +26617,7 @@
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.1/p2082.expansion82.dll",
+        "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.1/p2082.expansion82.dll",
         "hash": "sha256:dfb2d0de80853b68b85d5af36f12e0dbcf3fb2e6def4608ee9c47b7e18acff5f"
       },
       {
@@ -24867,12 +26626,12 @@
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.34.6",
-        "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.0/p2082.expansion82.dll",
+        "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.0/p2082.expansion82.dll",
         "hash": "sha256:18ff0fc117e0cdf92fa2dc5160356468e74da98016b2d37cb3c2d862c6899cb6"
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 11458
+    "downloadCount": 13191
   },
   {
     "id": "P220Primrose",
@@ -24901,6 +26660,36 @@
     "artifacts": [
       {
         "fileName": "P220Primrose.dll",
+        "version": "1.1.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-P220-Primrose-Aircraft-Mod/releases/download/v1.1.1/P220Primrose.dll",
+        "hash": "sha256:4b50a232398e8e96c0cf6f77d34e63cbe936006c58385a2617f5b39157236648",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "P220Primrose.dll",
+        "version": "1.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-P220-Primrose-Aircraft-Mod/releases/download/v1.1.0/P220Primrose.dll",
+        "hash": "sha256:d15c730f054acc072d0f293accbcfa1f79dab3b14e934eea8074789d0f7e27ce",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "P220Primrose.dll",
         "version": "1.0.2",
         "category": "release",
         "type": "plugin",
@@ -24910,7 +26699,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -24930,7 +26719,42 @@
         ]
       }
     ],
-    "downloadCount": 7203
+    "downloadCount": 8728
+  },
+  {
+    "id": "Pauel3312.NOCV",
+    "displayName": "Controller Vibration",
+    "description": "Adds controller vibration for haptic feedback",
+    "tags": [
+      "mod",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/pauel3312/NOControllerVibration"
+      }
+    ],
+    "authors": [
+      "pauel3312"
+    ],
+    "githubOwner": "pauel3312",
+    "githubRepoName": "NOControllerVibration",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "NOCV.zip",
+    "artifacts": [
+      {
+        "fileName": "NOCV.zip",
+        "version": "0.35.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.35.0.0/NOCV.zip",
+        "hash": "sha256:3a1901967ae96adb0291279363566cd8bcdaf4e4fc808a63eedac13c52ba9e88"
+      }
+    ],
+    "isAiAssisted": "False",
+    "downloadCount": 2783
   },
   {
     "id": "Pauel3312.NOKillWeapons",
@@ -24952,24 +26776,25 @@
     "githubOwner": "pauel3312",
     "githubRepoName": "NOKillWeapons",
     "autoUpdateArtifacts": "True",
+    "releaseAssetName": "NOKW.zip",
     "artifacts": [
       {
-        "fileName": "GrayWar.KillWeapons.API.dll",
+        "fileName": "NOKW.zip",
+        "version": "0.35.2.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.1.0",
+        "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.2.0/NOKW.zip",
+        "hash": "sha256:5371cdf066c7715206c73bfdc1eaa5209b273edc571a2da54635e0dfdf0b9ef8"
+      },
+      {
+        "fileName": "NOKW.zip",
         "version": "0.35.1.0",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.35.1",
-        "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.1.0/GrayWar.KillWeapons.API.dll",
-        "hash": "sha256:b5b74933d39a82af8f3a3b45c5dcf55e5c87b49be16fb0ef596e33769eb0431f"
-      },
-      {
-        "fileName": "GrayWar.KillWeapons.API.dll",
-        "version": "0.35.0.0",
-        "category": "release",
-        "type": "plugin",
-        "gameVersion": "0.35.1",
-        "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.0.0/GrayWar.KillWeapons.API.dll",
-        "hash": "sha256:802a5366929644ab2bb10d942c5ebf7a00c98b6a77c157ecc57b9a857ea8a511"
+        "gameVersion": "0.35.1.0",
+        "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.1.0/NOKW.zip",
+        "hash": "sha256:fa6931753109a56f8ec392a18c81cd8c0402cb13c8d80974c9ddd3effa9b0c33"
       },
       {
         "fileName": "NOKW.zip",
@@ -25008,7 +26833,7 @@
         "hash": "sha256:b8899af8d033a66218213b8a041f3d6ca5eddcb21e6617205822eab7cbdd477e"
       }
     ],
-    "downloadCount": 4593,
+    "downloadCount": 4379,
     "isAiAssisted": "False"
   },
   {
@@ -25087,7 +26912,7 @@
         "hash": "sha256:5a0d349411bfc2eccffdf0cfa29d82c2563766f52da82326a56ab9d639322af4"
       }
     ],
-    "downloadCount": 5001,
+    "downloadCount": 5314,
     "isAiAssisted": "False"
   },
   {
@@ -25110,24 +26935,25 @@
     "githubOwner": "pauel3312",
     "githubRepoName": "PauelsRandomFixes",
     "autoUpdateArtifacts": "True",
+    "releaseAssetName": "PRF.zip",
     "artifacts": [
       {
-        "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
+        "fileName": "PRF.zip",
         "version": "0.35.1.0",
         "category": "release",
         "type": "plugin",
         "gameVersion": "0.35.1",
-        "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.1.0/Pauel3312.PauelsRandomFixes.Bote.dll",
-        "hash": "sha256:1fe49b6c17ec68ba8b1ab10eb4abab522cc8f0f6e335e6ae5d088639f40c7461"
+        "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.1.0/PRF.zip",
+        "hash": "sha256:98180245ad0ecc77361d7c8450022cc98916072cd037661c4fd9ac31550ef8af"
       },
       {
-        "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
+        "fileName": "PRF.zip",
         "version": "0.35.0.1",
         "category": "release",
         "type": "plugin",
-        "gameVersion": "0.34.2",
-        "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/Pauel3312.PauelsRandomFixes.Bote.dll",
-        "hash": "sha256:abc29b36fd985a703fd66fa3b267465eeee5527174f8b551cd7d9bacc71feb51"
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/PRF.zip",
+        "hash": "sha256:d78b210828c129f60997f4d27646b0c48db431f6a659f420c7038448c552ac63"
       },
       {
         "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
@@ -25229,8 +27055,52 @@
         "hash": "sha256:141f8733266f619096b85699271f673c1afc0404d30912d3c25817f2c9b22756"
       }
     ],
-    "downloadCount": 4372,
+    "downloadCount": 198,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "Pauel3312.UDPHeadTrack",
+    "displayName": "UDP Headtrack Client",
+    "description": "Adds UDP headtrack mode for Nuclear Option.",
+    "tags": [
+      "mod",
+      "QoL"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/pauel3312/UDPHeadTrackClient"
+      }
+    ],
+    "authors": [
+      "pauel3312"
+    ],
+    "githubOwner": "pauel3312",
+    "githubRepoName": "UDPHeadTrackClient",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "Pauel3312.UDPHeadtrack.dll",
+    "artifacts": [
+      {
+        "fileName": "Pauel3312.UDPHeadtrack.dll",
+        "version": "0.35.2.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/pauel3312/UDPHeadtrackClient/releases/download/v0.35.2.0/Pauel3312.UDPHeadtrack.dll",
+        "hash": "sha256:2ac7fed64c0ca78c996ad23661b4861f12e2b5874d8b6b02d237cf7c91f38d01"
+      },
+      {
+        "fileName": "Pauel3312.UDPHeadtrack.dll",
+        "version": "0.35.0.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.1",
+        "downloadUrl": "https://github.com/pauel3312/UDPHeadtrackClient/releases/download/v0.35.0.0/Pauel3312.UDPHeadtrack.dll",
+        "hash": "sha256:02f86a223a6be75e77021b67883f8e6a5bc68db365c6952ad6d386c02607bfce"
+      }
+    ],
+    "isAiAssisted": "False",
+    "downloadCount": 12
   },
   {
     "id": "PB22Trident",
@@ -25258,6 +27128,21 @@
     "artifacts": [
       {
         "fileName": "PB22Trident.dll",
+        "version": "1.3.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-PB-22-Trident-Aircraft-Mod/releases/download/v1.3.0/PB22Trident.dll",
+        "hash": "sha256:a7c43a6a04f5980a69cf63a036755f57627ea2e39b3d12fb9ce9ea53fec543d9",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "PB22Trident.dll",
         "version": "1.2.2",
         "category": "release",
         "type": "plugin",
@@ -25267,7 +27152,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -25302,7 +27187,7 @@
         ]
       }
     ],
-    "downloadCount": 19722,
+    "downloadCount": 22577,
     "isAiAssisted": "False"
   },
   {
@@ -25333,6 +27218,21 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "Phantasms-Arsenal-1.1.19.zip",
+        "version": "1.1.19",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.2",
+        "downloadUrl": "https://github.com/XBarni999/Phantasms-Arsenal/releases/download/v1.1.19/Phantasms-Arsenal-1.1.19.zip",
+        "hash": "sha256:0203c7c6712019063aef38ba1a7b7c10a5aa8dce9c871957527411c2acb9b49c",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
         "fileName": "Phantasms-Arsenal-1.1.18.zip",
         "version": "1.1.18",
         "category": "release",
@@ -25343,7 +27243,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -25468,7 +27368,7 @@
         ]
       }
     ],
-    "downloadCount": 8082,
+    "downloadCount": 9037,
     "isAiAssisted": "False"
   },
   {
@@ -25501,7 +27401,7 @@
         "hash": "sha256:33076f4deceb06291c07c70a1ce0541548f99b882bdf6f5722d02a30898878c3"
       }
     ],
-    "downloadCount": 684,
+    "downloadCount": 692,
     "isAiAssisted": "False"
   },
   {
@@ -25538,7 +27438,7 @@
         "hash": "sha256:fca74a6f0d990d4e57bc4439bec46c5057e67254900f62359063319609a9ccec"
       }
     ],
-    "downloadCount": 130
+    "downloadCount": 146
   },
   {
     "id": "pixy_voice",
@@ -25720,7 +27620,7 @@
         "hash": "sha256:33d5363ba6f8329c9a809c900595c7c5e178e85e25fe615d9b6ca625e957cff4"
       }
     ],
-    "downloadCount": 8174,
+    "downloadCount": 8480,
     "isAiAssisted": "True"
   },
   {
@@ -25825,7 +27725,7 @@
         }
       }
     ],
-    "downloadCount": 3459,
+    "downloadCount": 3527,
     "isAiAssisted": "False"
   },
   {
@@ -25963,7 +27863,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-RepairProgress/releases/download/v1.0.0/RepairProgress.zip"
       }
     ],
-    "downloadCount": 13563,
+    "downloadCount": 13704,
     "isAiAssisted": "False"
   },
   {
@@ -26002,8 +27902,54 @@
         "hash": "sha256:08dd8400304cc5b6d18ee26611879a39f89709e3140f2dc28f6528008ad38ea2"
       }
     ],
-    "downloadCount": 1225,
+    "downloadCount": 1243,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "ReverseDetent",
+    "displayName": "Reverse Detent - C-75 Thrust Reverse",
+    "description": "Puts the C-75 Mercator's thrust reversers on the throttle: forward, airbrake, then reverse. With the throttle at idle, release and hold throttle down again for reverse. Optional automatic reverse on touchdown. Client-side.",
+    "tags": [
+      "mod",
+      "QoL",
+      "Aircraft"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/RAGessler/ReverseDetent"
+      }
+    ],
+    "authors": [
+      "RAGessler"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "RAGessler",
+    "githubRepoName": "ReverseDetent",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "ReverseDetent.dll",
+    "artifacts": [
+      {
+        "fileName": "ReverseDetent.dll",
+        "version": "1.1.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/ReverseDetent/releases/download/v1.1.0/ReverseDetent.dll",
+        "hash": "sha256:dbf1da7fc9562c10c5d19edef1bc742562e4f22a25c85bb8f4e6a54937e11fb6"
+      },
+      {
+        "fileName": "ReverseDetent.dll",
+        "version": "1.0.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/ReverseDetent/releases/download/v1.0.0/ReverseDetent.dll",
+        "hash": "sha256:4ffdefb0b027061041387c4ff8212c90d090eabf3ad1d819e04851d5f22b417e"
+      }
+    ],
+    "downloadCount": 46
   },
   {
     "id": "RevertToStoneAge",
@@ -26030,6 +27976,15 @@
     "githubRepoName": "Revert-To-Stone-Age",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "RevertToStoneAge-v1.11.2.zip",
+        "version": "1.11.2",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.1",
+        "downloadUrl": "https://github.com/XBarni999/Revert-To-Stone-Age/releases/download/v1.11.2/RevertToStoneAge-v1.11.2.zip",
+        "hash": "sha256:a440cfa197587d64d8afbfd1da0bc6ae3acf2152bf10c4ce7e99619776f4628f"
+      },
       {
         "fileName": "RevertToStoneAge-1.10.0.zip",
         "version": "1.10.0",
@@ -26058,7 +28013,7 @@
         "hash": "sha256:990fb5a50eaabe43659331c93a0d0d6e3b4fb1e0b5e07de355aa28a7102aebe1"
       }
     ],
-    "downloadCount": 1419,
+    "downloadCount": 1617,
     "isAiAssisted": "False"
   },
   {
@@ -26196,7 +28151,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 4003
+    "downloadCount": 4133
   },
   {
     "id": "RITA_RVWS",
@@ -26280,7 +28235,7 @@
         ]
       }
     ],
-    "downloadCount": 4011,
+    "downloadCount": 4256,
     "isClientOrServer": "Client",
     "imageUrl": "https://raw.githubusercontent.com/muhimin01/no-rita-rvws/refs/heads/main/RITA_icon.webp",
     "imageHash": "8856b86dd147008bf6589ceee72bcb092c64e61db742d6a1b671ecdd7d0ef2eb",
@@ -26353,7 +28308,7 @@
         "hash": "sha256:28596c0f68258f3e4d024c0ed89c8b5653fd86b1e619f945f9f7080ee6859734"
       }
     ],
-    "downloadCount": 150596,
+    "downloadCount": 151157,
     "isClientOrServer": "Client",
     "isAiAssisted": "False"
   },
@@ -26398,7 +28353,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 167,
+    "downloadCount": 182,
     "isAiAssisted": "False"
   },
   {
@@ -26425,6 +28380,21 @@
     "autoUpdateArtifacts": "True",
     "artifacts": [
       {
+        "fileName": "Stryker_MunitionsPack_0.1.4.nobp",
+        "version": "0.1.4",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/TheStrykerMGS/RykerIndustries-munition-pack/releases/download/v0.1.4/Stryker_MunitionsPack_0.1.4.nobp",
+        "hash": "sha256:668b390ab6304822ad6e6dffbf092ba0a61489d8683d585e294af3942d113b76",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
         "fileName": "Stryker_MunitionsPack_0.1.3.nobp",
         "version": "0.1.3",
         "category": "release",
@@ -26435,7 +28405,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -26455,7 +28425,7 @@
         ]
       }
     ],
-    "downloadCount": 5191,
+    "downloadCount": 6070,
     "isAiAssisted": "False"
   },
   {
@@ -26495,7 +28465,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -26633,7 +28603,7 @@
         ]
       }
     ],
-    "downloadCount": 2165,
+    "downloadCount": 2340,
     "isAiAssisted": "False"
   },
   {
@@ -26675,8 +28645,46 @@
         "hash": "sha256:a1038722ff26f04ba99bf56151892e123370f73ecbc8ae2967d6887dae8617f9"
       }
     ],
-    "downloadCount": 5641,
+    "downloadCount": 5687,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "ShortFinal",
+    "displayName": "Short Final - ILS Landing HUD",
+    "description": "Adds an ILS-style landing HUD for any friendly airfield, including VTOL pads and short strips. Client-side and guidance only: it does not fly the aircraft. Controls: F6 next airfield, Shift+F6 previous, F7 next runway or pad, F10 off.",
+    "tags": [
+      "mod",
+      "QoL",
+      "HUD",
+      "Navigation"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/RAGessler/ShortFinal"
+      }
+    ],
+    "authors": [
+      "RAGessler"
+    ],
+    "isClientOrServer": "Client",
+    "githubOwner": "RAGessler",
+    "githubRepoName": "ShortFinal",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "releaseAssetName": "ShortFinal.dll",
+    "artifacts": [
+      {
+        "fileName": "ShortFinal.dll",
+        "version": "1.0.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/ShortFinal/releases/download/v1.0.1/ShortFinal.dll",
+        "hash": "sha256:f07e00e22a83738cc10febb21ad5cb294d6bf01126e7150898c930eb1fe04949"
+      }
+    ],
+    "downloadCount": 72
   },
   {
     "id": "Sitrep",
@@ -26719,7 +28727,7 @@
         "hash": "sha256:81a7192c8b138162096000b2d6608eb089316eca2fafc29cb350f00d1ead84ea"
       }
     ],
-    "downloadCount": 1145,
+    "downloadCount": 1166,
     "isAiAssisted": "False"
   },
   {
@@ -26814,7 +28822,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-SmokeTrail/releases/download/v2.1.0/SmokeTrail.dll"
       }
     ],
-    "downloadCount": 2175,
+    "downloadCount": 2184,
     "isAiAssisted": "False"
   },
   {
@@ -26856,7 +28864,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -26880,7 +28888,7 @@
         ]
       }
     ],
-    "downloadCount": 13635,
+    "downloadCount": 13978,
     "isAiAssisted": "False"
   },
   {
@@ -26923,7 +28931,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -27017,7 +29025,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/SolarUI.png",
     "imageHash": "cc068f1a83fcfc9e0fcdef28b8d1acd26521476f347317b66292a71910b2913a",
-    "downloadCount": 751,
+    "downloadCount": 764,
     "isAiAssisted": "False"
   },
   {
@@ -27062,7 +29070,7 @@
         "hash": "sha256:de848f759b6490454c0fb1a279d25497a881b7831874350947e26a734372552e"
       }
     ],
-    "downloadCount": 661,
+    "downloadCount": 842,
     "isAiAssisted": "True"
   },
   {
@@ -27104,7 +29112,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-SplitThrottle/releases/download/v1.2.0/SplitThrottle_v1.2.0.zip"
       }
     ],
-    "downloadCount": 928,
+    "downloadCount": 933,
     "isAiAssisted": "False"
   },
   {
@@ -27283,12 +29291,12 @@
         ]
       }
     ],
-    "downloadCount": 4551
+    "downloadCount": 4693
   },
   {
     "id": "superbuccaneer.sb3",
     "displayName": "SB-3 Super Buccaneer",
-    "description": "A transonic low-level strike jet with an internal bomb bay, six wing pylons, a Pave Spike laser pod, AGR-50 Heart Piercer rockets, a bay-mounted 57mm cannon, progressive damage and breakup, and twelve 4K liveries. Brand new cockpit has animated switches. Designed to spawn at airfields on the frontline as a faster ground attacker alternative to the A-19.",
+    "description": "A PALA transonic low-level strike jet with an internal bomb bay, six wing pylons, a Pave Spike laser pod, AGR-50 Heart Piercer rockets, a bay-mounted 57mm cannon, and twelve 4K liveries. Designed to spawn at airfields on the frontline as a faster ground attacker alternative to the A-19.",
     "tags": [
       "mod",
       "aircraft",
@@ -27319,26 +29327,38 @@
         "version": "1.3.4",
         "category": "release",
         "type": "addon",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35",
         "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.3.4/SB-3_Super_Buccaneer_1.3.4.dll",
         "hash": "sha256:a7cc28d3d951d666bf6b021bc70d936a603ff1b84a9844ed4c7e2bf41c4bd774",
         "extends": {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.1.2"
-        }
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
       },
       {
         "fileName": "SB-3_Super_Buccaneer_1.3.3.dll",
         "version": "1.3.3",
         "category": "release",
         "type": "addon",
-        "gameVersion": "0.34.6",
+        "gameVersion": "0.35",
         "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.3.3/SB-3_Super_Buccaneer_1.3.3.dll",
         "hash": "sha256:293a6dd8973b4357bff4d77ed36bdc094a9cb79b724acd4a9e8fe96325608db2",
         "extends": {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.1.2"
-        }
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.0"
+          }
+        ]
       },
       {
         "fileName": "SB-3_Super_Buccaneer_1.3.2.dll",
@@ -27351,7 +29371,13 @@
         "extends": {
           "id": "com.nikkorap.blueprinter",
           "version": "2.1.2"
-        }
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.1.2"
+          }
+        ]
       },
       {
         "fileName": "SB-3_Super_Buccaneer_1.3.1.dll",
@@ -27364,7 +29390,13 @@
         "extends": {
           "id": "com.nikkorap.blueprinter",
           "version": "2.1.2"
-        }
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.1.2"
+          }
+        ]
       },
       {
         "fileName": "SB-3_Super_Buccaneer_1.3.0.dll",
@@ -27377,7 +29409,13 @@
         "extends": {
           "id": "com.nikkorap.blueprinter",
           "version": "2.1.2"
-        }
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.1.2"
+          }
+        ]
       },
       {
         "fileName": "SB-3_Super_Buccaneer_1.2.0.dll",
@@ -27390,10 +29428,16 @@
         "extends": {
           "id": "com.nikkorap.blueprinter",
           "version": "2.1.2"
-        }
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.1.2"
+          }
+        ]
       }
     ],
-    "downloadCount": 6541
+    "downloadCount": 8747
   },
   {
     "id": "TaigaArsenal",
@@ -27434,7 +29478,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -27458,7 +29502,7 @@
         ]
       }
     ],
-    "downloadCount": 1072
+    "downloadCount": 1163
   },
   {
     "id": "TarantulaTiltSensitivity",
@@ -27491,7 +29535,7 @@
         "hash": "sha256:b1fb596a4a883aa1bfdb616bed0210c9c3c44d4d771601db5120e0c600010051"
       }
     ],
-    "downloadCount": 897,
+    "downloadCount": 909,
     "isAiAssisted": "False"
   },
   {
@@ -27530,7 +29574,7 @@
         ]
       }
     ],
-    "downloadCount": 762,
+    "downloadCount": 763,
     "isAiAssisted": "False"
   },
   {
@@ -27563,8 +29607,50 @@
         "hash": null
       }
     ],
-    "downloadCount": 7182,
+    "downloadCount": 7224,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "TargetingTools",
+    "displayName": "Targeting Tools",
+    "description": "Hold a button while selecting targets to pick only anti-air units and radars, without changing your MFD filters. Save your current target selection and recall it later with a key or joystick button.",
+    "tags": [
+      "mod",
+      "QoL",
+      "HUD"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/anomaly44/NO-TargetingTools"
+      }
+    ],
+    "authors": [
+      "anomaly44"
+    ],
+    "githubOwner": "anomaly44",
+    "githubRepoName": "NO-TargetingTools",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "isClientOrServer": "Client",
+    "artifacts": [
+      {
+        "fileName": "TargetingTools.dll",
+        "version": "1.0.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/anomaly44/NO-TargetingTools/releases/download/v1.0.1/TargetingTools.dll",
+        "hash": "sha256:e0e0a7f5a8102a62a4a35abb9f6723953c8ef8cccac473e34f3498ac0275e8c2",
+        "dependencies": [
+          {
+            "id": "BepInEx.ConfigurationManager",
+            "version": "18.4.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 12
   },
   {
     "id": "Ternion_FS3.FCS",
@@ -27602,7 +29688,7 @@
         "dependencies": [
           {
             "id": "blueprinter.ternion",
-            "version": "1.0.1"
+            "version": "1.1.1"
           }
         ]
       },
@@ -27697,7 +29783,7 @@
         ]
       }
     ],
-    "downloadCount": 3284
+    "downloadCount": 3421
   },
   {
     "id": "TernionVaporTuner",
@@ -27734,7 +29820,7 @@
         "dependencies": [
           {
             "id": "blueprinter.ternion",
-            "version": "1.0.1"
+            "version": "1.1.1"
           }
         ]
       },
@@ -27769,7 +29855,7 @@
         ]
       }
     ],
-    "downloadCount": 4854,
+    "downloadCount": 4889,
     "isAiAssisted": "False"
   },
   {
@@ -27917,7 +30003,7 @@
         "downloadUrl": "https://github.com/9138noms/ThirdFaction/releases/download/v1.0.0/ThirdFaction.dll"
       }
     ],
-    "downloadCount": 6882,
+    "downloadCount": 6905,
     "isAiAssisted": "False"
   },
   {
@@ -27991,7 +30077,7 @@
         ]
       }
     ],
-    "downloadCount": 4430,
+    "downloadCount": 5076,
     "isAiAssisted": "True"
   },
   {
@@ -28035,7 +30121,7 @@
         ]
       }
     ],
-    "downloadCount": 358
+    "downloadCount": 386
   },
   {
     "id": "TyphoonMod",
@@ -28073,7 +30159,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 3072
+    "downloadCount": 3369
   },
   {
     "id": "UIPlus",
@@ -28129,7 +30215,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1042
+    "downloadCount": 1381
   },
   {
     "id": "UL2Airtrike",
@@ -28158,6 +30244,21 @@
     "artifacts": [
       {
         "fileName": "UL2Airtrike.dll",
+        "version": "1.2.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-UL2-Airtrike/releases/download/v1.2.0/UL2Airtrike.dll",
+        "hash": "sha256:933fbdb81dd568e56285c87fe69414092f68a954b3b199927d068c41ec85254b",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      },
+      {
+        "fileName": "UL2Airtrike.dll",
         "version": "1.1.1",
         "category": "release",
         "type": "plugin",
@@ -28167,7 +30268,7 @@
         "dependencies": [
           {
             "id": "com.nikkorap.blueprinter",
-            "version": "2.2.0"
+            "version": "2.2.1"
           }
         ]
       },
@@ -28202,7 +30303,7 @@
         ]
       }
     ],
-    "downloadCount": 5032
+    "downloadCount": 5940
   },
   {
     "id": "UndelayedThrottle",
@@ -28234,8 +30335,54 @@
         "hash": "sha256:17002fd05e3fb01ee703f32d85656e2c06cf63977aa9bf81361ca70d67fa5710"
       }
     ],
-    "downloadCount": 729,
+    "downloadCount": 747,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "Undertow.Core",
+    "displayName": "Undertow",
+    "description": "Underwater and anti-submarine warfare (ASW) expansion for Nuclear Option: playable and AI submarines (Murmur, Scylla, Warden, Maelstrom, and unique flagship K-99B Abyssal Lance), ASW ships (Fathom, Dynamo-S) and aircraft (SH-52 Angler, Skua MR-7, VL-49 sonobuoys), underwater acoustics, VLF and SOSUS stations, torpedoes, depth charges, SLBMs, countermeasures, and 4 built-in missions. Requires Blueprinter; host and every client must run the mod in multiplayer.",
+    "tags": [
+      "submarines",
+      "naval",
+      "asw",
+      "weapons",
+      "missions",
+      "blueprinter"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/worldfish5212-design/Undertow"
+      }
+    ],
+    "authors": [
+      "worldfish5212-design"
+    ],
+    "isClientOrServer": "Both",
+    "githubOwner": "worldfish5212-design",
+    "githubRepoName": "Undertow",
+    "autoUpdateArtifacts": "True",
+    "releaseAssetName": "Undertow.zip",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "Undertow.zip",
+        "version": "0.0.63.0",
+        "category": "preRelease",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.63.0/Undertow.zip",
+        "hash": "sha256:c2102aeaa672a7bff20de5de6e259bce5b9ba42fda5b76887d7d4ca709850326",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 184
   },
   {
     "id": "UnitCopyPaste",
@@ -28284,8 +30431,52 @@
         "downloadUrl": "https://github.com/9138noms/UnitCopyPaste/releases/download/v1.0.0/UnitCopyPaste.dll"
       }
     ],
-    "downloadCount": 973,
+    "downloadCount": 975,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "UnityExplorer",
+    "displayName": "Unity Explorer",
+    "description": "Developed by sinai-dev. An in-game UI for exploring, debugging and modifying Unity games.",
+    "tags": [
+      "unity",
+      "explorer",
+      "debug"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/SolarSupremacy/UnityExplorer"
+      },
+      {
+        "name": "original",
+        "url": "https://github.com/sinai-dev/UnityExplorer"
+      }
+    ],
+    "authors": [
+      "SolarSupremacy"
+    ],
+    "githubOwner": "SolarSupremacy",
+    "githubRepoName": "UnityExplorer",
+    "isClientOrServer": "Client",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "False",
+    "releaseTagPrefix": "NO-v",
+    "releaseAssetName": "UnityExplorer.7z",
+    "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/UnityExplorer.png",
+    "imageHash": "90fe75847db7864962331419f992ce14ecabf2a0d039bb9ce74eb170c8c83f22",
+    "artifacts": [
+      {
+        "fileName": "UnityExplorer.7z",
+        "version": "4.9.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.34.6",
+        "downloadUrl": "https://github.com/SolarSupremacy/UnityExplorer/releases/download/NO-v0.34.6/UnityExplorer.7z",
+        "hash": "sha256:ee434ea1aadb677b55878a9cfe802000a6345074e2b2b8a226667a3f33da4b60"
+      }
+    ],
+    "downloadCount": 9
   },
   {
     "id": "Unrestricted-Weapons",
@@ -28341,7 +30532,7 @@
         ]
       }
     ],
-    "downloadCount": 12555,
+    "downloadCount": 12742,
     "isAiAssisted": "False"
   },
   {
@@ -28422,7 +30613,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 427
+    "downloadCount": 498
   },
   {
     "id": "VehicleControl",
@@ -28453,7 +30644,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-VehicleControl/releases/download/v2.3.2/VehicleControl.zip"
       }
     ],
-    "downloadCount": 10393,
+    "downloadCount": 10455,
     "isAiAssisted": "False"
   },
   {
@@ -28502,7 +30693,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/NuclearPlus.png",
     "imageHash": "a2fe8adf88a226a726616865ba477891e79607637f5e11689464363b79dda53a",
-    "downloadCount": 1593,
+    "downloadCount": 1630,
     "isAiAssisted": "False"
   },
   {
@@ -28561,7 +30752,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/FuelLeak.png",
     "imageHash": "ba3282a0a0095ba19a08382507e946dbbb703296f191e3250ca1c231ccb3da4c",
-    "downloadCount": 1407,
+    "downloadCount": 1431,
     "isAiAssisted": "False"
   },
   {
@@ -28607,7 +30798,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/CollimatedHUD.png",
     "imageHash": "a50838ad4f1c39eea75fbde2cb0f6769659dc69c25550478eff20a082e3f4d56",
-    "downloadCount": 2129,
+    "downloadCount": 2156,
     "isAiAssisted": "False"
   },
   {
@@ -28645,7 +30836,7 @@
         "hash": "sha256:c7dcc472a0265b893cd991c1e7dc69184f262d239b599c4a1c4d6226f912412a"
       }
     ],
-    "downloadCount": 80
+    "downloadCount": 84
   },
   {
     "id": "vladzgrid.a37",
@@ -28686,7 +30877,7 @@
         "isAiAssisted": "True"
       }
     ],
-    "downloadCount": 3133
+    "downloadCount": 3239
   },
   {
     "id": "vladzgrid.f4ephantom",
@@ -28739,7 +30930,7 @@
         }
       }
     ],
-    "downloadCount": 11774,
+    "downloadCount": 12121,
     "isAiAssisted": "False"
   },
   {
@@ -28778,7 +30969,7 @@
         }
       }
     ],
-    "downloadCount": 8463,
+    "downloadCount": 8712,
     "isAiAssisted": "False"
   },
   {
@@ -28978,7 +31169,7 @@
         ]
       }
     ],
-    "downloadCount": 1880
+    "downloadCount": 1982
   },
   {
     "id": "WeatherController",
@@ -29009,7 +31200,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-WeatherController/releases/download/v3.0.0/WeatherController_v3.0.0.zip"
       }
     ],
-    "downloadCount": 5150,
+    "downloadCount": 5195,
     "isAiAssisted": "False"
   },
   {
@@ -29126,7 +31317,7 @@
         "hash": "sha256:a5ca9f18d2ef36a3729b4a24eafd0d1adf56ba7d8495cbcb929a3413caca9671"
       }
     ],
-    "downloadCount": 5166,
+    "downloadCount": 5253,
     "isAiAssisted": "False"
   },
   {
@@ -29160,8 +31351,57 @@
         "hash": null
       }
     ],
-    "downloadCount": 17777,
+    "downloadCount": 17904,
     "isAiAssisted": "False"
+  },
+  {
+    "id": "WyvernFlight",
+    "displayName": "X-02S Strike Wyvern",
+    "description": "Adds the X-02S Strike Wyvern from Ace Combat 7 as a playable aircraft with folding wings, a custom cockpit and six exterior liveries.",
+    "tags": [
+      "mod",
+      "aircraft",
+      "blueprinter"
+    ],
+    "urls": [
+      {
+        "name": "info",
+        "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern"
+      },
+      {
+        "name": "source",
+        "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/tree/main/tools/first-flight"
+      },
+      {
+        "name": "license",
+        "url": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/blob/main/LICENSE.md"
+      }
+    ],
+    "authors": [
+      "lastrideronthestorm"
+    ],
+    "githubOwner": "lastrideronthestorm",
+    "githubRepoName": "NO-X02S-SkrikeWyvern",
+    "autoUpdateArtifacts": "True",
+    "isAiAssisted": "True",
+    "artifacts": [
+      {
+        "fileName": "X02S-Strike-Wyvern-v0.9.43.zip",
+        "version": "0.9.43",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.3",
+        "downloadUrl": "https://github.com/lastrideronthestorm/NO-X02S-SkrikeWyvern/releases/download/v0.9.43/X02S-Strike-Wyvern-v0.9.43.zip",
+        "hash": "sha256:7c8fd61985851351e4db2825f97dd2326af9b253f9deeaeb5e0e73e21a788bec",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.1"
+          }
+        ]
+      }
+    ],
+    "downloadCount": 247
   },
   {
     "id": "YawOnMouse",
@@ -29229,7 +31469,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1836,
+    "downloadCount": 1851,
     "isAiAssisted": "False"
   },
   {
@@ -29299,7 +31539,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 411,
+    "downloadCount": 424,
     "isAiAssisted": "False"
   }
 ]

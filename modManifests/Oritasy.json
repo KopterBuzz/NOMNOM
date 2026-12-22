@@ -24,6 +24,15 @@
   "artifacts": [
     {
       "fileName": "OritasySS.dll",
+      "version": "0.1.3.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/iallemege/Oritasy-System/releases/download/v0.1.3.1/OritasySS.dll",
+      "hash": "sha256:40b168d1f86bafdc2b5d93bac9d9f1f6618cbf261ae054b1edebf9f83b9135c7"
+    },
+    {
+      "fileName": "OritasySS.dll",
       "version": "0.1.3",
       "category": "release",
       "type": "plugin",
@@ -95,6 +104,6 @@
       "category": "release"
     }
   ],
-  "downloadCount": 4905,
+  "downloadCount": 5071,
   "isAiAssisted": "False"
 }

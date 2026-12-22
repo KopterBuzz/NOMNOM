@@ -23,6 +23,15 @@
   "artifacts": [
     {
       "fileName": "ORTIZ-Ops-FieldCommand.dll",
+      "version": "0.24.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/ortizdevelop/ORTIZ-Ops-FieldCommand/releases/download/v0.24.0/ORTIZ-Ops-FieldCommand.dll",
+      "hash": "sha256:09d9c891f3316ae14ac0d55d5c440af5abdac1739be34d8adb0c6b4b69bc8cde"
+    },
+    {
+      "fileName": "ORTIZ-Ops-FieldCommand.dll",
       "version": "0.23.1",
       "category": "release",
       "type": "plugin",
@@ -229,6 +238,6 @@
       "hash": "sha256:5dcac9d50851f22d7921835771cb415b66160d7c669a033331fcc5f5ee5e419b"
     }
   ],
-  "downloadCount": 793,
-  "isAiAssisted": "False"
+  "downloadCount": 853,
+  "isAiAssisted": "True"
 }

@@ -1,0 +1,70 @@
+{
+  "id": "evictor.a55b",
+  "displayName": "A-55B Evictor",
+  "description": "The Evictor is a variable-sweep, twin-engine supersonic Interdictor specializing in high-speed, low-altitude attacks. A crew escape capsule protects the pilot from Mach 1+ speeds, and a spacious bomb bay provides ample room for munitions while its 8 wing pylons allow for a maximum exterior payload of 11,000kg. It also features 2 side bays on the nose for defensive heat-seeking missiles.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "strike"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/MangoHabanero99/A55B-Evictor"
+    },
+    {
+      "name": "discord",
+      "url": "https://discord.com/channels/1566773809032331327/1583670962082160792"
+    }
+  ],
+  "authors": [
+    "MangoHabanero99"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "MangoHabanero99",
+  "githubRepoName": "A55B-Evictor",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "A-55B_Evictor_0.1.1.dll",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/0.1.1/A-55B_Evictor_0.1.1.dll",
+      "hash": "sha256:b6a113c5fb493df61891f89312924c0f8bd8372811a0b0c49a7be539d2efc57d",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "A-55B_Evictor_0.1.0.dll",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/0.1.0/A-55B_Evictor_0.1.0.dll",
+      "hash": "sha256:67518109271839aebf28c23d5c5fc6ac4dd021144840b58f6ca316c23e1db4fb",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 978
+}

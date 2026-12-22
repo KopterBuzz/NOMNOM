@@ -12,14 +12,14 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/kingwixly/Expansion2082/"
+      "url": "https://github.com/Primeva2082/Expansion2082/"
     }
   ],
   "authors": [
     "Primeva 2082 Team"
   ],
   "isClientOrServer": "Both",
-  "githubOwner": "kingwixly",
+  "githubOwner": "Primeva2082",
   "githubRepoName": "Expansion2082",
   "autoUpdateArtifacts": "True",
   "artifacts": [
@@ -29,7 +29,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.3/p2082.expansion82.dll",
+      "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.3/p2082.expansion82.dll",
       "hash": "sha256:2e78b8013db0c17b9d23b0bff4e340994fda1291ccd1150bed373f2b924ec05c"
     },
     {
@@ -38,7 +38,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.2/p2082.expansion82.dll",
+      "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.2/p2082.expansion82.dll",
       "hash": "sha256:87f3d528d9add4c87b46dbc7db37af6270e9dbdd05d3722f7c27d4bea88fdfab"
     },
     {
@@ -47,7 +47,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.1/p2082.expansion82.dll",
+      "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.1/p2082.expansion82.dll",
       "hash": "sha256:dfb2d0de80853b68b85d5af36f12e0dbcf3fb2e6def4608ee9c47b7e18acff5f"
     },
     {
@@ -56,10 +56,10 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/kingwixly/Expansion2082/releases/download/1.0.0/p2082.expansion82.dll",
+      "downloadUrl": "https://github.com/Primeva2082/Expansion2082/releases/download/1.0.0/p2082.expansion82.dll",
       "hash": "sha256:18ff0fc117e0cdf92fa2dc5160356468e74da98016b2d37cb3c2d862c6899cb6"
     }
   ],
   "isAiAssisted": "False",
-  "downloadCount": 11458
+  "downloadCount": 13191
 }

@@ -18,24 +18,25 @@
   "githubOwner": "pauel3312",
   "githubRepoName": "NOKillWeapons",
   "autoUpdateArtifacts": "True",
+  "releaseAssetName": "NOKW.zip",
   "artifacts": [
     {
-      "fileName": "GrayWar.KillWeapons.API.dll",
+      "fileName": "NOKW.zip",
+      "version": "0.35.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1.0",
+      "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.2.0/NOKW.zip",
+      "hash": "sha256:5371cdf066c7715206c73bfdc1eaa5209b273edc571a2da54635e0dfdf0b9ef8"
+    },
+    {
+      "fileName": "NOKW.zip",
       "version": "0.35.1.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.1",
-      "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.1.0/GrayWar.KillWeapons.API.dll",
-      "hash": "sha256:b5b74933d39a82af8f3a3b45c5dcf55e5c87b49be16fb0ef596e33769eb0431f"
-    },
-    {
-      "fileName": "GrayWar.KillWeapons.API.dll",
-      "version": "0.35.0.0",
-      "category": "release",
-      "type": "plugin",
-      "gameVersion": "0.35.1",
-      "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.0.0/GrayWar.KillWeapons.API.dll",
-      "hash": "sha256:802a5366929644ab2bb10d942c5ebf7a00c98b6a77c157ecc57b9a857ea8a511"
+      "gameVersion": "0.35.1.0",
+      "downloadUrl": "https://github.com/pauel3312/NOKillWeapons/releases/download/v0.35.1.0/NOKW.zip",
+      "hash": "sha256:fa6931753109a56f8ec392a18c81cd8c0402cb13c8d80974c9ddd3effa9b0c33"
     },
     {
       "fileName": "NOKW.zip",
@@ -74,6 +75,6 @@
       "hash": "sha256:b8899af8d033a66218213b8a041f3d6ca5eddcb21e6617205822eab7cbdd477e"
     }
   ],
-  "downloadCount": 4593,
+  "downloadCount": 4379,
   "isAiAssisted": "False"
 }

@@ -1,0 +1,71 @@
+{
+  "id": "kr67ifritfamily",
+  "displayName": "KR-67 Ifrit Family",
+  "description": "Fly with a friend or take the rear seat with an AI pilot. As the Weapon Systems Officer on the KR-67B, KRB-67B or KR-67-X2, manage radar, targets, weapons and countermeasures from a dedicated cockpit. Adds eight variants to the KR-67A selector, including the variable-sweep X2 and forward-swept EKT. Multiplayer is experimental and requires the same version on the host and all clients.",
+  "authors": [
+    "Jpgamer4045d"
+  ],
+  "tags": [
+    "Aircraft",
+    "Singleplayer",
+    "Multiplayer",
+    "Blueprinter"
+  ],
+  "isClientOrServer": "Both",
+  "isAiAssisted": "True",
+  "githubOwner": "jptecr2314",
+  "githubRepoName": "KR-67-Ifrit-Family",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "KR-67-Ifrit-Family.zip",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family"
+    },
+    {
+      "name": "release notes",
+      "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/tree/main/src"
+    },
+    {
+      "name": "credits",
+      "url": "https://github.com/jptecr2314/KR-67-Ifrit-Family/blob/main/NOTICES.md"
+    }
+  ],
+  "artifacts": [
+    {
+      "fileName": "KR-67-Ifrit-Family.zip",
+      "version": "0.1.13",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.13/KR-67-Ifrit-Family.zip",
+      "hash": "sha256:6176a774c359dcaa2363b5fe00f8556fd072a8fe6d9e987da21a74eea9e77285",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "KR-67-Ifrit-Family.zip",
+      "version": "0.1.12",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.12/KR-67-Ifrit-Family.zip",
+      "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
+    }
+  ],
+  "downloadCount": 1338
+}

@@ -1,0 +1,40 @@
+{
+  "id": "NO-AH90",
+  "displayName": "AH-90 Imp",
+  "description": "Adds the AH-90 Imp, an attack helicopter variant of the UH-90 Ibis available at rank 3.",
+  "tags": [
+    "mod",
+    "Aircraft"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/GeraldHofbauerWeb/NO-AH90"
+    }
+  ],
+  "authors": [
+    "Gerry3010",
+    "Seb"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "GeraldHofbauerWeb",
+  "githubRepoName": "NO-AH90",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NO-AH90-0.14.0.zip",
+      "version": "0.14.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-AH90/releases/download/v0.14.0/NO-AH90-0.14.0.zip",
+      "hash": "sha256:afda2bda57a149fdf0cbaa651023ccc427ac5495a1fb16cc89a7a6a7b8f62089",
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-AH90/360183982c0c03d4e6cd88025920f16607005028/docs/images/ah90-nomm-icon.png",
+  "imageHash": "d60df37e60760ca342de64e8007622351e9502871be524e0264e2aecc42d4a2a",
+  "downloadCount": 607
+}

@@ -1,0 +1,37 @@
+{
+  "id": "NO-cargo-reticule",
+  "displayName": "Cargo Reticle",
+  "description": "Adds a clientside CCIP impact point for cargo that factors in cargo door opening time and parachutes. Selecting a unit switches to CCRP mode, with automatic release timing.",
+  "tags": [
+    "Plugin",
+    "HUD",
+    "Gameplay"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/thexboxpc1/NO-cargo-reticule"
+    }
+  ],
+  "authors": [
+    "thexboxpc1"
+  ],
+  "githubOwner": "thexboxpc1",
+  "githubRepoName": "NO-cargo-reticule",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "isClientOrServer": "Client",
+  "artifacts": [
+    {
+      "fileName": "CargoReticle.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/thexboxpc1/NO-cargo-reticule/releases/download/1.0.0/CargoReticle.dll",
+      "hash": "sha256:5c5e4f79f69fe5a0c5ac3c686d447b2ce7f754c067e35e50cba659d490b51a70",
+      "dependencies": []
+    }
+  ],
+  "downloadCount": 69
+}

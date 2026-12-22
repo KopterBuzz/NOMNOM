@@ -32,7 +32,7 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "2.2.1"
         }
       ]
     },
@@ -142,6 +142,6 @@
       ]
     }
   ],
-  "downloadCount": 17598,
+  "downloadCount": 17956,
   "isAiAssisted": "False"
 }

@@ -1,0 +1,67 @@
+{
+  "id": "com.ruwing.nuclearoption",
+  "displayName": "RuWing — Russian Language Pack",
+  "description": "Русификатор Nuclear Option. Переключение языка в настройках игры, кириллица и подгонка подписей под размер элементов интерфейса.",
+  "tags": [
+    "mod",
+    "QoL",
+    "Localization"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/MrKotomay/RuWing"
+    }
+  ],
+  "authors": [
+    "MrKotomay"
+  ],
+  "githubOwner": "MrKotomay",
+  "githubRepoName": "RuWing",
+  "autoUpdateArtifacts": "True",
+  "isClientOrServer": "Client",
+  "isAiAssisted": "True",
+  "releaseAssetName": "RuWing.dll",
+  "artifacts": [
+    {
+      "fileName": "RuWing.dll",
+      "version": "0.2.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/kor1chW/RuWing/releases/download/v0.2.5/RuWing.dll",
+      "hash": "sha256:3226670f436cf955402a8212cf206be7302b1126cb49761b2164e35cf91220de",
+      "incompatibilities": [
+        {
+          "id": "Rusifikator-NuclearOption-GroundControl",
+          "version": "1.0.1"
+        },
+        {
+          "id": "LocalizationPatch.Russian",
+          "version": "3.5.1"
+        }
+      ]
+    },
+    {
+      "fileName": "RuWing.dll",
+      "version": "0.2.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/MrKotomay/RuWing/releases/download/v0.2.3/RuWing.dll",
+      "hash": "sha256:d14b17a752995dfe567edf6ed0a02d4c9e4518035a87b7bad85a0037f354cbc4",
+      "dependencies": [],
+      "incompatibilities": [
+        {
+          "id": "Rusifikator-NuclearOption-GroundControl",
+          "version": "1.0.1"
+        },
+        {
+          "id": "LocalizationPatch.Russian",
+          "version": "3.5.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 22
+}

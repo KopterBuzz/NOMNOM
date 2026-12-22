@@ -1,0 +1,45 @@
+{
+  "id": "NOCustomMaps.OpenSkies.NevadaTestRanges",
+  "displayName": "Nevada Test Ranges (Open Skies)",
+  "description": "The real Nevada Test and Training Range at true scale, a 220 km square from Death Valley to Las Vegas, with real terrain, roads, Las Vegas and 15 airfields: Nellis, Creech, Area 51, Tonopah Test Range and more. A map for NOCustomMaps; its 15 missions (a 2-3 hour co-op war, Storm Area 51, a Death Valley time trial and more) are on the Steam Workshop. The host and every player need the same version. Part of Open Skies. If the download does not finish, get nevada-test-ranges.zip from the info page in your browser and unzip it into BepInEx/plugins/NOCustomMaps/maps.",
+  "tags": [
+    "Terrain",
+    "Map"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/metasprojects/open-skies-releases"
+    },
+    {
+      "name": "Steam Workshop missions",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855994474"
+    }
+  ],
+  "authors": [
+    "Meta"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "metasprojects",
+  "githubRepoName": "open-skies-releases",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "nevada-test-ranges-v",
+  "releaseAssetName": "nevada-test-ranges.zip",
+  "artifacts": [
+    {
+      "fileName": "nevada-test-ranges.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/metasprojects/open-skies-releases/releases/download/nevada-test-ranges-v1.0.0/nevada-test-ranges.zip",
+      "hash": "sha256:22b7160da1d033dd5816b54b53b9da971b957b364f7d5ec1a36b5ab63b920a97",
+      "extends": {
+        "id": "NOCustomMaps",
+        "version": "1.4.2"
+      }
+    }
+  ],
+  "downloadCount": 59
+}

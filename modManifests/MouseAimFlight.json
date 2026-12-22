@@ -1,0 +1,56 @@
+{
+  "id": "MouseAimFlight",
+  "displayName": "Mouse Aim Flight",
+  "description": "War Thunder style mouse aim: point with the mouse and a virtual instructor flies the aircraft there. Adds a third-person mouse-aim view that keeps the game's HUD and minimap, mouse aim in the cockpit, helicopter support, and ground-avoidance, angle-of-attack and G-LOC protection. Client-side; the instructor only writes the pilot's stick inputs.",
+  "tags": [
+    "flight control",
+    "mouse",
+    "camera",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/worldfish5212-design/MouseAimFlight"
+    }
+  ],
+  "authors": [
+    "worldfish5212-design"
+  ],
+  "githubOwner": "worldfish5212-design",
+  "githubRepoName": "MouseAimFlight",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "MouseAimFlight.dll",
+  "isAiAssisted": "True",
+  "isClientOrServer": "Client",
+  "artifacts": [
+    {
+      "fileName": "MouseAimFlight.dll",
+      "version": "1.5.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.5.1/MouseAimFlight.dll",
+      "hash": "sha256:78eab7710d7f903983cfd2021af5cf665ca3dda9e90b8b54b8ba8a63cb8c3458"
+    },
+    {
+      "fileName": "MouseAimFlight.dll",
+      "version": "1.5.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.5.0/MouseAimFlight.dll",
+      "hash": "sha256:b27b83e6664682346e750dac0a3b356db48d86671a6e4ee5bcf6c5ccdd48cac7"
+    },
+    {
+      "fileName": "MouseAimFlight.dll",
+      "version": "1.4.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.4.0/MouseAimFlight.dll",
+      "hash": "sha256:7f163f350c972a714e5b6f1701840d7c553a3f6a3ed9d8469f9c923af8eef112"
+    }
+  ],
+  "downloadCount": 137
+}

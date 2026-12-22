@@ -1,0 +1,44 @@
+{
+  "id": "Pauel3312.UDPHeadTrack",
+  "displayName": "UDP Headtrack Client",
+  "description": "Adds UDP headtrack mode for Nuclear Option.",
+  "tags": [
+    "mod",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/pauel3312/UDPHeadTrackClient"
+    }
+  ],
+  "authors": [
+    "pauel3312"
+  ],
+  "githubOwner": "pauel3312",
+  "githubRepoName": "UDPHeadTrackClient",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "Pauel3312.UDPHeadtrack.dll",
+  "artifacts": [
+    {
+      "fileName": "Pauel3312.UDPHeadtrack.dll",
+      "version": "0.35.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/UDPHeadtrackClient/releases/download/v0.35.2.0/Pauel3312.UDPHeadtrack.dll",
+      "hash": "sha256:2ac7fed64c0ca78c996ad23661b4861f12e2b5874d8b6b02d237cf7c91f38d01"
+    },
+    {
+      "fileName": "Pauel3312.UDPHeadtrack.dll",
+      "version": "0.35.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/UDPHeadtrackClient/releases/download/v0.35.0.0/Pauel3312.UDPHeadtrack.dll",
+      "hash": "sha256:02f86a223a6be75e77021b67883f8e6a5bc68db365c6952ad6d386c02607bfce"
+    }
+  ],
+  "isAiAssisted": "False",
+  "downloadCount": 12
+}

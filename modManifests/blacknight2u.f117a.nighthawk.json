@@ -24,28 +24,43 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
-      "fileName": "F-117A-Nighthawk-v0.6.4.zip",
+      "fileName": "F-117A-Nighthawk-v0.9.0.zip",
+      "version": "0.9.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.9.0/F-117A-Nighthawk-v0.9.0.zip",
+      "hash": "sha256:e11e7794db35f93028ba116506e8401227e18b082bf046c794f80bb362ced00f",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "F-117A-Nighthawk-v0.6.4r2.zip",
       "version": "0.6.4",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.4/F-117A-Nighthawk-v0.6.4.zip",
-      "hash": "sha256:b7681ad63819725b0ce26929c523f048eb281f6527f436074e26f076572f2d21",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.4/F-117A-Nighthawk-v0.6.4r2.zip",
+      "hash": "sha256:1c3c0907d7556d03669659f46c9585e7f42051a112370c5a71aadf8f3930fc7a",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "2.2.1"
         }
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.6.0.zip",
+      "fileName": "F-117A-Nighthawk-v0.6.0r2.zip",
       "version": "0.6.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.6",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.0/F-117A-Nighthawk-v0.6.0.zip",
-      "hash": "sha256:0a571ebf95d908be718505d5c66922020f9fd6a6485b06ecdc80b401761999e8",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.6.0/F-117A-Nighthawk-v0.6.0r2.zip",
+      "hash": "sha256:eb61a7761b2daceda79e1785b813be503e847be56d78dbdd035a5810ac315d1c",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -54,13 +69,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.5.1.zip",
+      "fileName": "F-117A-Nighthawk-v0.5.1r2.zip",
       "version": "0.5.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.1/F-117A-Nighthawk-v0.5.1.zip",
-      "hash": "sha256:c5e232b9f8a7c7f1290d322fe768f8182e1e9da8c16c50d286d3043117ca2fc2",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.1/F-117A-Nighthawk-v0.5.1r2.zip",
+      "hash": "sha256:13a9a3a52690d9a5835469a443cda62c70be1c04c4eaa0034b734438c61803d2",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -69,13 +84,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.5.0.zip",
+      "fileName": "F-117A-Nighthawk-v0.5.0r2.zip",
       "version": "0.5.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.0/F-117A-Nighthawk-v0.5.0.zip",
-      "hash": "sha256:df7b1dfb7c0fd6387fbf210d4e0dbfd93a3fc948b515b28b2f4b76b488e29f81",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.5.0/F-117A-Nighthawk-v0.5.0r2.zip",
+      "hash": "sha256:7eaa90588bcbcc8c6c6599f226aa4c6be075d8542846572ce19057875aa04bd2",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -84,13 +99,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.4.100.zip",
+      "fileName": "F-117A-Nighthawk-v0.4.100r2.zip",
       "version": "0.4.100",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.100/F-117A-Nighthawk-v0.4.100.zip",
-      "hash": "sha256:3647c7ff25b20ecf8d7bbb04d174905175720cd7b13b5d8850aed8bf76aaa871",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.100/F-117A-Nighthawk-v0.4.100r2.zip",
+      "hash": "sha256:746a2ed0fded42015c957044305d59968939b022892f5c7ab4d43d01dbacb264",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -99,13 +114,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.4.99.zip",
+      "fileName": "F-117A-Nighthawk-v0.4.99r2.zip",
       "version": "0.4.99",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.99/F-117A-Nighthawk-v0.4.99.zip",
-      "hash": "sha256:a0c8164f84746639e51eac6fcc74dbf0372c9e05093992d2cadde05522e7a398",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.99/F-117A-Nighthawk-v0.4.99r2.zip",
+      "hash": "sha256:c0280204865d8be45c3f7c1fd20f363cd5c5d6fa75124a027db5b9d912f15c6f",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -114,13 +129,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.4.92.zip",
+      "fileName": "F-117A-Nighthawk-v0.4.92r2.zip",
       "version": "0.4.92",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.92/F-117A-Nighthawk-v0.4.92.zip",
-      "hash": "sha256:0f368dcc027caf75e16ccf99f8306b95748880289a15173090d5155cae0c52e8",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.92/F-117A-Nighthawk-v0.4.92r2.zip",
+      "hash": "sha256:e39beebc4753aa979d8a0e12e0965a47618db554aa383c2a1b0fc8a2edabdaf6",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -129,13 +144,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.4.91.zip",
+      "fileName": "F-117A-Nighthawk-v0.4.91r2.zip",
       "version": "0.4.91",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.91/F-117A-Nighthawk-v0.4.91.zip",
-      "hash": "sha256:b911d183c51997288ce9db12f60791388ad4a5adb434711153154ee0969547dd",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.91/F-117A-Nighthawk-v0.4.91r2.zip",
+      "hash": "sha256:d8370d99962207ad079395c347ed7c1cf0eed5a0b9b3019888fa3581f05c71b1",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -144,13 +159,13 @@
       ]
     },
     {
-      "fileName": "F-117A-Nighthawk-v0.4.90.zip",
+      "fileName": "F-117A-Nighthawk-v0.4.90r2.zip",
       "version": "0.4.90",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.90/F-117A-Nighthawk-v0.4.90.zip",
-      "hash": "sha256:9947641c9be635be081b2c6b2dc54beaf44c364ddaa2725827475c0475d7a1b0",
+      "downloadUrl": "https://github.com/blacknight2u/nuclear-option-f117/releases/download/v0.4.90/F-117A-Nighthawk-v0.4.90r2.zip",
+      "hash": "sha256:b58bf2042cd93af521fff40e10bfaac250a7843682cb9f4f06eb11669cfa8982",
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
@@ -159,8 +174,8 @@
       ]
     }
   ],
-  "downloadCount": 27320,
-  "imageUrl": "https://raw.githubusercontent.com/blacknight2u/nuclear-option-f117/cceb334cf031e52d9bce063043d6e1da6191b268/Store/F117A-Nighthawk-NOMM.png",
-  "imageHash": "174ed28bfccdf5aeb623940144b9f2c3763305f86088256fed9abf89a34f5728",
-  "isAiAssisted": "False"
+  "downloadCount": 883,
+  "isAiAssisted": "False",
+  "imageUrl": "https://raw.githubusercontent.com/blacknight2u/nuclear-option-f117/v0.6.4/Store/F117A-Nighthawk-NOMM.png",
+  "imageHash": "174ed28bfccdf5aeb623940144b9f2c3763305f86088256fed9abf89a34f5728"
 }

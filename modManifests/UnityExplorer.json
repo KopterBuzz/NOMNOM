@@ -1,0 +1,44 @@
+{
+  "id": "UnityExplorer",
+  "displayName": "Unity Explorer",
+  "description": "Developed by sinai-dev. An in-game UI for exploring, debugging and modifying Unity games.",
+  "tags": [
+    "unity",
+    "explorer",
+    "debug"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/SolarSupremacy/UnityExplorer"
+    },
+    {
+      "name": "original",
+      "url": "https://github.com/sinai-dev/UnityExplorer"
+    }
+  ],
+  "authors": [
+    "SolarSupremacy"
+  ],
+  "githubOwner": "SolarSupremacy",
+  "githubRepoName": "UnityExplorer",
+  "isClientOrServer": "Client",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "False",
+  "releaseTagPrefix": "NO-v",
+  "releaseAssetName": "UnityExplorer.7z",
+  "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/UnityExplorer.png",
+  "imageHash": "90fe75847db7864962331419f992ce14ecabf2a0d039bb9ce74eb170c8c83f22",
+  "artifacts": [
+    {
+      "fileName": "UnityExplorer.7z",
+      "version": "4.9.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/SolarSupremacy/UnityExplorer/releases/download/NO-v0.34.6/UnityExplorer.7z",
+      "hash": "sha256:ee434ea1aadb677b55878a9cfe802000a6345074e2b2b8a226667a3f33da4b60"
+    }
+  ],
+  "downloadCount": 9
+}

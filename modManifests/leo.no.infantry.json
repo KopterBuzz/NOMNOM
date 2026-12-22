@@ -1,0 +1,67 @@
+{
+  "id": "leo.no.infantry",
+  "displayName": "NOInfantry",
+  "description": "Adds infantry squads, aircraft and ground transport, recovery, squad controls, field engineering and three bundled missions. Includes AMMDD; install it separately only if using it without NOInfantry. Matching mod versions recommended for co-op.",
+  "tags": [
+    "mod",
+    "overhaul",
+    "ground vehicles"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Leopodeo/NOInfantry/releases/tag/noinfantry-v0.9.4"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/Leopodeo/NOInfantry/tree/noinfantry-v0.9.4/Development"
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/nkkTasDyQF"
+    }
+  ],
+  "authors": [
+    "Leopodeo"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Leopodeo",
+  "githubRepoName": "NOInfantry",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "noinfantry-v",
+  "releaseAssetName": "NOInfantry.zip",
+  "artifacts": [
+    {
+      "fileName": "NOInfantry.zip",
+      "version": "0.9.9",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noinfantry-v0.9.9/NOInfantry.zip",
+      "hash": "sha256:3ecdf93c5b543624f15d4348cd819cfd5b3dcb983d3ec871b661b7df80cba757",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NOInfantry.zip",
+      "version": "0.9.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noinfantry-v0.9.4/NOInfantry.zip",
+      "hash": "sha256:91481e54608c1a86896c42d7632d859d621b600ff06d310e9d2e31b5ae800633",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 88
+}

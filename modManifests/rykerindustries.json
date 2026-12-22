@@ -22,6 +22,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Stryker_MunitionsPack_0.1.4.nobp",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/TheStrykerMGS/RykerIndustries-munition-pack/releases/download/v0.1.4/Stryker_MunitionsPack_0.1.4.nobp",
+      "hash": "sha256:668b390ab6304822ad6e6dffbf092ba0a61489d8683d585e294af3942d113b76",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
       "fileName": "Stryker_MunitionsPack_0.1.3.nobp",
       "version": "0.1.3",
       "category": "release",
@@ -32,7 +47,7 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.0"
+          "version": "2.2.1"
         }
       ]
     },
@@ -52,6 +67,6 @@
       ]
     }
   ],
-  "downloadCount": 5191,
+  "downloadCount": 6070,
   "isAiAssisted": "False"
 }

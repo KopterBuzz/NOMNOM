@@ -1,0 +1,87 @@
+{
+  "id": "baanish-armory",
+  "displayName": "baanish-armory",
+  "description": "Experimental weapons: the Eyeball-XL scout missile for the Medusa, the AGK-4 Lance laser-guided anti-armor rocket, the SAAM-18 Karambit cruise missile interceptor, and the LRMC carriers, which fly missiles to a distant target and release them close in. Needs Blueprinter; every player in a lobby needs the mod.",
+  "tags": [
+    "mod",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/baanish-armory#readme"
+    }
+  ],
+  "authors": [
+    "baanish"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "baanish",
+  "githubRepoName": "baanish-armory",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "baanish-armory-v0.6.1-nomm.zip",
+      "version": "0.6.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.6.1/baanish-armory-v0.6.1-nomm.zip",
+      "hash": "sha256:958537ea0106e1f2c2ab82fdb5b99831b077d053ec38de5174a66f45686e0caa",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "baanish-armory-v0.6.0-nomm.zip",
+      "version": "0.6.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.6.0/baanish-armory-v0.6.0-nomm.zip",
+      "hash": "sha256:ef0b311a98a0e92b6b260807b2eddb50370b2a81d58b5e33864c691d2a959fb0",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "baanish-armory-v0.5.3-nomm.zip",
+      "version": "0.5.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.5.3/baanish-armory-v0.5.3-nomm.zip",
+      "hash": "sha256:6fe428835942e8d2c04d775dba4268233d79d78c62750e38c9ca187673f0f3e5",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "baanish-armory-v0.5.1-nomm.zip",
+      "version": "0.5.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.5.1/baanish-armory-v0.5.1-nomm.zip",
+      "hash": "sha256:715b9920345eccd3903c3a60b494b8ff830990979dc35f7b3640447aacb5bc86",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.0.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 436
+}

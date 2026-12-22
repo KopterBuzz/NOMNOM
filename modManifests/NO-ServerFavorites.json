@@ -1,0 +1,48 @@
+{
+  "id": "NO-ServerFavorites",
+  "displayName": "Server Favorites",
+  "description": "Star servers in the multiplayer server browser. Starred servers show in a foldable Favorites section at the top of the list, even when the browser's filters would hide them; the search box still applies. Dedicated servers are remembered by address and port, player lobbies by the host. Client-side only.",
+  "tags": [
+    "mod",
+    "QoL",
+    "UI",
+    "Multiplayer"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites"
+    }
+  ],
+  "authors": [
+    "Gerry3010"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "GeraldHofbauerWeb",
+  "githubRepoName": "NO-ServerFavorites",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NO-ServerFavorites-0.2.0.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites/releases/download/v0.2.0/NO-ServerFavorites-0.2.0.zip",
+      "hash": "sha256:8a0df0c3361c84a81948ec8ad57ad1cf27f6b27b81889c636cbb850caf5e5792"
+    },
+    {
+      "fileName": "NO-ServerFavorites-0.1.0.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites/releases/download/v0.1.0/NO-ServerFavorites-0.1.0.zip",
+      "hash": "sha256:e5f263f6f39e491b82cc24bd7542f027264e8f68af68b2b03e08787dc59ed60f",
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "downloadCount": 15
+}
