@@ -1,7 +1,7 @@
 {
   "id": "TacticalMapMFD",
   "displayName": "Tactical Map MFD",
-  "description": "Enhances Nuclear Option's native VirtualMFD tactical map with cartographic terrain presets, a native targeting pod (TGP), persistent GPS targets, 3D-HUD-aligned landing guidance (NAV), weapon preset/ordering/jettison/fuel dump controls (WPN), box region target selection, independent HUD units (ALT/DIST/SPEED), faction factory production timers, configurable alternating MFD panel ordering, and a soft-reflection compatibility layer for third-party mods.\n\n- **Multiplayer fairness:** Laser designation, fuel dump, and jettison are disabled in multiplayer; TGP designation and GPS targeting are disabled for clients when the host lacks the mod; A2G only.\n- **Credits:** Airbase visibility and facility tooltips adapted with permission from NoMapAirbases by NiJeTi.",
+  "description": "Enhances Nuclear Option's native VirtualMFD tactical map with cartographic terrain presets, a native targeting pod (TGP), persistent GPS targets, 3D-HUD-aligned landing guidance (NAV), weapon preset/ordering/jettison/fuel dump controls (WPN), box region target selection, independent HUD units (ALT/DIST/SPEED), faction factory production timers, configurable alternating MFD panel ordering, and a soft-reflection compatibility layer for third-party mods.\n\n- **Multiplayer Fairness:** Laser designation, fuel dump, and jettison are disabled in multiplayer (host & client); TGP designation and GPS targeting are disabled for clients when the host/server lacks the mod.\n- **Credits:** Airbase visibility and facility tooltips adapted with permission from NoMapAirbases by NiJeTi.",
   "tags": [
     "mod",
     "QoL",
