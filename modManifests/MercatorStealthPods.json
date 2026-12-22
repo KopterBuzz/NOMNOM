@@ -1,0 +1,43 @@
+{
+  "id": "MercatorStealthPods",
+  "displayName": "C-75 Mothership",
+  "description": "Turns the C-75 Mercator into a drone carrier. Four stealth pods and the drop bays launch six Q-4D Hammerheads; an arrestor arm catches them in mid-air, rearms them and sends them out again. With an orders wheel (attack my target, escort me, hold here, come home), a list of your drones on the screen and five new Hammerhead classes, among them the Guardian, which shoots down incoming missiles. In multiplayer everyone needs the same version.",
+  "tags": [
+    "Aircraft",
+    "Weapon",
+    "Gameplay",
+    "Multiplayer"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/0reo1/Project-C-75-Mothership/v1.1.0/docs/images/nomm.jpg",
+  "imageHash": "78d0060a3a2ca8b21b2c391c60b6025418388331af5316a56da549c0bcc4dadb",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/0reo1/Project-C-75-Mothership"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/0reo1/Project-C-75-Mothership"
+    }
+  ],
+  "authors": [
+    "0reo1"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "0reo1",
+  "githubRepoName": "Project-C-75-Mothership",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "MercatorStealthPods.dll",
+  "artifacts": [
+    {
+      "fileName": "MercatorStealthPods.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/0reo1/Project-C-75-Mothership/releases/download/v1.1.0/MercatorStealthPods.dll",
+      "hash": "sha256:3821dffbb3acf8bad5ef7c83747b898f64be82d2b1dff548a82276d6571741c3"
+    }
+  ]
+}
