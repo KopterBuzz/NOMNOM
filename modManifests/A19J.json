@@ -1,13 +1,14 @@
 {
   "id": "A19J",
   "displayName": "A-19J — Jet-Powered Brawler",
-  "description": "A separate jet-powered A-19 Brawler variant. Twin conventional jets, complete custom exhaust housings, and the familiar A-19 cockpit, weapons and armour. AI-assisted development. Enforced offline-only test release. Online hosts and remote clients are disabled; flight balance still needs testing.",
+  "description": "A separate jet-powered A-19 Brawler variant. Twin conventional jets, complete custom exhaust housings, and the familiar A-19 cockpit, weapons and armour. Includes native faction inventory and multiplayer with matching host/client installs. AI-assisted development; flight balance remains in development. See each release's game compatibility.",
   "tags": [
     "Aircraft",
     "blueprinter",
     "AI assisted",
     "Work in progress",
-    "Single-player"
+    "Single-player",
+    "Multiplayer"
   ],
   "urls": [
     {
