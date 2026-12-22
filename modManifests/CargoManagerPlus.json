@@ -1,0 +1,36 @@
+{
+  "id": "CargoManagerPlus",
+  "displayName": "Cargo Manager Plus",
+  "description": "Replaces the cargo menu with a panel you can search, filter and sort. Remove single units without clearing the hold, see the hold layout to scale, hover a unit for its stats, and look into the hold while loading. Client-side.",
+  "tags": [
+    "mod",
+    "QoL",
+    "UI"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/RAGessler/CargoManagerPlus"
+    }
+  ],
+  "authors": [
+    "RAGessler"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "RAGessler",
+  "githubRepoName": "CargoManagerPlus",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "CargoManagerPlus.dll",
+  "artifacts": [
+    {
+      "fileName": "CargoManagerPlus.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/CargoManagerPlus/releases/download/v1.0.0/CargoManagerPlus.dll",
+      "hash": "sha256:9822762fb8d53880f52a103cce7cd6b22c009c4978414f585ff24db26c705368"
+    }
+  ]
+}
