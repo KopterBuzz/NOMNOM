@@ -25,6 +25,24 @@
   "artifacts": [
     {
       "fileName": "HammerheadKamikaze.dll",
+      "version": "0.5.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.5.0/HammerheadKamikaze.dll",
+      "hash": "sha256:001e995077790b8cc363ad89ff9aef643e5921cea4ebca7c49803b224ff1ff97"
+    },
+    {
+      "fileName": "HammerheadKamikaze.dll",
+      "version": "0.4.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-HammerheadKamikaze/releases/download/v0.4.0/HammerheadKamikaze.dll",
+      "hash": "sha256:a77c3243dd4959aa0e45c93ab8dceca5df286b098bd9542b5b1f9a631a4eb6e4"
+    },
+    {
+      "fileName": "HammerheadKamikaze.dll",
       "version": "0.3.0",
       "category": "preRelease",
       "type": "plugin",
@@ -60,5 +78,5 @@
       "hash": "sha256:efe92c1fd80ea9d8c05acc65abc80bcc3b6f587e3ee45e41d6d17d858b696e7d"
     }
   ],
-  "downloadCount": 446
+  "downloadCount": 536
 }

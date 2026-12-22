@@ -25,6 +25,15 @@
   "releaseTagPrefix": "v",
   "artifacts": [
     {
+      "fileName": "NOWT-0.40.0.zip",
+      "version": "0.40.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/DuckierMocha22/NOWT/releases/download/v0.40.0/NOWT-0.40.0.zip",
+      "hash": "sha256:f68fdf5c3a9efbc061e68201a62507a18ac62d2109b643b0997af14724b55800"
+    },
+    {
       "fileName": "NOWT-0.35.0.zip",
       "version": "0.35.0",
       "category": "release",
@@ -196,5 +205,5 @@
       "hash": "sha256:63c75a5c5d66f857852ae517e85fe09b899c4b08c19dc0d9bb4e3e1c52332ae7"
     }
   ],
-  "downloadCount": 527
+  "downloadCount": 537
 }

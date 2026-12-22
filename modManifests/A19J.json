@@ -33,6 +33,21 @@
   "artifacts": [
     {
       "fileName": "A19J.dll",
+      "version": "0.3.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/markus21alpha-dot/A19J/releases/download/v0.3.0/A19J.dll",
+      "hash": "sha256:c2ba44f881bc86c53073b5154180832594741d36132c08dac555d321c38c22ed",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "A19J.dll",
       "version": "0.2.0",
       "category": "preRelease",
       "type": "plugin",
@@ -77,5 +92,5 @@
       ]
     }
   ],
-  "downloadCount": 6058
+  "downloadCount": 6082
 }
