@@ -25,6 +25,15 @@
   "artifacts": [
     {
       "fileName": "UIPlus.zip",
+      "version": "0.5.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/UIPlus/releases/download/v0.5.0/UIPlus.zip",
+      "hash": "sha256:64e8eecaf0280b530913415dd0def3600963009c4d1c651a6bafeabadb466189"
+    },
+    {
+      "fileName": "UIPlus.zip",
       "version": "0.4.1",
       "category": "preRelease",
       "type": "plugin",
@@ -52,5 +61,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 1480
+  "downloadCount": 1502
 }
