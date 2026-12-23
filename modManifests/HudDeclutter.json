@@ -1,0 +1,35 @@
+{
+  "id": "HudDeclutter",
+  "displayName": "HUD Declutter",
+  "description": "Clears up HUD unit icons: dims them by distance, stripes the ones behind terrain, shows static on out-of-date positions (HUD and map), and shrinks or hides low-priority ones. Selected targets, incoming missiles and radars locked onto you always show in full. Presentation only: it never reveals anything the game doesn't. Includes several modes and a fully custom one.",
+  "tags": [
+    "QoL",
+    "UI",
+    "HUD"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Peregrine7/NoClutter"
+    }
+  ],
+  "authors": [
+    "Peregrine7"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Peregrine7",
+  "githubRepoName": "NoClutter",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "HudDeclutter-v0.9.2.zip",
+      "version": "0.9.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Peregrine7/NoClutter/releases/download/v0.9.2/HudDeclutter-v0.9.2.zip",
+      "hash": "sha256:9e4613520c9578ca6dcffbc652e6937fbe42e3b938d52178e078bdf19cd75f12"
+    }
+  ]
+}
