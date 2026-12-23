@@ -25,6 +25,15 @@
   "artifacts": [
     {
       "fileName": "CargoManagerPlus.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/CargoManagerPlus/releases/download/v1.1.0/CargoManagerPlus.dll",
+      "hash": "sha256:cf4ae40113f9d9413b37f45e2064fdcec3f0f5552f9ef41ac58b2723d63efc22"
+    },
+    {
+      "fileName": "CargoManagerPlus.dll",
       "version": "1.0.0",
       "category": "release",
       "type": "plugin",
@@ -33,5 +42,5 @@
       "hash": "sha256:9822762fb8d53880f52a103cce7cd6b22c009c4978414f585ff24db26c705368"
     }
   ],
-  "downloadCount": 43
+  "downloadCount": 65
 }

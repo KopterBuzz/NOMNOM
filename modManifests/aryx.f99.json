@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx_F99_Shrike_1.1.8.dll",
+      "version": "1.1.8",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-s-F-99-Shrike/releases/download/1.1.8/Aryx_F99_Shrike_1.1.8.dll",
+      "hash": "sha256:590ad4a929ff294a8c941c96a0c6a801fc7208fec8446086cc4ff30f9992d6b6",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.19"
+      }
+    },
+    {
       "fileName": "Aryx_F99_Shrike_1.1.7.dll",
       "version": "1.1.7",
       "category": "release",
@@ -221,6 +234,6 @@
       }
     }
   ],
-  "downloadCount": 108145,
+  "downloadCount": 108700,
   "isAiAssisted": "False"
 }

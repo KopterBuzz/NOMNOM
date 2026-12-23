@@ -47,7 +47,7 @@
       "dependencies": [
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.1"
+          "version": "2.2.2"
         }
       ]
     },
@@ -67,5 +67,5 @@
       "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
     }
   ],
-  "downloadCount": 1828
+  "downloadCount": 1923
 }

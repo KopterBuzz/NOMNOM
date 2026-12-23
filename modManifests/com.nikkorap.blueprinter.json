@@ -24,6 +24,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Blueprinter_2.2.2.dll",
+      "version": "2.2.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/nikkorap/NOBlueprinter-Releases/releases/download/2.2.2/Blueprinter_2.2.2.dll",
+      "hash": "sha256:565f76e22aa4284bb5e6b463be3601660a9ae6976a5658e5418e3ef3fec84945"
+    },
+    {
       "fileName": "Blueprinter_2.2.1.dll",
       "version": "2.2.1",
       "category": "release",
@@ -141,6 +150,6 @@
       "hash": "sha256:c5acfa50210aca58ff226b9a07c82f11aed14553c97a31b8d5042862ab0ee1eb"
     }
   ],
-  "downloadCount": 156810,
+  "downloadCount": 157143,
   "isAiAssisted": "False"
 }

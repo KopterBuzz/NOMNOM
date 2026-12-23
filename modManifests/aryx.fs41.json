@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx_FS-41.Eclipse_1.2.5.dll",
+      "version": "1.2.5",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-s-FS-41-Eclipse/releases/download/1.2.5/Aryx_FS-41.Eclipse_1.2.5.dll",
+      "hash": "sha256:7240512ee17a127aca1004799b30f1dd9fc369c61d66e3d715ceb6e263e6ac31",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.21"
+      }
+    },
+    {
       "fileName": "Aryx_FS-41.Eclipse_1.2.4.dll",
       "version": "1.2.4",
       "category": "release",
@@ -338,6 +351,6 @@
       }
     }
   ],
-  "downloadCount": 132034,
+  "downloadCount": 132375,
   "isAiAssisted": "False"
 }

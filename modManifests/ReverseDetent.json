@@ -25,6 +25,15 @@
   "artifacts": [
     {
       "fileName": "ReverseDetent.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/ReverseDetent/releases/download/v1.2.0/ReverseDetent.dll",
+      "hash": "sha256:1d7c413bd42f74471100e86e261ec453abe00d57c0f6b56f234fe0e49caa3654"
+    },
+    {
+      "fileName": "ReverseDetent.dll",
       "version": "1.1.0",
       "category": "release",
       "type": "plugin",
@@ -42,5 +51,5 @@
       "hash": "sha256:4ffdefb0b027061041387c4ff8212c90d090eabf3ad1d819e04851d5f22b417e"
     }
   ],
-  "downloadCount": 118
+  "downloadCount": 137
 }
