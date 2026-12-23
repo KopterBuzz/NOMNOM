@@ -3,8 +3,8 @@
   "displayName": "Oculus Optical Systems",
   "description": "A visual mod for Nuclear Option that overlays a FLIR display on your HMD",
   "tags": [
-    "Visual"
-    "QOL"
+    "Visual",
+    "QOL",
     "Gameplay"
   ],
   "urls": [
@@ -14,8 +14,8 @@
     }
   ],
   "authors": [
-    "Komi"
-    "Fujin"
+    "Komi",
+    "Fujin",
     "Sigorski"
   ],
   "isClientOrServer": "Client",
@@ -26,7 +26,7 @@
   "artifacts": [
     {
       "fileName": "OculusOpticalSystem.01.zip",
-      "version": "1.0.1.3
+      "version": "1.0.1.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.3",
