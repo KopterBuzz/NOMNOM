@@ -1,0 +1,37 @@
+{
+  "id": "kobalt.takecontrol",
+  "displayName": "Kobalt Take Control",
+  "description": "Take control of friendly AI units and give your own unit to the AI with one key (F7). For now it works with aircraft only. In multiplayer the mod is needed on the host and on every player who wants to use it.",
+  "tags": [
+    "Gameplay",
+    "QoL"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/AlexandrKobalt/NuclearOption-TakeControl/a4a83f3ae1ac453c3e2b4ac7af1b3964f92c9b8d/icon.png",
+  "imageHash": "3ca0d10b9e58db2d884ce266af374fac2a93a75249fb2df9d949555f6a2a2fee",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/AlexandrKobalt/NuclearOption-TakeControl"
+    }
+  ],
+  "authors": [
+    "AlexandrKobalt"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "AlexandrKobalt",
+  "githubRepoName": "NuclearOption-TakeControl",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "Kobalt.TakeControl.dll",
+  "artifacts": [
+    {
+      "fileName": "Kobalt.TakeControl.dll",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/AlexandrKobalt/NuclearOption-TakeControl/releases/download/v0.1.0/Kobalt.TakeControl.dll",
+      "hash": "sha256:e31a98e31a1d72d07a8d1f8edfa7fd6f5c9cafe69142c876208156f9891cc6fb"
+    }
+  ]
+}
