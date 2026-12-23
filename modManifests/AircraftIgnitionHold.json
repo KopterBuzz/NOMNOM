@@ -1,0 +1,41 @@
+{
+  "id": "AircraftIgnitionHold",
+  "displayName": "Aircraft Ignition Switch",
+  "description": "Manually shut down a parked aircraft or restart ignition using a customizable keyboard shortcut (End by default). No throttle-axis or automatic shutdown.",
+  "tags": [
+    "Aircraft",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "url": "https://github.com/Patty5-Games/AircraftIgnitionSwitch",
+      "name": "info"
+    },
+    {
+      "url": "https://github.com/Patty5-Games/AircraftIgnitionSwitch",
+      "name": "source"
+    }
+  ],
+  "authors": [
+    "Patty5 Games"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Patty5-Games",
+  "githubRepoName": "AircraftIgnitionSwitch",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "AircraftIgnitionHold.dll",
+  "imageUrl": "https://raw.githubusercontent.com/Patty5-Games/AircraftIgnitionSwitch/main/Artwork/Poster.png",
+  "imageHash": "sha256:dbf944a72a0d00aafcc67af89c9da294aca589fed40b0871927feb3daa3dca9c",
+  "artifacts": [
+    {
+      "fileName": "AircraftIgnitionHold.dll",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Patty5-Games/AircraftIgnitionSwitch/releases/download/v0.2.1/AircraftIgnitionHold.dll",
+      "hash": "sha256:d9e7a84e89be951030e9210153f91544f32bd60883805c6da8e13073703717c9"
+    }
+  ]
+}
