@@ -18,24 +18,25 @@
   "githubOwner": "pauel3312",
   "githubRepoName": "PauelsRandomFixes",
   "autoUpdateArtifacts": "True",
+  "releaseAssetName": "PRF.zip",
   "artifacts": [
     {
-      "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
+      "fileName": "PRF.zip",
       "version": "0.35.1.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.1",
-      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.1.0/Pauel3312.PauelsRandomFixes.Bote.dll",
-      "hash": "sha256:1fe49b6c17ec68ba8b1ab10eb4abab522cc8f0f6e335e6ae5d088639f40c7461"
+      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.1.0/PRF.zip",
+      "hash": "sha256:98180245ad0ecc77361d7c8450022cc98916072cd037661c4fd9ac31550ef8af"
     },
     {
-      "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
+      "fileName": "PRF.zip",
       "version": "0.35.0.1",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/Pauel3312.PauelsRandomFixes.Bote.dll",
-      "hash": "sha256:abc29b36fd985a703fd66fa3b267465eeee5527174f8b551cd7d9bacc71feb51"
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.0.1/PRF.zip",
+      "hash": "sha256:d78b210828c129f60997f4d27646b0c48db431f6a659f420c7038448c552ac63"
     },
     {
       "fileName": "Pauel3312.PauelsRandomFixes.Bote.dll",
@@ -137,6 +138,6 @@
       "hash": "sha256:141f8733266f619096b85699271f673c1afc0404d30912d3c25817f2c9b22756"
     }
   ],
-  "downloadCount": 4672,
+  "downloadCount": 281,
   "isAiAssisted": "False"
 }

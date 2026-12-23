@@ -25,6 +25,24 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "com.bigloude.notacmap_v1.5.0.zip",
+      "version": "1.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.5.0/com.bigloude.notacmap_v1.5.0.zip",
+      "hash": "sha256:843b0100e30b1a7fb9d88b142cf341fc7711958949ab0375bac862112f737321"
+    },
+    {
+      "fileName": "com.bigloude.notacmap_v1.4.2.zip",
+      "version": "1.4.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.4.2/com.bigloude.notacmap_v1.4.2.zip",
+      "hash": "sha256:4b6e52dc8d6d5ba0049396070c83684be36f0d4123d45711e90f408e3d20ebe2"
+    },
+    {
       "fileName": "com.bigloude.notacmap_v1.4.1.zip",
       "version": "1.4.1",
       "category": "release",
@@ -124,7 +142,7 @@
       "category": "Release"
     }
   ],
-  "downloadCount": 1775,
+  "downloadCount": 2078,
   "imageUrl": "https://raw.githubusercontent.com/Big-LouDE/NOTacMap/63b7a4b1dde6dca567f041b475d57cd90fcdfcc9/thunderstore/icon.png",
   "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359",
   "isAiAssisted": "False"

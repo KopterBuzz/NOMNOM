@@ -1,0 +1,36 @@
+{
+  "id": "OpticalConversion",
+  "displayName": "Optical Conversion",
+  "description": "Converts laser-guided missiles and rockets into optically guided weapons.",
+  "tags": [
+    "Gameplay",
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/thexboxpc1/optical-conversion"
+    }
+  ],
+  "authors": [
+    "thexboxpc1"
+  ],
+  "isClientOrServer": "Server",
+  "githubOwner": "thexboxpc1",
+  "githubRepoName": "optical-conversion",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "optical-conversion.dll",
+  "artifacts": [
+    {
+      "fileName": "optical-conversion.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/thexboxpc1/optical-conversion/releases/download/1.0.0/optical-conversion.dll",
+      "hash": "sha256:a5f271a9b85917d5be45c84f8c42e705d4c08d875be2ee58bb349de9bd2cd40e"
+    }
+  ],
+  "downloadCount": 73
+}

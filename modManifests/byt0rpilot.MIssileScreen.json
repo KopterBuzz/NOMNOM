@@ -21,6 +21,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "MissileScreen-v2.0.0.dll",
+      "version": "2.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34",
+      "downloadUrl": "https://github.com/the-cat-d/MissileScreen/releases/download/2.0.0/MissileScreen-v2.0.0.dll",
+      "hash": "sha256:bffee586d597f770288d44e55d444ee5f9c6eb80c9b72d425b09eb6232bba634"
+    },
+    {
       "type": "plugin",
       "fileName": "MissileScreen-v1.2.0.dll ",
       "downloadUrl": "https://github.com/the-cat-d/MissileScreen/releases/download/1.2.0/MissileScreen-v1.2.0.dll",
@@ -30,6 +39,6 @@
       "hash": "sha256:6dee4b2501f10dc0339f4e3aa577341c5bb12aebe858a173c1f5333984949f94"
     }
   ],
-  "downloadCount": 1188,
+  "downloadCount": 1261,
   "isAiAssisted": "False"
 }

@@ -24,6 +24,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "NO-ServerFavorites-0.2.0.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/GeraldHofbauerWeb/NO-ServerFavorites/releases/download/v0.2.0/NO-ServerFavorites-0.2.0.zip",
+      "hash": "sha256:8a0df0c3361c84a81948ec8ad57ad1cf27f6b27b81889c636cbb850caf5e5792"
+    },
+    {
       "fileName": "NO-ServerFavorites-0.1.0.zip",
       "version": "0.1.0",
       "category": "release",
@@ -35,5 +44,5 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 3
+  "downloadCount": 25
 }

@@ -24,6 +24,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "ShaderNightVision-v1.2.0.dll",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/the-cat-d/ShaderNightVision/releases/download/1.2.0/ShaderNightVision-v1.2.0.dll",
+      "hash": "sha256:f3e106993bbe00a63fd4318f8a1facd2d58e9d312545b3e5fe4b646ec937b502"
+    },
+    {
       "fileName": "ShaderNightVision-v1.1.3.dll",
       "version": "1.1.3",
       "category": "release",
@@ -69,6 +78,6 @@
       "hash": "sha256:3097cf591bfeea1099ff3a5e2bb61ed64a88a4221174d2f80e8a9d6705edeff4"
     }
   ],
-  "downloadCount": 3136,
+  "downloadCount": 3269,
   "isAiAssisted": "False"
 }

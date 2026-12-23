@@ -1,0 +1,44 @@
+{
+  "id": "com.rvaleworks.pala.iads",
+  "displayName": "PALA IADS Expansion",
+  "description": "Nine T9K air defence vehicles, four missile types and terrain-fitting mission editor sites from a Stormguard pair to a full RAM-97 base. Includes limited ammunition stores, a green T9K41 and a 160 t C-75 hold. Single-player beta.",
+  "authors": [
+    "RValeWorks"
+  ],
+  "tags": [
+    "Ground Vehicles",
+    "Radar",
+    "Mission Editor",
+    "Single-player"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/su30smr771n011m/PALA-IADS-Expansion"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/su30smr771n011m/PALA-IADS-Expansion/tree/v0.9.1/src"
+    },
+    {
+      "name": "credits",
+      "url": "https://github.com/su30smr771n011m/PALA-IADS-Expansion/blob/v0.9.1/PROVENANCE.md"
+    }
+  ],
+  "githubOwner": "su30smr771n011m",
+  "githubRepoName": "PALA-IADS-Expansion",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "PALA_IADS_Expansion.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "PALA_IADS_Expansion.zip",
+      "version": "0.9.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/su30smr771n011m/PALA-IADS-Expansion/releases/download/v0.9.1/PALA_IADS_Expansion.zip",
+      "hash": "sha256:166ef8f53d14d1ef39eca709a2d09c5149d5a921ed471724e8812681cf16d743"
+    }
+  ]
+}

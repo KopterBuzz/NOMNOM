@@ -26,6 +26,32 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx_RAH_72_Knockout_1.1.4.dll",
+      "version": "1.1.4",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-RAH-72-Knockout/releases/download/1.1.4/Aryx_RAH_72_Knockout_1.1.4.dll",
+      "hash": "sha256:7057eddb682a5f152b4285deae48a4929a163885361be47b4352a12eb22bb1b6",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.19"
+      }
+    },
+    {
+      "fileName": "Aryx_RAH_72_Knockout_1.1.3.dll",
+      "version": "1.1.3",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-RAH-72-Knockout/releases/download/1.1.3/Aryx_RAH_72_Knockout_1.1.3.dll",
+      "hash": "sha256:9a3b747d065b356c8b65736f3892b56db064bc91c928dd1a57d2d0c0058d1b99",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.19"
+      }
+    },
+    {
       "fileName": "Aryx_RAH_72_Knockout_1.1.2.dll",
       "version": "1.1.2",
       "category": "release",
@@ -195,6 +221,6 @@
       }
     }
   ],
-  "downloadCount": 102012,
+  "downloadCount": 107122,
   "isAiAssisted": "False"
 }

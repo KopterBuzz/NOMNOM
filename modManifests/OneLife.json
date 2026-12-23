@@ -32,7 +32,7 @@
       "version": "0.1.7",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.2",
       "downloadUrl": "https://github.com/Uniplast/One-Life/releases/download/v0.1.7/OneLife.zip",
       "hash": "sha256:f54000a5f457232e78cdcb6517f99efcce20e756c8eb399b148c01bf8f417e85"
     },
@@ -91,6 +91,6 @@
       "hash": "sha256:7cad781255ba7e946c7554c9bc7bbdd01a33b48e8543c0a244d749b1e5a3250e"
     }
   ],
-  "downloadCount": 482,
+  "downloadCount": 506,
   "isAiAssisted": "False"
 }

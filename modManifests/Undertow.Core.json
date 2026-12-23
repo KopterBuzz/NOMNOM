@@ -1,0 +1,91 @@
+{
+  "id": "Undertow.Core",
+  "displayName": "Undertow",
+  "description": "Underwater and anti-submarine warfare (ASW) expansion for Nuclear Option: playable and AI submarines (Murmur, Scylla, Warden, Maelstrom, and unique flagship K-99B Abyssal Lance), ASW ships (Fathom, Dynamo-S) and aircraft (SH-52 Angler, Skua MR-7, VL-49 sonobuoys), underwater acoustics, VLF and SOSUS stations, torpedoes, depth charges, SLBMs, countermeasures, and 4 built-in missions. Requires Blueprinter; host and every client must run the mod in multiplayer.",
+  "tags": [
+    "submarines",
+    "naval",
+    "asw",
+    "weapons",
+    "missions",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/worldfish5212-design/Undertow"
+    }
+  ],
+  "authors": [
+    "worldfish5212-design"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "worldfish5212-design",
+  "githubRepoName": "Undertow",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "Undertow.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Undertow.zip",
+      "version": "0.0.66.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.66.0/Undertow.zip",
+      "hash": "sha256:2fafe213d2e371f5f742d01ccab354f75ce2d1e8a07fbe66241550fe61147e69",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Undertow.zip",
+      "version": "0.0.65.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.65.0/Undertow.zip",
+      "hash": "sha256:dc3e0e8b877219ffcc03d2920c81b20e3332bbb01b16ea0f2c318644c0c49c53",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "Undertow.zip",
+      "version": "0.0.64.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.64.0/Undertow.zip",
+      "hash": "sha256:32aab255414d39be7e04065027d56baba4cc17546cfa0ccaefb8ce10609ae017",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    },
+    {
+      "fileName": "Undertow.zip",
+      "version": "0.0.63.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/worldfish5212-design/Undertow/releases/download/v0.0.63.0/Undertow.zip",
+      "hash": "sha256:c2102aeaa672a7bff20de5de6e259bce5b9ba42fda5b76887d7d4ca709850326",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    }
+  ],
+  "downloadCount": 503
+}

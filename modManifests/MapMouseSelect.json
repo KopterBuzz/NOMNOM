@@ -30,6 +30,33 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "com.kerbiter.mapmouseselect_v0.3.4.zip",
+      "version": "0.3.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.4/com.kerbiter.mapmouseselect_v0.3.4.zip",
+      "hash": "sha256:e689a98b2198dcdbca0e266fe0f15eeb689776fc2cf700e5d1d444535fd5b115"
+    },
+    {
+      "fileName": "com.kerbiter.mapmouseselect_v0.3.3.zip",
+      "version": "0.3.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.3/com.kerbiter.mapmouseselect_v0.3.3.zip",
+      "hash": "sha256:6dbb99419135c47f9124445b565c6388c25df9ee8dbe15c6d6604f1f2b5e1993"
+    },
+    {
+      "fileName": "com.kerbiter.mapmouseselect_v0.3.2.zip",
+      "version": "0.3.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/Metadorius/MapMouseSelect/releases/download/v0.3.2/com.kerbiter.mapmouseselect_v0.3.2.zip",
+      "hash": "sha256:9458de6725092fe5f7544712d0afc46c0a23b9e2283ed8a205531ada7bd2dc98"
+    },
+    {
       "fileName": "com.kerbiter.mapmouseselect_v0.3.1.zip",
       "version": "0.3.1",
       "category": "preRelease",
@@ -52,6 +79,6 @@
   ],
   "imageUrl": "https://raw.githubusercontent.com/Metadorius/MapMouseSelect/6e08c30fd6d5315d6ce84650c2f91956e2cb7ab7/docs/media/icon.png",
   "imageHash": "adfedc00aa6e4f1a3f1ed94552dcc9298de1dc2e6663cbd82718a104899352b1",
-  "downloadCount": 1490,
+  "downloadCount": 1776,
   "isAiAssisted": "False"
 }

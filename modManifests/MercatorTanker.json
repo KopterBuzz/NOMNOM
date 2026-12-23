@@ -1,0 +1,41 @@
+{
+  "id": "MercatorTanker",
+  "displayName": "Mercator Tanker",
+  "description": "A C-75 aerial refueling pod with assisted nose contact, a trailing hose and independent fuel reservoir. AI, host and guest tankers; host-controlled gameplay enabled by default. Matching versions required.",
+  "tags": [
+    "Aircraft",
+    "Gameplay",
+    "Multiplayer"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Patty5-Games/MercatorTanker"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/Patty5-Games/MercatorTanker"
+    }
+  ],
+  "authors": [
+    "Patty5 Games"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Patty5-Games",
+  "githubRepoName": "MercatorTanker",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "MercatorTanker.dll",
+  "artifacts": [
+    {
+      "fileName": "MercatorTanker.dll",
+      "version": "0.5.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Patty5-Games/MercatorTanker/releases/download/v0.5.2/MercatorTanker.dll",
+      "hash": "sha256:b6ac99894592e5fab7bb971adda670bb847e21c33aeb216ff6a0e7eedaf09922"
+    }
+  ],
+  "downloadCount": 327
+}

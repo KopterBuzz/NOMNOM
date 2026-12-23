@@ -27,7 +27,7 @@
       "version": "2.1.3",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35",
+      "gameVersion": "0.35.3",
       "downloadUrl": "https://github.com/thexboxpc1/NO-gear-hotkeys/releases/download/v2.1.3/GearHotkeys.dll",
       "hash": "sha256:ffb61ba1941ada956f07901cae29e0606672d63b70fc4adcabda8fbf1de4ff28",
       "dependencies": [
@@ -53,5 +53,5 @@
       ]
     }
   ],
-  "downloadCount": 131
+  "downloadCount": 156
 }

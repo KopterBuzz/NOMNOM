@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx.OA-27.Cavalier_1.0.4.nobp",
+      "version": "1.0.4",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-OA-27-Cavalier/releases/download/1.0.4/Aryx.OA-27.Cavalier_1.0.4.nobp",
+      "hash": "sha256:6047ec28ecef1b08475a5c9265e004bdd315b7eb4dbf06ec663ef835544f0916",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.21"
+      }
+    },
+    {
       "fileName": "Aryx.OA-27.Cavalier_1.0.3.nobp",
       "version": "1.0.3",
       "category": "release",
@@ -78,6 +91,6 @@
       }
     }
   ],
-  "downloadCount": 40193,
+  "downloadCount": 41895,
   "isAiAssisted": "False"
 }

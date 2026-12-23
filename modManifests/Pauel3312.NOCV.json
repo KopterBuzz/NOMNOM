@@ -1,0 +1,35 @@
+{
+  "id": "Pauel3312.NOCV",
+  "displayName": "Controller Vibration",
+  "description": "Adds controller vibration for haptic feedback",
+  "tags": [
+    "mod",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/pauel3312/NOControllerVibration"
+    }
+  ],
+  "authors": [
+    "pauel3312"
+  ],
+  "githubOwner": "pauel3312",
+  "githubRepoName": "NOControllerVibration",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "NOCV.zip",
+  "artifacts": [
+    {
+      "fileName": "NOCV.zip",
+      "version": "0.35.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/NOControllerVibration/releases/download/v0.35.0.0/NOCV.zip",
+      "hash": "sha256:3a1901967ae96adb0291279363566cd8bcdaf4e4fc808a63eedac13c52ba9e88"
+    }
+  ],
+  "isAiAssisted": "False",
+  "downloadCount": 2832
+}
