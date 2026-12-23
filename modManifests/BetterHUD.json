@@ -22,12 +22,12 @@
   "artifacts": [
     {
       "type": "plugin",
-      "fileName": "BetterHUD-3.3.1.zip",
-      "version": "3.3.1",
+      "fileName": "BetterHUD-3.7.0.zip",
+      "version": "3.7.0",
       "category": "release",
       "gameVersion": "0.35",
-      "downloadUrl": "https://gitlab.com/-/project/90558207/uploads/8a3b5033434c1bfb61faf92c79ca4e7a/BetterHUD-3.3.1.zip",
-      "hash": "sha256:0d5fed5054cbeb8967675620ed4329a9eef5dd4712d362fc85ec87e709868ef1"
+      "downloadUrl": "https://gitlab.com/-/project/90558207/uploads/83bd7a0c591bd4423a7323d45ab4fa55/BetterHUD-3.7.0.zip",
+      "hash": "sha256:65A9684C14EB7692316069E75E34F0EC36ADF621A09558C60B13690F4C507F0E"
     }
   ]
 }
