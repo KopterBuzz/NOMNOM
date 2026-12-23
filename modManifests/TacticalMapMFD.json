@@ -1,0 +1,44 @@
+{
+  "id": "TacticalMapMFD",
+  "displayName": "Tactical Map MFD",
+  "description": "Enhances Nuclear Option's native VirtualMFD tactical map with cartographic terrain presets, a native targeting pod (TGP), persistent GPS targets, 3D-HUD-aligned landing guidance (NAV), weapon preset/ordering/jettison/fuel dump controls (WPN), box region target selection, independent HUD units (ALT/DIST/SPEED), faction factory production timers, configurable alternating MFD panel ordering, and a soft-reflection compatibility layer for third-party mods.\n\n- **Multiplayer Fairness:** Laser designation, fuel dump, and jettison are disabled in multiplayer (host & client); TGP designation and GPS targeting are disabled for clients when the host/server lacks the mod.\n- **Credits:** Airbase visibility and facility tooltips adapted with permission from NoMapAirbases by NiJeTi.",
+  "tags": [
+    "mod",
+    "QoL",
+    "Map",
+    "HUD",
+    "TGP",
+    "GPS",
+    "NAV",
+    "Weapons"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/oguzdeler/TacticalMapMFD"
+    },
+    {
+      "name": "guide",
+      "url": "https://github.com/oguzdeler/TacticalMapMFD/blob/main/HOW_TO_USE.md"
+    }
+  ],
+  "authors": [
+    "oguzdeler"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "oguzdeler",
+  "githubRepoName": "TacticalMapMFD",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "TacticalMapMFD-v1.2.0.zip",
+      "version": "1.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/oguzdeler/TacticalMapMFD/releases/download/v1.2.0/TacticalMapMFD-v1.2.0.zip",
+      "hash": "sha256:61c85bfceef690663a389e77cafa767dbb0825aafc4ec4caa28f10711773189f"
+    }
+  ]
+}
