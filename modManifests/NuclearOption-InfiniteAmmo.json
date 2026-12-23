@@ -1,7 +1,7 @@
 {
   "id": "NuclearOption-InfiniteAmmo",
   "displayName": "Infinite Ammo",
-  "description": "Rearms ALL weapon stations (including linked guns and AI-gunner stations) and ALL countermeasure dispensers when empty, and refuels at low fuel. SINGLEPLAYER ONLY - rearm/refuel writes are server-authoritative and ignored on real multiplayer servers.",
+  "description": "Rearms ALL weapon stations (including linked guns and AI-gunner stations) and ALL countermeasure dispensers when empty, restores dropped cargo, keeps the ECM capacitor at 100%, and refuels at low fuel. Per-ammo-type reload timers with an optional on-screen countdown. SINGLEPLAYER ONLY - rearm/refuel writes are server-authoritative and ignored on real multiplayer servers.",
   "tags": [
     "cheat",
     "singleplayer",
