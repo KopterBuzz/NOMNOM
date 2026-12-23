@@ -23,13 +23,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "HudDeclutter-v0.6.1.zip",
-      "version": "0.6.1",
+      "fileName": "HudDeclutter-v0.9.1.zip",
+      "version": "0.9.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/Peregrine7/NoClutter/releases/download/v0.6.1/HudDeclutter-v0.6.1.zip",
-      "hash": "sha256:cb2c17bb6808ec7a53b409496b76a1469b8b60c30c69f7d263d601fb2018cd55"
+      "downloadUrl": "https://github.com/Peregrine7/NoClutter/releases/download/v0.9.1/HudDeclutter-v0.9.1.zip",
+      "hash": "sha256:a332dfd7472d7893ce764a6180cce4415649518c317c29785b2706e1989be0ea"
     }
   ]
 }
