@@ -26,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "MouseAimFlight.dll",
+      "version": "1.5.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.0",
+      "downloadUrl": "https://github.com/worldfish5212-design/MouseAimFlight/releases/download/v1.5.2/MouseAimFlight.dll",
+      "hash": "sha256:b7f13817010fa63af3583c3832b46757cf1d6a2fdc8d84967ed7e076d6d7431f"
+    },
+    {
+      "fileName": "MouseAimFlight.dll",
       "version": "1.5.1",
       "category": "preRelease",
       "type": "plugin",
@@ -52,5 +61,5 @@
       "hash": "sha256:7f163f350c972a714e5b6f1701840d7c553a3f6a3ed9d8469f9c923af8eef112"
     }
   ],
-  "downloadCount": 196
+  "downloadCount": 216
 }
