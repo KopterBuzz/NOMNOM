@@ -24,6 +24,32 @@
   "artifacts": [
     {
       "fileName": "NukeOps_Huntsmen.zip",
+      "version": "0.5.35",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.5.35/NukeOps_Huntsmen.zip",
+      "hash": "sha256:53887ba2abd46a6fda26756d7055bafee33fb77fee8fb52eb6f31c082ec34829",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      }
+    },
+    {
+      "fileName": "NukeOps_Huntsmen.zip",
+      "version": "0.5.33",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/oxygenwalrus/FR-80-Huntsman/releases/download/0.5.33/NukeOps_Huntsmen.zip",
+      "hash": "sha256:b040c493aedf110536dc6200c0b00fb38027e6be8e6c25ad4c6a1acd942b7b7d",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      }
+    },
+    {
+      "fileName": "NukeOps_Huntsmen.zip",
       "version": "0.5.31",
       "category": "preRelease",
       "type": "addon",
@@ -63,5 +89,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 3153
+  "downloadCount": 3406
 }

@@ -25,6 +25,21 @@
   "artifacts": [
     {
       "fileName": "FS-20-Vortex-Family.zip",
+      "version": "0.7.9.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/FS-20-Vortex-Family/releases/download/fs20-v0.7.9.4/FS-20-Vortex-Family.zip",
+      "hash": "sha256:3eaa073d13bc9d6d813c18ebcada9ef3aff7a0d3220de84c82a2a0e1992dd7bf",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "FS-20-Vortex-Family.zip",
       "version": "0.7.9.3",
       "category": "preRelease",
       "type": "plugin",
@@ -520,5 +535,5 @@
     }
   ],
   "releaseTagPrefix": "fs20-v",
-  "downloadCount": 17849
+  "downloadCount": 17953
 }

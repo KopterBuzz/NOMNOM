@@ -22,6 +22,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "MiG-29SMT-Mod_0.3.1.zip",
+      "version": "0.3.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/IornMan1213/MiG29SMT-NuclearOption/releases/download/v0.3.1/MiG-29SMT-Mod_0.3.1.zip",
+      "hash": "sha256:b38b18d4787126ea47ff6304e49d3ffe3f9ef5d8a6966a920f7d79151ca9f375",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      }
+    },
+    {
       "fileName": "MiG-29SMT-Mod_0.3.0.zip",
       "version": "0.3.0",
       "category": "release",
@@ -100,6 +113,6 @@
       }
     }
   ],
-  "downloadCount": 18682,
+  "downloadCount": 18799,
   "isAiAssisted": "False"
 }
