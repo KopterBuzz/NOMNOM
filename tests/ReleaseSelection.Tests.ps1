@@ -42,6 +42,7 @@ function New-Mod([string]$Id, [string]$Version) {
         githubOwner = 'example-author'
         githubRepoName = 'shared-releases'
         autoUpdateArtifacts = 'True'
+        isAiAssisted = 'False'
         artifacts = @([PSCustomObject]@{
             version = $Version
             fileName = "$Id.zip"
@@ -107,6 +108,17 @@ foreach ($field in @('releaseTagPrefix', 'releaseAssetName')) {
     }
 }
 
+foreach ($value in @(0, 27654)) {
+    $good = New-Mod 'Offset' '1.0.0'
+    $good | Add-Member downloadCountOffset $value
+    Assert-Equal $true (Test-Json -Json ($good | ConvertTo-Json -Depth 100) -SchemaFile $schema) "schema accepts downloadCountOffset ($value)"
+}
+foreach ($value in @(-1, 1.5, '900')) {
+    $bad = New-Mod 'Invalid' '1.0.0'
+    $bad | Add-Member downloadCountOffset $value
+    Assert-Equal $false (Test-Json -Json ($bad | ConvertTo-Json -Depth 100) -SchemaFile $schema -ErrorAction SilentlyContinue) "schema rejects invalid downloadCountOffset ($value)"
+}
+
 # Run the real updater in a child process: its SaveAndClose intentionally exits.
 # Only the GitHub provider is replaced, so tests never call the network or edit the catalog.
 $sandbox = Join-Path ([IO.Path]::GetTempPath()) ('nomnom-release-tests-' + [guid]::NewGuid())
@@ -170,6 +182,15 @@ try {
     Assert-Equal '1.1.0' $updatedLegacy.artifacts[0].version 'legacy updater numeric version unchanged'
     Assert-Equal 'preRelease' $updatedLegacy.artifacts[0].category 'prerelease flag preserved'
     Assert-Equal 2 $updatedLegacy.downloadCount 'legacy download count unchanged'
+
+    $offset = New-Mod 'Offset' '1.0.0'
+    $offset | Add-Member downloadCountOffset 900
+    $offsetReleases = @((New-Release 'v1.1.0' @((New-Asset 'offset.zip' 5))), (New-Release 'v1.0.0' @((New-Asset 'offset.zip' 2))))
+    $updatedOffset = Invoke-FixtureUpdater $offset $offsetReleases
+    Assert-Equal 907 $updatedOffset.downloadCount 'download count adds downloadCountOffset to the GitHub total'
+    Assert-Equal 900 $updatedOffset.downloadCountOffset 'downloadCountOffset preserved'
+    Assert-Equal 907 (Invoke-FixtureUpdater $updatedOffset $offsetReleases).downloadCount 'downloadCountOffset is not added twice on the next run'
+    Assert-Equal $true (Test-Json -Json ($updatedOffset | ConvertTo-Json -Depth 100) -SchemaFile $schema) 'manifest with downloadCountOffset validates'
 
     $disabled = New-Mod 'Disabled' '1.0.0'
     $disabled.autoUpdateArtifacts = 'False'

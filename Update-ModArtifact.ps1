@@ -129,6 +129,10 @@ if ($releases)
     }
     $mod.artifacts = @(SortByVersion -artifacts_ $artifacts)
 }
+# Downloads GitHub no longer reports, for example from release assets that were replaced or deleted.
+if ($mod.downloadCountOffset) {
+    $downloadCount += [int]$mod.downloadCountOffset
+}
 if ($mod.downloadCount) {
     $mod.downloadCount = $downloadCount
 } else {

@@ -43,6 +43,7 @@
     },
     "releaseTagPrefix": {"type": "string", "minLength": 1},
     "releaseAssetName": {"type": "string", "minLength": 1},
+    "downloadCountOffset": {"type": "integer", "minimum": 0},
     "artifacts": {
       "type": "array",
       "items": {

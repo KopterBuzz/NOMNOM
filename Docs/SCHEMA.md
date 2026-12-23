@@ -178,6 +178,14 @@ url : the actual URL
 - If the named file is missing, the release is skipped with a warning. The updater does not fall back to another asset. Releases with no assets are also skipped.
 - When omitted, the updater retains first-asset selection.
 
+### downloadCountOffset
+
+- OPTIONAL
+- Format: non-negative integer
+- Added to the download count NOMNOM reads from GitHub. Use it to keep downloads that GitHub no longer reports, for example after a release asset was replaced or deleted: GitHub starts a new asset's counter at zero.
+- For example, a mod whose assets had 900 downloads before they were re-uploaded can set `"downloadCountOffset": 900`. Its download count is then 900 plus the downloads of its current assets.
+- When omitted, the download count is the GitHub total alone.
+
 ### Shared release repository example
 
 Each mod still has its own manifest, ID and independently versioned package. Multiple mods can share a GitHub publishing repository by configuring both selectors:
