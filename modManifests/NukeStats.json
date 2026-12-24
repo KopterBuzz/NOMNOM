@@ -1,0 +1,36 @@
+{
+  "id": "NukeStats",
+  "displayName": "NukeStats (Nuclear Option Toolkit server plugin)",
+  "description": "The server plugin of the Nuclear Option Toolkit: ranks, points, map voting and moderation for dedicated servers. For servers only, not for your game. The bot and web dashboard that go with it are on the GitHub page.",
+  "tags": [
+    "mod",
+    "Server",
+    "Moderation"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Tomosnuclearbombos/nuclear-option-toolkit"
+    }
+  ],
+  "authors": [
+    "TomosBombos"
+  ],
+  "isClientOrServer": "Server",
+  "githubOwner": "Tomosnuclearbombos",
+  "githubRepoName": "nuclear-option-toolkit",
+  "releaseAssetName": "NukeStats.dll",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NukeStats.dll",
+      "version": "3.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/nuclear-option-toolkit/releases/download/v3.0.2/NukeStats.dll",
+      "hash": "sha256:6f10be4ead9b868905dac46848b29004dcd9971f94fac3c9660b036d00a1b7dd"
+    }
+  ]
+}
