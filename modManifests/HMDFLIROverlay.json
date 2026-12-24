@@ -10,7 +10,7 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/Domiyaaa/Oculus-Optical-Systems-Mod"
+      "url": "https://github.com/Oculus-Modding/Oculus-Optical-Systems-Mod"
     }
   ],
   "authors": [
@@ -19,7 +19,7 @@
     "Sigorski"
   ],
   "isClientOrServer": "Client",
-  "githubOwner": "Domiyaaa",
+  "githubOwner": "Oculus-Modding",
   "githubRepoName": "Oculus-Optical-Systems-Mod",
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
@@ -30,7 +30,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/Domiyaaa/Oculus-Optical-Systems-Mod/releases/download/v1.0.1/OculusOpticalSystem-v1.0.1.zip",
+      "downloadUrl": "https://github.com/Oculus-Modding/Oculus-Optical-Systems-Mod/releases/download/v1.0.1/OculusOpticalSystem-v1.0.1.zip",
       "hash": "sha256:61bd96205e20c8f63f37e3267aa4d36ad7623426742be33142dee99ced8a5d90",
       "dependencies": [
         {
