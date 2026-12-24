@@ -25,13 +25,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "OculusOpticalSystem.01.zip",
+      "fileName": "OculusOpticalSystem-v1.0.1.zip",
       "version": "1.0.1.3",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.3",
-      "downloadUrl": "https://github.com/Domiyaaa/Oculus-Optical-Systems-Mod/releases/download/v1.0.0/OculusOpticalSystem.01.zip",
-      "hash": "sha256:8bb227eda3105dec02756fb920907c5f7fb24f6b60bfdce31227155832cf5ba9",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Domiyaaa/Oculus-Optical-Systems-Mod/releases/download/v1.0.1/OculusOpticalSystem-v1.0.1.zip",
+      "hash": "sha256:61bd96205e20c8f63f37e3267aa4d36ad7623426742be33142dee99ced8a5d90",
       "dependencies": [
         {
           "id": "BepInEx.ConfigurationManager",
@@ -40,5 +40,5 @@
       ]
     }
   ],
-  "releaseAssetName": "OculusOpticalSystem.01.zip"
+  "releaseAssetName": "OculusOpticalSystem-v1.0.1.zip"
 }
