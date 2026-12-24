@@ -27,12 +27,12 @@
       "version": "1.9.18",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.3",
       "downloadUrl": "https://github.com/riseofthewolfremake-lgtm/HeritagePairs-NuclearOption/releases/download/v1.9.18/HeritagePairs_1.9.18.zip",
       "hash": "sha256:8b8e5e98485e94ce3761d1e71535cd78aca64a892ed68d49258750d085322368",
       "extends": {
         "id": "com.nikkorap.blueprinter",
-        "version": "2.1.1"
+        "version": "2.2.0"
       }
     },
     {
