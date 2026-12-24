@@ -1,7 +1,7 @@
 {
   "id": "NuclearChristmas",
   "displayName": "Nuclear Christmas - Snow and Christmas Lights",
-  "description": "Winter for Nuclear Option: snow that builds up on the ground in bad weather and is remembered for each map, falling snow, passing snowstorms in single player, and Christmas lights and trees at the airbases from 1 December to 6 January. Client-side and visual only in multiplayer.",
+  "description": "Winter for Nuclear Option: snow that builds up on the ground in bad weather and is remembered for each map, falling snow, passing snowstorms in single player, and Christmas lights on airbases, city towers and ships with a decorated tree at each airbase, from 1 December to 6 January. Client-side and visual only in multiplayer.",
   "tags": [
     "mod",
     "Visual",
@@ -24,6 +24,15 @@
   "isAiAssisted": "True",
   "releaseAssetName": "NuclearChristmas.dll",
   "artifacts": [
+    {
+      "fileName": "NuclearChristmas.dll",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/NuclearChristmas/releases/download/v0.2.0/NuclearChristmas.dll",
+      "hash": "sha256:fdb39b0fc1c6021850a71f8131663637c42fa72d6d10781fca2e2e0c7a252079"
+    },
     {
       "fileName": "NuclearChristmas.dll",
       "version": "0.1.0",
