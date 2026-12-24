@@ -1,0 +1,34 @@
+{
+  "id": "MafatWeaponsPack",
+  "displayName": "Mafat Weapons Pack",
+  "description": "Adds the RQ-4D Hammerhead recon drone (C-75) and the LM-50 Hornet loitering munition (helicopters, A-19 Brawler, CI-22 Cricket), and lets you choose the target of armed Q-4D drones, including those in Aryx's Weapons Pack if installed. In multiplayer the host and every player need the same version. Fan-made, with no connection to any real organization.",
+  "tags": [
+    "Weapon"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Baeloha/MafatWeaponsPack"
+    }
+  ],
+  "authors": [
+    "Baeloha"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Baeloha",
+  "githubRepoName": "MafatWeaponsPack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "MafatWeaponsPack.dll",
+  "artifacts": [
+    {
+      "fileName": "MafatWeaponsPack.dll",
+      "version": "0.4.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Baeloha/MafatWeaponsPack/releases/download/v0.4.0/MafatWeaponsPack.dll",
+      "hash": "sha256:44090d4847209cd170a7d869c8153ebf1ab1b5d6b190b07f906790cd42526588"
+    }
+  ]
+}
