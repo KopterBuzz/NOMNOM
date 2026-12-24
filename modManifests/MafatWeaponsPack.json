@@ -1,7 +1,7 @@
 {
   "id": "MafatWeaponsPack",
   "displayName": "Mafat Weapons Pack",
-  "description": "Adds the RQ-4D Hammerhead recon drone (C-75) and the LM-50 Hornet loitering munition (helicopters, A-19 Brawler, CI-22 Cricket), and lets you choose the target of armed Q-4D drones, including those in Aryx's Weapons Pack if installed. In multiplayer the host and every player need the same version. Fan-made, with no connection to any real organization.",
+  "description": "Adds the RQ-4D Hammerhead recon drone (C-75), the LM-50 Hornet loitering munition and the Firefly illumination missile (helicopters, A-19 Brawler, CI-22 Cricket), and the Chandelier illumination bomb (jets and bombers). Also lets you choose the target of armed Q-4D drones, including those in Aryx's Weapons Pack if installed.\n\nHow to use: open the full map, point at a spot and press J to set the target point, then fire. Press J on the point again to clear it. The RQ-4D, Q-4D and Firefly also accept a selected unit. The Chandelier needs no target: release it 300 to 3,000 m above the ground.\n\nIn multiplayer the host and every player need the same version. Fan-made, with no connection to any real organization.",
   "tags": [
     "Weapon"
   ],
