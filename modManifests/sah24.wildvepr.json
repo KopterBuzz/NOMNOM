@@ -1,0 +1,42 @@
+{
+  "id": "sah24.wildvepr",
+  "displayName": "SAH-24 Wild Vepr",
+  "description": "Boscali heavy assault helicopter: rank 2, 34M, own flight model, four nose guns, ten weapon slots, own anti-tank missile and eight skins. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/sah24-wild-vepr"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "sah24-wild-vepr",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "SAH24_Wild_Vepr.zip",
+      "version": "0.5.2",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/sah24-wild-vepr/releases/download/v0.5.2/SAH24_Wild_Vepr.zip",
+      "hash": "sha256:e49627459a122b889e4e6b9770c22ecc7fbbd714c36698c506d4e47f1f18ebfa",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "SAH24_Wild_Vepr.zip"
+}
