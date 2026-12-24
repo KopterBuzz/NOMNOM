@@ -1,0 +1,40 @@
+{
+  "id": "Phantasm.KR44",
+  "displayName": "KR-44 Revenant",
+  "description": "A MiG 1.44-inspired PALA fighter with an original airframe, working cockpit displays, three liveries, variable exhaust nozzles and progressive visual damage.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "PALA"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/XBarni999/KR-44-Revenant/v1.2.1/docs/screenshots/v1.2.1-KR44-Surface.png",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/XBarni999/KR-44-Revenant/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "XBarni999"
+  ],
+  "githubOwner": "XBarni999",
+  "githubRepoName": "KR-44-Revenant",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "KR44-Revenant-v1.2.1.zip",
+      "version": "1.2.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/XBarni999/KR-44-Revenant/releases/download/v1.2.1/KR44-Revenant-v1.2.1.zip",
+      "hash": "sha256:e8009c4748a7efaeb72c251cf30dc590511511c9b86c5b76c8229c037895e767",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    }
+  ]
+}
