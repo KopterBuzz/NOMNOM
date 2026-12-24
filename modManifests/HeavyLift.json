@@ -1,7 +1,7 @@
 {
   "id": "HeavyLift",
   "displayName": "VL-85 Goliath",
-  "description": "Heavy tandem-rotor transport helicopter with two turbofans, a wide ramp, a heavy sling hook and its own cockpit computer. Test version: the host and all players need it.",
+  "description": "Heavy tandem-rotor transport helicopter with two turbofans, a wide ramp, a heavy sling hook and its own cockpit computer. Test version: the host and all players need it to fly it.",
   "tags": [
     "Aircraft"
   ],
@@ -21,13 +21,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "HeavyLift_0.6.6.zip",
-      "version": "0.6.6",
+      "fileName": "HeavyLift_0.6.7.zip",
+      "version": "0.6.7",
       "category": "prerelease",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/bobcards/VL-85-Goliath/releases/download/v0.6.6/HeavyLift_0.6.6.zip",
-      "hash": "sha256:66da47d271f4cb1e810806cc5ed43d2e5d7177dc90149232db257b7239edd667"
+      "downloadUrl": "https://github.com/bobcards/VL-85-Goliath/releases/download/v0.6.7/HeavyLift_0.6.7.zip",
+      "hash": "sha256:faf5751ea4b29c36bf641aeef829041a3f66cb73880a644e2ba370f08f1e5722"
     }
   ]
 }
