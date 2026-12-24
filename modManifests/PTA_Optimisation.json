@@ -1,0 +1,43 @@
+{
+  "id": "PTA_Optimisation",
+  "displayName": "PTA Optimisation and Fixes Pack",
+  "description": "Performance mod for Nuclear Option 0.35 with SoundLimit built in: presets, an FPS test, Auto FPS, lighter distant units, effects and target camera, and an F1 settings menu. Client and server.",
+  "tags": [
+    "mod",
+    "Performance",
+    "Optimisation",
+    "Optimization",
+    "Audio"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack"
+    }
+  ],
+  "authors": [
+    "TomosBombos"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Tomosnuclearbombos",
+  "githubRepoName": "pta-optimisation-and-fixes-pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "PTA_Optimisation.zip",
+      "version": "2.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack/releases/download/v2.5.0/PTA_Optimisation.zip",
+      "hash": "sha256:e402baeebb26a5cce269415154cb8772e1960b54da0cf458f94f66b8ac02526f",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    }
+  ]
+}
