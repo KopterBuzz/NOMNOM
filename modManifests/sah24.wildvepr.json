@@ -24,6 +24,19 @@
   "artifacts": [
     {
       "fileName": "SAH24_Wild_Vepr.zip",
+      "version": "0.5.5",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/sah24-wild-vepr/releases/download/v0.5.5/SAH24_Wild_Vepr.zip",
+      "hash": "sha256:e902cceae674cf0793e134598ab476dffd457afbb5f6cc75c37120d4eb33671c",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
+      "fileName": "SAH24_Wild_Vepr.zip",
       "version": "0.5.2",
       "category": "prerelease",
       "type": "addon",
@@ -39,5 +52,5 @@
     }
   ],
   "releaseAssetName": "SAH24_Wild_Vepr.zip",
-  "downloadCount": 250
+  "downloadCount": 426
 }

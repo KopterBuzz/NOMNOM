@@ -27,6 +27,21 @@
   "imageHash": "sha256:94aed74b1b06bbd4c17db8f10af4e5b2a74609398930de5c49c117db81babbf8",
   "artifacts": [
     {
+      "fileName": "AH-16N-Little-Owl-v1.0.8.42.zip",
+      "version": "1.0.8.42",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/AH-16N-Little-Owl/releases/download/v1.0.8.42/AH-16N-Little-Owl-v1.0.8.42.zip",
+      "hash": "sha256:31d47cf770052178405cef4d8f7b115370547f1bc403a0a79d07c6793e80993a",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "AH-16N-Little-Owl-v1.0.8.25.zip",
       "version": "1.0.8.25",
       "category": "release",
@@ -147,5 +162,5 @@
       ]
     }
   ],
-  "downloadCount": 3659
+  "downloadCount": 3828
 }

@@ -26,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "NuclearChristmas.dll",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/NuclearChristmas/releases/download/v0.2.1/NuclearChristmas.dll",
+      "hash": "sha256:d4f0cb953c9f8d262eea4206144d1e8382b7399f576b7b6d4ccf83f30474f922"
+    },
+    {
+      "fileName": "NuclearChristmas.dll",
       "version": "0.2.0",
       "category": "release",
       "type": "plugin",
@@ -43,5 +52,5 @@
       "hash": "sha256:5288eb2318f719d1057bbf49c0aaa7f839110939102ff888a37ee52698694936"
     }
   ],
-  "downloadCount": 7
+  "downloadCount": 17
 }
