@@ -32,7 +32,7 @@
       "version": "1.3.7",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.35",
+      "gameVersion": "0.35.3",
       "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.3.7/SB-3_Super_Buccaneer_1.3.7.dll",
       "hash": "sha256:42449230954aad40f5b94bc10ea14e8f29f93aaddf95c7ce2c27752e5f47f512",
       "extends": {
@@ -199,5 +199,5 @@
       ]
     }
   ],
-  "downloadCount": 11847
+  "downloadCount": 12220
 }

@@ -33,6 +33,15 @@
   "artifacts": [
     {
       "fileName": "PALA_IADS_Expansion.zip",
+      "version": "0.9.7",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/su30smr771n011m/PALA-IADS-Expansion/releases/download/v0.9.7/PALA_IADS_Expansion.zip",
+      "hash": "sha256:fd4009fea6f0aad947707bf5fbb5a409c7c2f72d1775f895b98e984f59793fa5"
+    },
+    {
+      "fileName": "PALA_IADS_Expansion.zip",
       "version": "0.9.1",
       "category": "preRelease",
       "type": "plugin",
@@ -41,5 +50,5 @@
       "hash": "sha256:166ef8f53d14d1ef39eca709a2d09c5149d5a921ed471724e8812681cf16d743"
     }
   ],
-  "downloadCount": 16
+  "downloadCount": 45
 }

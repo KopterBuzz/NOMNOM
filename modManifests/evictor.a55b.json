@@ -32,7 +32,7 @@
       "version": "1.0.1",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.35",
+      "gameVersion": "0.35.3",
       "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/1.0.1/A-55B_Evictor_1.0.1.dll",
       "hash": "sha256:0ac2c531638b0e20d652221c07879f2aeced534f124d9c77ea40497def0acf28",
       "extends": {
@@ -123,5 +123,5 @@
       ]
     }
   ],
-  "downloadCount": 3142
+  "downloadCount": 3502
 }

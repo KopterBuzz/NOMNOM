@@ -31,7 +31,7 @@
       "dependencies": [
         {
           "id": "aryx.f16m",
-          "version": "1.2.7"
+          "version": "1.2.8"
         },
         {
           "id": "com.nikkorap.blueprinter",
@@ -40,6 +40,6 @@
       ]
     }
   ],
-  "downloadCount": 19858,
+  "downloadCount": 19871,
   "isAiAssisted": "False"
 }
