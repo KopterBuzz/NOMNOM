@@ -1,0 +1,39 @@
+{
+  "id": "QS46Vandal",
+  "displayName": "QS-46 Vandal",
+  "description": "An unmanned stop-fold tiltrotor for escort, interception and attack. Takes off vertically, then folds its blades and flies on jets. The C-75 Mercator can launch one in flight. All players in a lobby need it.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/bingusbelovd/qs46-vandal"
+    }
+  ],
+  "authors": [
+    "bingusmybeloved"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "bingusbelovd",
+  "githubRepoName": "qs46-vandal",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "QS-46_Vandal_1.4.1.zip",
+      "version": "1.4.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/bingusbelovd/qs46-vandal/releases/download/v1.4.1/QS-46_Vandal_1.4.1.zip",
+      "hash": "sha256:005c52eeedcd9cae0e0f9848deac03610cb039804965dbb1cfe4705ad1eba8e4",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    }
+  ]
+}
