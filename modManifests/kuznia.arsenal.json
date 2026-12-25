@@ -1,0 +1,41 @@
+{
+  "id": "kuznia.arsenal",
+  "displayName": "Kuznia Arsenal",
+  "description": "Weapon pack with eighteen stores for the game's own aircraft and the SAH-24 Wild Vepr: guided rockets, missiles, glide bomb, gun pods, decoy, take-off boosters and more. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/kuznia-arsenal"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "kuznia-arsenal",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Kuznia_Arsenal.zip",
+      "version": "0.3.0",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/kuznia-arsenal/releases/download/v0.3.0/Kuznia_Arsenal.zip",
+      "hash": "sha256:b6227ff56238dc3b83720d0501077ed8aea82fbc8f463dacc6ad6d96087a9034",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "Kuznia_Arsenal.zip"
+}
