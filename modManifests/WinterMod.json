@@ -1,0 +1,40 @@
+{
+  "id": "WinterMod",
+  "displayName": "WinterMod",
+  "description": "Complete winter overhaul for Nuclear Option 0.35 (Unity 6): snow-covered terrain, 1:1 UV-safe winterized roads and runways, frosted vehicles and buildings, 12 dynamic weather presets, underwater-safe rendering, and F7 settings menu.",
+  "tags": [
+    "mod",
+    "terrain",
+    "weather",
+    "visual",
+    "bepinex",
+    "0.35",
+    "nonze"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/WinterMod/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "WinterMod",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "WinterMod_v1.0.0.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/nonze-inz8/WinterMod/releases/download/v1.0.0/WinterMod_v1.0.0.dll",
+      "hash": "sha256:e109f8a4b84c90dd3d7d9a792529c673e0639e1030502cb7a25d8b29f7f4083a",
+      "dependencies": []
+    }
+  ]
+}
