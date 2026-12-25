@@ -25,6 +25,15 @@
   "artifacts": [
     {
       "fileName": "NukeStats.dll",
+      "version": "3.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/nuclear-option-toolkit/releases/download/v3.1.1/NukeStats.dll",
+      "hash": "sha256:fed43b3174cc45c1b56fe7c59f43b9730f27398f4543308f0e6f745891fcdb75"
+    },
+    {
+      "fileName": "NukeStats.dll",
       "version": "3.0.2",
       "category": "release",
       "type": "plugin",
@@ -33,5 +42,5 @@
       "hash": "sha256:6f10be4ead9b868905dac46848b29004dcd9971f94fac3c9660b036d00a1b7dd"
     }
   ],
-  "downloadCount": 46
+  "downloadCount": 52
 }

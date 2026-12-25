@@ -21,6 +21,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NuclearOptionDetents-v0.8.1-nomm.zip",
+      "version": "0.8.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/NO-Throttle-Detents/releases/download/v0.8.1/NuclearOptionDetents-v0.8.1-nomm.zip",
+      "hash": "sha256:c89c60ada5fa14b8861191d0995dedfbbc6f8c61c10a70c252e9e1f6effa6b20"
+    },
+    {
       "fileName": "NuclearOptionDetents-v0.8.0-nomm.zip",
       "version": "0.8.0",
       "category": "preRelease",
@@ -129,6 +138,6 @@
       "hash": "sha256:b57ff0cae168fccb1b6e927d4b9bc2681f244b70c5c6e40b28d6d01eb82d3011"
     }
   ],
-  "downloadCount": 1281,
+  "downloadCount": 1286,
   "isAiAssisted": "False"
 }

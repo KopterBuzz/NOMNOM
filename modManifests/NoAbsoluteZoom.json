@@ -29,7 +29,7 @@
       "version": "1.0.1",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.3",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/NiJeTi/NoAbsoluteZoom/releases/download/v1.0.1/NoAbsoluteZoom.dll",
       "hash": "sha256:7f1778fe4b74c7429e8892d030df68937560534e0771df5cdb76993ace4b9502"
     },
@@ -43,6 +43,6 @@
       "hash": "sha256:8f669bef6cce12b4bbc45621e19a9d064469e05c1bfc2eb4c874a06da4343e1c"
     }
   ],
-  "downloadCount": 372,
+  "downloadCount": 375,
   "isAiAssisted": "False"
 }

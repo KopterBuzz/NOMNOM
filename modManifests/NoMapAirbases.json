@@ -30,7 +30,7 @@
       "version": "1.2.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.3",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/NiJeTi/NoMapAirbases/releases/download/v1.2.0/NoMapAirbases.dll",
       "hash": "sha256:f7ed0ce68c419756c594685ea280eb6e27052042474a17aeedb8b8ff86cfff34"
     },
@@ -53,5 +53,5 @@
       "hash": "sha256:4b810f5ffdf1d1b0272b8d27b6b039a2ef9e6ee7973a0a700faff2f35ec698d2"
     }
   ],
-  "downloadCount": 325
+  "downloadCount": 339
 }
