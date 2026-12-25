@@ -1,7 +1,7 @@
 {
   "id": "BetterHUD",
   "displayName": "BetterHUD",
-  "description": "Client-side mod that improves vanilla HUD, adds third person functionality + adds capacitor and ir gauges, loadout and fuel/flight time for nuclear option",
+  "description": "HUD/HMD Improvement mod (mostly because current vanilla hud is hard to see against snow and new clouds). Also adds an engine heat gauge and the capacitor/jammer charge gauge and a fuel endurance indicator right on the HMD. Changes the loadout element to display your entire loadout, not just currently selected weapon. More minor changes below (recolored steam friend's pips, recolor own launched missiles, change building's icons, etc). Fully customizable so you can disable stuff you dont want.\n\nFull feature set:\n\n- fully modular: disable or enable stuff you want and dont want easily\n- capacitor charge + engine heat: charge and heat signature gauges next to fuel and throttle (because the new UI doesnt have them for some reason)\n- third person hud: native 3rd person hud/hmd\n- flares + jammer: flare count visible at all times\n- loadout: your current combat loadout on the HMD, with ammo quantities (also better quality weapon icons)\n- fuel time: time to empty based on your throttle\n- radar + engine status: RDR, ENG FAULT / ENG OUT\n- head follow: all gauges now follow your head in both first and third person\n- visibility against bright backgrounds: optional dimming for HUD elements so you can see it better against bright snow or clouds\n- marker colors: for visibility, marks your own missiles as purple, and marks your steam friends as pink\n- lost targets: if a target is missing from radar or datalink, it will show with a question mark in the icon + a timer how long ago it was last seen\n- building icons: buildings get a house icon so you can tell them apart from vehicles easily\n- kill feed: your own kills are green\n- vanilla hud: turn off any part of the vanilla hud you dont want (minimap, compass, speed etc)\n- hide hud key: hides the whole hud with one key, for screenshots and videos",
   "tags": [
     "mod",
     "QoL",
@@ -22,12 +22,12 @@
   "artifacts": [
     {
       "type": "plugin",
-      "fileName": "BetterHUD-3.7.0.zip",
-      "version": "3.7.0",
+      "fileName": "BetterHUD-3.8.0.zip",
+      "version": "3.8.0",
       "category": "release",
       "gameVersion": "0.35",
-      "downloadUrl": "https://gitlab.com/-/project/90558207/uploads/83bd7a0c591bd4423a7323d45ab4fa55/BetterHUD-3.7.0.zip",
-      "hash": "sha256:65A9684C14EB7692316069E75E34F0EC36ADF621A09558C60B13690F4C507F0E"
+      "downloadUrl": "https://gitlab.com/-/project/90558207/uploads/6699b25b33fffad1386a242cf48fb64d/BetterHUD-3.8.0.zip",
+      "hash": "sha256:d86548ea5259452d27273625b68e7c963ca9b9d64160bd1fb8518bd26b832abd"
     }
   ]
 }
