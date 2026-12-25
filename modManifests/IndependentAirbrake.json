@@ -1,0 +1,35 @@
+{
+  "id": "IndependentAirbrake",
+  "displayName": "Independent Airbrake",
+  "description": "Gives the airbrake its own key or joystick button (hold or toggle), so it works at any throttle setting instead of only at idle. Press F8 in game to bind a joystick button. Modded clients only match with each other in the lobby browser (Application.version marker).",
+  "tags": [
+    "mod",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/owenlarson117/NuclearOption-IndependentAirbrake"
+    }
+  ],
+  "authors": [
+    "owenlarson117"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "owenlarson117",
+  "githubRepoName": "NuclearOption-IndependentAirbrake",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "IndependentAirbrake.dll",
+  "artifacts": [
+    {
+      "fileName": "IndependentAirbrake.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/owenlarson117/NuclearOption-IndependentAirbrake/releases/download/v1.0.0/IndependentAirbrake.dll",
+      "hash": "sha256:158f4a698099180a09c3e693d5a12f18b3d95cc2db6639cdd27003c1f7ad04e4"
+    }
+  ]
+}
