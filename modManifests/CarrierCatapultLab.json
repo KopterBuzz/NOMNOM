@@ -1,7 +1,9 @@
 {
   "id": "CarrierCatapultLab",
   "displayName": "Juggernaut Class Carrier",
-  "description": "Single-player flat-deck carrier variant with twin catapults, assisted alignment, three-second throttle hold, progressive 200-knot launches, steam and animated visual blast deflectors.",
+  "description": "Single-player flat-deck carrier variant with twin catapults, assisted alignment, three-second throttle hold, progressive 200-knot launches, steam and animated visual blast deflectors. Multiplayer support is planned for a future update.",
+  "imageUrl": "https://raw.githubusercontent.com/Patty5-Games/JuggernautClassCarrier/main/JuggernautClassCarrier-nomnom.png",
+  "imageHash": "3758e05fe049c24509a28bdb31584e8242ae2e2705b087f8adabfe885334b975",
   "tags": [
     "Gameplay",
     "Ships"
