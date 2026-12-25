@@ -1,0 +1,46 @@
+{
+  "id": "KCT_OH58G_KiowaChief",
+  "displayName": "OH-58G Kiowa Chief",
+  "description": "Adds the OH-58G Kiowa Chief, a light scout and attack helicopter for both factions, with a selectable mast (optics, radar or jammer), guns, rockets and missiles, and four liveries.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/KcTries/OH-58G-Kiowa-Chief"
+    }
+  ],
+  "authors": [
+    "KcTries"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "KcTries",
+  "githubRepoName": "OH-58G-Kiowa-Chief",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "KCT_OH58G_KiowaChief-1.0.1.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/KcTries/OH-58G-Kiowa-Chief/releases/download/v1.0.1/KCT_OH58G_KiowaChief-1.0.1.dll",
+      "hash": "sha256:ae72ecf5076ec9c0dbb2f9ceb05c34ecdd845a8767b3c115e6c09dd44370ffe2",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        }
+      ]
+    }
+  ]
+}
