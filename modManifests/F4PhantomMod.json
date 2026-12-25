@@ -26,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "F4PhantomMod.zip",
+      "version": "1.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/mon22144/f4-phantom-mod-for-nuclear-option/releases/download/v1.5.0/F4PhantomMod.zip",
+      "hash": "sha256:3b884a73c7943a1ad0157084b28357c66fef393c3195bd09ab52bf3d6849a32b"
+    },
+    {
+      "fileName": "F4PhantomMod.zip",
       "version": "1.4.9",
       "category": "release",
       "type": "plugin",
@@ -34,5 +43,5 @@
       "hash": "sha256:0c17f81009bd4877386db09fabe6e1bfea5ccaf3ecbabfe016fce206336ec5e8"
     }
   ],
-  "downloadCount": 2360
+  "downloadCount": 2447
 }
