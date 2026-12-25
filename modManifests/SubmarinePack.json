@@ -1,7 +1,7 @@
 {
   "id": "SubmarinePack",
   "displayName": "Submarine Pack",
-  "description": "Playable nuclear submarines (Akula, Borei, Ohio Mk II, and more), cruise/ballistic/hypersonic missiles, torpedoes, ASW weapons, acoustic sonar detection, and AI faction submarines for Nuclear Option 0.35 (Unity 6).",
+  "description": "Playable nuclear submarines (Akula, Borei, Ohio Mk II, Columbia, Belgorod), 42 submarine weapons including Fleet Expansion v2, ASW ordnance, passive sonobuoys, acoustic sonar detection, and configurable AI faction submarines for Nuclear Option 0.35 (Unity 6).",
   "tags": [
     "mod",
     "naval",
@@ -26,13 +26,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "Submarine_pack_v1.0.0.dll",
-      "version": "1.0.0",
+      "fileName": "Submarine_pack_v2.0.0.dll",
+      "version": "2.0.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/nonze-inz8/submarine-pack/releases/download/v1.0.0/Submarine_pack_v1.0.0.dll",
-      "hash": "sha256:00e46143234cb113d868c07a0d7a633369b252ae3c3313e437b63e57ab5cf9aa",
+      "downloadUrl": "https://github.com/nonze-inz8/submarine-pack/releases/download/v2.0.0/Submarine_pack_v2.0.0.dll",
+      "hash": "sha256:0ac2566b65f70112baead3dfaecb0a1a2cd2fc93b3adc19b2dc9a59c81e0d540",
       "dependencies": []
     }
   ]
