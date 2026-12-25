@@ -1,0 +1,43 @@
+{
+  "id": "com.rvaleworks.vl62.goliath",
+  "displayName": "VL-62 Goliath",
+  "description": "A heavy transport helicopter with coaxial rotors, two pusher fans, a 40-tonne cargo hold, ten wing pylons and a 35 mm chin gun. Includes eight liveries and an optional mast radar. Multiplayer is untested.",
+  "authors": [
+    "RValeWorks"
+  ],
+  "tags": [
+    "Aircraft",
+    "Helicopter",
+    "Cargo",
+    "Single-player"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/latest"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/su30smr771n011m/VL-62-Goliath"
+    },
+    {
+      "name": "credits",
+      "url": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/tag/v1.0.0#attribution"
+    }
+  ],
+  "githubOwner": "su30smr771n011m",
+  "githubRepoName": "VL-62-Goliath",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "VL-62-Goliath-1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/download/v1.0.0/VL-62-Goliath-1.0.0.zip",
+      "hash": "sha256:c564bf0a8de3179b8bd2257ca1a72db4a57ff9f8ae3f2f41556c946a0709efcc"
+    }
+  ]
+}
