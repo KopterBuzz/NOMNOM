@@ -1,0 +1,39 @@
+{
+  "id": "MS17Poacher",
+  "displayName": "MS-17 Poacher",
+  "description": "An unmanned twin-hull carrier aircraft with a cargo bay for boxes of small missiles, a 155 mm gun, or a load to set down behind the front. All players in a lobby need it.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/bingusbelovd/ms17poacher"
+    }
+  ],
+  "authors": [
+    "bingusmybeloved"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "bingusbelovd",
+  "githubRepoName": "ms17poacher",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "MS17Poacher_1.1.0.zip",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/bingusbelovd/ms17poacher/releases/download/1.1.0/MS17Poacher_1.1.0.zip",
+      "hash": "sha256:7c2c04df6a952e98823bb909b1db28b1851a853de74b053b212623fcf614648a",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    }
+  ]
+}
