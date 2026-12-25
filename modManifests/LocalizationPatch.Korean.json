@@ -21,6 +21,33 @@
   "artifacts": [
     {
       "fileName": "LocalizationPatch_ko.zip",
+      "version": "4.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.32",
+      "downloadUrl": "https://github.com/9138noms/NuclearOption-KoreanPatch/releases/download/v4.1.0/LocalizationPatch_ko.zip",
+      "hash": "sha256:341957d7b45f300e02a726788da0e66ae0ba1b1690ee017b58e3ec4a6b683855",
+      "incompatibilities": [
+        {
+          "id": "LocalizationPatch.German",
+          "version": "1.0.0"
+        },
+        {
+          "id": "LocalizationPatch.Russian",
+          "version": "1.0.0"
+        },
+        {
+          "id": "LocalizationPatch.Spanish",
+          "version": "1.0.0"
+        },
+        {
+          "id": "LocalizationPatch.French",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "fileName": "LocalizationPatch_ko.zip",
       "version": "3.5.1",
       "category": "release",
       "type": "plugin",
@@ -371,6 +398,6 @@
       ]
     }
   ],
-  "downloadCount": 882,
+  "downloadCount": 900,
   "isAiAssisted": "False"
 }

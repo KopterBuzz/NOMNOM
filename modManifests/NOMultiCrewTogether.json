@@ -23,6 +23,21 @@
   "artifacts": [
     {
       "fileName": "NOMultiCrewTogether.dll",
+      "version": "0.27.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/pirate0r/NOMultiCrewTogether/releases/download/v0.27.1/NOMultiCrewTogether.dll",
+      "hash": "sha256:cff1d7182023065cb1827dcc8785f877086b18d18c517189e84f1ec36eb14700",
+      "incompatibilities": [
+        {
+          "id": "com.bongus.simplewso",
+          "version": "1.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "NOMultiCrewTogether.dll",
       "version": "0.27.0",
       "category": "preRelease",
       "type": "plugin",
@@ -36,5 +51,6 @@
         }
       ]
     }
-  ]
+  ],
+  "downloadCount": 26
 }
