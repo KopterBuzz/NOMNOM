@@ -26,7 +26,7 @@
       "version": "0.90.1",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/skyraze/NOTCH-ModFileCheck/releases/download/v0.90.1/NOTCH.dll",
       "hash": "sha256:d73433dca6ca6dd09bf993b6ed4a40c1e0ed75e053145271b632caf4f8dbe475"
     },
@@ -58,5 +58,5 @@
       "hash": "sha256:31df11fc9393423ae952cddb640b8355dd2bad4b8bb714b01d9a2a4685239089"
     }
   ],
-  "downloadCount": 168
+  "downloadCount": 174
 }

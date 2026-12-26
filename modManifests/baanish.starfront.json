@@ -24,6 +24,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "StarFront-0.1.5.zip",
+      "version": "0.1.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/Star-Front/releases/download/v0.1.5/StarFront-0.1.5.zip",
+      "hash": "sha256:b2fcb19f0b05e1f49435315b6aa4a253f5259a1a9cea65cfe4026aa8a1faf27d",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "StarFront-0.1.4.zip",
       "version": "0.1.4",
       "category": "preRelease",
@@ -38,5 +53,6 @@
         }
       ]
     }
-  ]
+  ],
+  "downloadCount": 36
 }

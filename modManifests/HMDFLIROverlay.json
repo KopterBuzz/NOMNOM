@@ -26,6 +26,21 @@
   "artifacts": [
     {
       "fileName": "OculusOpticalSystem-v1.0.2.zip",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Oculus-Modding/Oculus-Optical-Systems-Mod/releases/download/v1.0.2/OculusOpticalSystem-v1.0.2.zip",
+      "hash": "sha256:76a7138155ca9f33de258a2bf37a084ab55b2f890d0a94da81cc722e2e6494fd",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "OculusOpticalSystem-v1.0.2.zip",
       "version": "1.0.1.3",
       "category": "release",
       "type": "plugin",
@@ -40,4 +55,5 @@
       ]
     }
   ],
+  "downloadCount": 150
 }

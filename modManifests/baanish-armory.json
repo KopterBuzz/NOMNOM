@@ -23,6 +23,36 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "baanish-armory-v0.8.1-nomm.zip",
+      "version": "0.8.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.8.1/baanish-armory-v0.8.1-nomm.zip",
+      "hash": "sha256:377b770b7904c16dacea34a9f19e4023c4e000abe9f7f4cd90cb74aad72e9452",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "baanish-armory-v0.8.0-nomm.zip",
+      "version": "0.8.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.8.0/baanish-armory-v0.8.0-nomm.zip",
+      "hash": "sha256:ef5a45787e2b7ab1052ad2390efea5ab4d1e3bba17c99751e1395fb18c273808",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "baanish-armory-v0.7.1-nomm.zip",
       "version": "0.7.1",
       "category": "preRelease",
@@ -113,5 +143,5 @@
       ]
     }
   ],
-  "downloadCount": 1251
+  "downloadCount": 1312
 }

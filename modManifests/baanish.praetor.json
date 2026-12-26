@@ -33,7 +33,7 @@
       "dependencies": [
         {
           "id": "baanish.centurion",
-          "version": "0.5.1"
+          "version": "0.5.3"
         },
         {
           "id": "com.nikkorap.blueprinter",
@@ -61,5 +61,5 @@
       ]
     }
   ],
-  "downloadCount": 173
+  "downloadCount": 337
 }

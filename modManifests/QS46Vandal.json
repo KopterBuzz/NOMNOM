@@ -23,6 +23,19 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "QS-46_Vandal_1.5.0.zip",
+      "version": "1.5.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/bingusbelovd/qs46-vandal/releases/download/v1.5.0/QS-46_Vandal_1.5.0.zip",
+      "hash": "sha256:541ac22ef64fdc1c6ec8da5cfa4f6fc78d2a61320ef126ec399bd66686c436bf",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
       "fileName": "QS-46_Vandal_1.4.1.zip",
       "version": "1.4.1",
       "category": "release",
@@ -36,5 +49,5 @@
       }
     }
   ],
-  "downloadCount": 412
+  "downloadCount": 611
 }
