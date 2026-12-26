@@ -1,0 +1,43 @@
+{
+  "id": "project66.mk4",
+  "displayName": "Project_66 mk.4",
+  "description": "Single-seat attack helicopter with her own flight model and cockpit under glass, a 57 mm or 30 mm rotary gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/napalmigel/project-66-mk4"
+    }
+  ],
+  "authors": [
+    "Napalmigel"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "napalmigel",
+  "githubRepoName": "project-66-mk4",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "Project_66_mk4.zip",
+  "artifacts": [
+    {
+      "fileName": "Project_66_mk4.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.1.0/Project_66_mk4.zip",
+      "hash": "sha256:83134ddd00e4662e35220f1681dd27775755f43397b5e934a9e16736fa8af32a",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ]
+}
