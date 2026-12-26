@@ -33,12 +33,12 @@
   "artifacts": [
     {
       "fileName": "LaserRocketFix.dll",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35",
-      "downloadUrl": "https://github.com/melamercantile/LaserRocketFix/releases/download/v0.0.2/LaserRocketFix.dll",
-      "hash": "sha256:7b6bf9efbb6ca10e8e0a30719a0f626447cb290d2ef26095e1323f500ccf9085",
+      "downloadUrl": "https://github.com/melamercantile/LaserRocketFix/releases/download/v0.0.3/LaserRocketFix.dll",
+      "hash": "sha256:dccd41e94b56279c5e99dceca6e0261e8ff75c13d57637f9d496571181ae0966",
       "incompatibilities": [
         {
           "id": "LaserRocketFix",
