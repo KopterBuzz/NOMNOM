@@ -1,0 +1,42 @@
+{
+  "id": "baanish.starfront",
+  "displayName": "Star Front",
+  "description": "An orbital race for Cold Front on Inverno Highlands. Both sides launch rockets carrying a radar satellite and a strike satellite, and two new missiles, the AAM-44 Bifrost and the ASM-9A Mjolnir, stop them. Comes with seven practice missions. Needs Blueprinter.",
+  "tags": [
+    "mod",
+    "Gameplay",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/Star-Front#readme"
+    }
+  ],
+  "authors": [
+    "baanish"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "baanish",
+  "githubRepoName": "Star-Front",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "StarFront-0.1.4.zip",
+      "version": "0.1.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/Star-Front/releases/download/v0.1.4/StarFront-0.1.4.zip",
+      "hash": "sha256:25ec65dd9b29c79a736e8cf73078528325abcad0927ad0222a790ffe48b7bb06",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    }
+  ]
+}
