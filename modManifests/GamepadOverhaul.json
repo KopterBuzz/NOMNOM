@@ -1,6 +1,6 @@
 {
   "id": "GamepadOverhaul",
-  "displayName": "Gamepad Overhaul - Play the Whole Game on a Gamepad",
+  "displayName": "Gamepad Overhaul - Full Controller Support",
   "description": "Makes Nuclear Option playable on a gamepad without reaching for the mouse: a crosshair on the big map, a wheel for target filters, picking targets by looking at them, orders to units, choosing and arming an aircraft, and every menu, with the game's own button pictures. Buttons are set in the game's controls screen. Made for an Xbox pad. Client-side.",
   "tags": [
     "mod",
