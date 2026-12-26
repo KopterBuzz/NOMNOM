@@ -22,7 +22,7 @@
     },
     {
       "name": "credits",
-      "url": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/tag/v1.0.0#attribution"
+      "url": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/tag/v1.0.1#attribution"
     }
   ],
   "githubOwner": "su30smr771n011m",
@@ -31,13 +31,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "VL-62-Goliath-1.0.0.zip",
-      "version": "1.0.0",
+      "fileName": "VL-62-Goliath-1.0.1.zip",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.3",
-      "downloadUrl": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/download/v1.0.0/VL-62-Goliath-1.0.0.zip",
-      "hash": "sha256:c564bf0a8de3179b8bd2257ca1a72db4a57ff9f8ae3f2f41556c946a0709efcc"
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/su30smr771n011m/VL-62-Goliath/releases/download/v1.0.1/VL-62-Goliath-1.0.1.zip",
+      "hash": "sha256:eb8fff7a971f5ef80e76d8b6cfeb5f6bcf6d9b4cd69950079a99efeadc39c4d7"
     }
   ]
 }
