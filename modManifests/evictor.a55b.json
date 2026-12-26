@@ -28,6 +28,25 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "A-55B_Evictor_1.0.4.dll",
+      "version": "1.0.4",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.3",
+      "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/1.0.4/A-55B_Evictor_1.0.4.dll",
+      "hash": "sha256:632e23e527bfc21a587bd48850fdba0e6653db8f9ba7b7884d3f8ac6b8f0dd97",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "A-55B_Evictor_1.0.3.dll",
       "version": "1.0.3",
       "category": "release",
@@ -161,5 +180,5 @@
       ]
     }
   ],
-  "downloadCount": 5315
+  "downloadCount": 5649
 }
