@@ -1,0 +1,40 @@
+{
+  "id": "NO-Bridge",
+  "displayName": "NO-Bridge",
+  "description": "Compatibility layer allowing legacy Nuclear Option 0.34 mods to run alongside native 0.35 (Unity 6) mods without breaking them.",
+  "tags": [
+    "mod",
+    "utility",
+    "compatibility",
+    "bepinex",
+    "0.35",
+    "nonze"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/nonze-inz8/NO-Bridge/blob/main/README.md"
+    }
+  ],
+  "authors": [
+    "nonze-inz8"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "nonze-inz8",
+  "githubRepoName": "NO-Bridge",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NO-Bridge_v2.3.0_DLLsOnly.zip",
+      "version": "2.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/nonze-inz8/NO-Bridge/releases/download/v2.3.0/NO-Bridge_v2.3.0_DLLsOnly.zip",
+      "hash": "sha256:9da40e214581ebd3627933f6d42c3cd21a7ddad349cdcc3ae48959662f3bd313",
+      "dependencies": []
+    }
+  ],
+  "releaseAssetName": "NO-Bridge_v2.3.0_DLLsOnly.zip"
+}
