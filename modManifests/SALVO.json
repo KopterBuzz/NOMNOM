@@ -26,12 +26,12 @@
   "artifacts": [
     {
       "fileName": "SALVO.dll",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/PlusMinusWow/SALVO/releases/download/v1.0.0/SALVO.dll",
-      "hash": "sha256:c03f6dbc5fc6301454017a4bf7909caef478c701bb46ee3b28dc7ea071d4a3f1"
+      "downloadUrl": "https://github.com/PlusMinusWow/SALVO/releases/download/v1.0.1/SALVO.dll",
+      "hash": "sha256:60b145e3217b99e4c5ea5212e7319efbaef9de82500896ae39f3a73c59280180"
     }
   ]
 }
