@@ -1,0 +1,41 @@
+{
+  "id": "baanish.varun",
+  "displayName": "HF-30 Varun",
+  "description": "A light twin-engine naval strike fighter for PALA. Flies from the Hyperion and land bases. Trade the twin 20 mm gun for a second targeting pod to lase two targets at once. Armory 0.8.0 or later is optional.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/NO-HF-30-Varun#readme"
+    }
+  ],
+  "authors": [
+    "baanish"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "baanish",
+  "githubRepoName": "NO-HF-30-Varun",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "HF-30-Varun-v0.1.0-nomm.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/NO-HF-30-Varun/releases/download/v0.1.0/HF-30-Varun-v0.1.0-nomm.zip",
+      "hash": "sha256:f4b5124b831c6c1e42294a71cf1ac72c93538afedb7d533e1eb5365a2cd17662",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    }
+  ]
+}
