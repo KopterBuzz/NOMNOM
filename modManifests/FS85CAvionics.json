@@ -1,0 +1,47 @@
+{
+  "id": "FS85CAvionics",
+  "displayName": "FS-85C Bullshark",
+  "description": "Adds the FS-85C Bullshark, a twin-engine multirole fighter with thrust vectoring, folding wings, internal weapon bays, its own cockpit displays and startup, a rebuilt damage model with visible internal structure, and 21 liveries. Includes the single-player mission \"[FS-85C] Special Delivery\".",
+  "tags": [
+    "Aircraft",
+    "Mission",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/deworadityapanji-ai/FS85C-Bullshark"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/deworadityapanji-ai/FS85C-Bullshark/tree/main/source"
+    }
+  ],
+  "authors": [
+    "AstroKylo1",
+    "Urvopteryx"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "deworadityapanji-ai",
+  "githubRepoName": "FS85C-Bullshark",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "v",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "FS85C.Bullshark_1.3.0.zip",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/FS85C-Bullshark/releases/download/v1.3.0/FS85C.Bullshark_1.3.0.zip",
+      "hash": "sha256:d5db3982225cce38cc22c80b498fe3196235cad90e68f2b99b0d891be85d4339",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    }
+  ]
+}
