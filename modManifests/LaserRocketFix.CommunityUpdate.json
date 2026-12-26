@@ -1,0 +1,50 @@
+{
+  "id": "LaserRocketFix.CommunityUpdate",
+  "displayName": "LaserRocketFix (Community 0.35 Update)",
+  "description": "Unofficial compatibility update of downloadpizza's LaserRocketFix for Nuclear Option 0.35: stops laser-guided rocket salvos from firing at targets that are not being lased. Original mod, idea and credit belong to downloadpizza; this fork only rebases the Harmony patch for game 0.35, produced with agentic AI assistance (declared per NOMNOM policy 1.2).",
+  "tags": [
+    "mod",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/melamercantile/LaserRocketFix/"
+    },
+    {
+      "name": "upstream",
+      "url": "https://github.com/downloadpizza/LaserRocketFix/"
+    },
+    {
+      "name": "upstream-pull-request",
+      "url": "https://github.com/downloadpizza/LaserRocketFix/pull/1"
+    }
+  ],
+  "authors": [
+    "downloadpizza",
+    "melamercantile"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "melamercantile",
+  "githubRepoName": "LaserRocketFix",
+  "releaseAssetName": "LaserRocketFix.dll",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "LaserRocketFix.dll",
+      "version": "0.0.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/melamercantile/LaserRocketFix/releases/download/v0.0.3/LaserRocketFix.dll",
+      "hash": "sha256:dccd41e94b56279c5e99dceca6e0261e8ff75c13d57637f9d496571181ae0966",
+      "incompatibilities": [
+        {
+          "id": "LaserRocketFix",
+          "version": "1.0.0"
+        }
+      ]
+    }
+  ]
+}
