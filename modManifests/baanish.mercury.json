@@ -1,0 +1,35 @@
+{
+  "id": "baanish.mercury",
+  "displayName": "HS-40 Mercury",
+  "description": "The HS-40 Mercury is a strike fighter for Nuclear Option with forward-sweeping wings, internal weapon bays and scramjets. Requires Blueprinter. This is a failed concept, and I don't think I will be supporting or maintaining this much.",
+  "tags": ["mod", "aircraft", "blueprinter"],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/HS-40-Mercury#readme"
+    }
+  ],
+  "authors": ["baanish"],
+  "isClientOrServer": "Both",
+  "githubOwner": "baanish",
+  "githubRepoName": "HS-40-Mercury",
+  "autoUpdateArtifacts": "True",
+  "artifacts": [
+    {
+      "fileName": "Mercury-v0.1.0-nomm.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/HS-40-Mercury/releases/download/v0.1.0/Mercury-v0.1.0-nomm.zip",
+      "hash": "sha256:bc12f17f2fe491d875e974e660f88d53616aebccf589c68e840eed48c1688e07",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    }
+  ],
+  "isAiAssisted": "True"
+}
