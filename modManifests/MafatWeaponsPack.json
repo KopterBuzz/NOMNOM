@@ -23,6 +23,15 @@
   "artifacts": [
     {
       "fileName": "MafatWeaponsPack.dll",
+      "version": "0.15.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Baeloha/MafatWeaponsPack/releases/download/v0.15.2/MafatWeaponsPack.dll",
+      "hash": "sha256:9e1bed714a691962d9893f114e912cc66f0f7beed4f87d5c505f165624605028"
+    },
+    {
+      "fileName": "MafatWeaponsPack.dll",
       "version": "0.14.0",
       "category": "release",
       "type": "plugin",
@@ -49,5 +58,5 @@
       "hash": "sha256:44090d4847209cd170a7d869c8153ebf1ab1b5d6b190b07f906790cd42526588"
     }
   ],
-  "downloadCount": 261
+  "downloadCount": 327
 }

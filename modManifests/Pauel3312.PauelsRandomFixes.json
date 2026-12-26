@@ -22,6 +22,15 @@
   "artifacts": [
     {
       "fileName": "PRF.zip",
+      "version": "0.35.4.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/pauel3312/PauelsRandomFixes/releases/download/v0.35.4.0/PRF.zip",
+      "hash": "sha256:1b9fdd69b855dd2191fb82edac4b5b73431e2c167b494b4a74902b13d9f7b52a"
+    },
+    {
+      "fileName": "PRF.zip",
       "version": "0.35.1.0",
       "category": "release",
       "type": "plugin",
@@ -138,6 +147,6 @@
       "hash": "sha256:141f8733266f619096b85699271f673c1afc0404d30912d3c25817f2c9b22756"
     }
   ],
-  "downloadCount": 414,
+  "downloadCount": 423,
   "isAiAssisted": "False"
 }
