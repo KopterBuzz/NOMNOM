@@ -21,6 +21,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NOCustomMaps-1.5.1.zip",
+      "version": "1.5.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/BatongMaster/NOCustomMaps/releases/download/v1.5.1/NOCustomMaps-1.5.1.zip",
+      "hash": "sha256:f91f4c85c05b3a82e984881e73a12c49c19a8ce9f838c4fba3054e12e3713877"
+    },
+    {
       "fileName": "NOCustomMaps-1.4.2.zip",
       "version": "1.4.2",
       "category": "release",
@@ -66,6 +75,6 @@
       "hash": "sha256:dcad92ae51da5b46f38e709c81d07a8f448b2f08243a78b3814a28e137238af7"
     }
   ],
-  "downloadCount": 21185,
+  "downloadCount": 21208,
   "isAiAssisted": "False"
 }

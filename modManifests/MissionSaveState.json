@@ -23,6 +23,15 @@
   "artifacts": [
     {
       "fileName": "MissionSaveState.dll",
+      "version": "0.9.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/deworadityapanji-ai/MissionSaveState/releases/download/v0.9.0/MissionSaveState.dll",
+      "hash": "sha256:b100d3377444be688c6840a249e069b5097143dcd467d9db781d0bc28a025b7a"
+    },
+    {
+      "fileName": "MissionSaveState.dll",
       "version": "0.8.0",
       "category": "release",
       "type": "plugin",
@@ -42,5 +51,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 282
+  "downloadCount": 289
 }

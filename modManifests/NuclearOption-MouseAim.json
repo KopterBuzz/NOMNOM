@@ -22,6 +22,21 @@
   "artifacts": [
     {
       "fileName": "NuclearOption-MouseAim.dll",
+      "version": "1.4.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/cosistra/wt-mouse-aim/releases/download/v1.4.2/NuclearOption-MouseAim.dll",
+      "hash": "sha256:4fe246446da5eea17934278aa8e4b3f70aa37c8a33921e88316e6e929343a3a2",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NuclearOption-MouseAim.dll",
       "version": "1.4.0",
       "category": "release",
       "type": "plugin",
@@ -381,6 +396,6 @@
       ]
     }
   ],
-  "downloadCount": 10220,
+  "downloadCount": 10330,
   "isAiAssisted": "True"
 }
