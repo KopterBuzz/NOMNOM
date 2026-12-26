@@ -24,16 +24,16 @@
   "githubRepoName": "OVERWATCH",
   "autoUpdateArtifacts": "False",
   "releaseTagPrefix": "overwatch-v",
-  "releaseAssetName": "OVERWATCH-1.10-NOMM.zip",
+  "releaseAssetName": "OVERWATCH-1.12-NOMM.zip",
   "artifacts": [
     {
-      "fileName": "OVERWATCH-1.10-NOMM.zip",
-      "version": "1.1.0",
+      "fileName": "OVERWATCH-1.12-NOMM.zip",
+      "version": "1.12.0",
       "category": "Release",
       "type": "plugin",
-      "gameVersion": "0.34.2",
-      "downloadUrl": "https://github.com/tommad/OVERWATCH/releases/download/overwatch-v1.1.0/OVERWATCH-1.10-NOMM.zip",
-      "hash": "sha256:5d0161a3b23b85bbb80b2f273bf604e691e3dfdc52e8e641c2e22a1d8d81b94b"
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/tommad/OVERWATCH/releases/download/overwatch-v1.12.0/OVERWATCH-1.12-NOMM.zip",
+      "hash": "sha256:1ac602a1eb61f7cee50f8765882b86dbf5a34e001e555e8123e566089fe155e8"
     }
   ]
 }
