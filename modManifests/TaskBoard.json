@@ -1,0 +1,40 @@
+{
+  "id": "TaskBoard",
+  "displayName": "Task Board",
+  "description": "Adds a TASK screen to the full-screen map: what each friendly aircraft is doing, its stage and time to go, with lines on the map and minimap to where it is heading. Set your own task, join or escort a teammate, and share tasks with teammates who have the mod. Only shows your own side.",
+  "tags": [
+    "QoL",
+    "UI",
+    "Map",
+    "Multiplayer"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Peregrine7/NO-TaskBoard/v0.1.0/docs/images/icon.png",
+  "imageHash": "sha256:b8f6399388934de7577ec65a8528f6cc14992c7462f26c7a7ba9ea1a6073b751",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Peregrine7/NO-TaskBoard"
+    }
+  ],
+  "authors": [
+    "Peregrine7"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Peregrine7",
+  "githubRepoName": "NO-TaskBoard",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "v",
+  "releaseAssetName": "TaskBoard.zip",
+  "artifacts": [
+    {
+      "fileName": "TaskBoard.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Peregrine7/NO-TaskBoard/releases/download/v0.1.0/TaskBoard.zip",
+      "hash": "sha256:3e00c8d94337cdc745fadfec237f73b02bb8186add961b7b700dcdb2e2a521a9"
+    }
+  ]
+}
