@@ -1,0 +1,43 @@
+{
+  "id": "com.rvaleworks.al62.goliath",
+  "displayName": "AL-62 Goliath",
+  "description": "A tandem gunship with a 35 mm chin gun, ten wing pylons, nose radar, optional mast radar, eight liveries and a 40-tonne hold. No stock assets are included. The plugin builds shared parts at runtime from your installed game. Multiplayer is untested.",
+  "authors": [
+    "RValeWorks"
+  ],
+  "tags": [
+    "Aircraft",
+    "Helicopter",
+    "Cargo",
+    "Single-player"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/su30smr771n011m/AL-62-Goliath/releases/latest"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/su30smr771n011m/AL-62-Goliath"
+    },
+    {
+      "name": "credits",
+      "url": "https://github.com/su30smr771n011m/AL-62-Goliath/blob/v1.0.0/README.md#attribution"
+    }
+  ],
+  "githubOwner": "su30smr771n011m",
+  "githubRepoName": "AL-62-Goliath",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "AL-62-Goliath-1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/su30smr771n011m/AL-62-Goliath/releases/download/v1.0.0/AL-62-Goliath-1.0.0.zip",
+      "hash": "sha256:55c442510fb2ae89180a8088f145eb4f99bc1e3846b31cf38c47008a6fb2dbfc"
+    }
+  ]
+}
