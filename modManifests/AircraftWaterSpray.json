@@ -1,0 +1,38 @@
+{
+  "id": "AircraftWaterSpray",
+  "displayName": "Aircraft Low-Altitude Jet Water Spray",
+  "description": "Adds a continuous foaming jet-wash surface trail with a rounded V-bow directly beneath low-flying aircraft over water, paired with altitude-responsive 3D exhaust rooster-tail mist and bank-aware wingtip-vortex spray curtains. Works over the ocean and elevated lakes while automatically stopping over land and carrier decks. Client-side only; toggleable in-flight with F11. Created with substantial AI assistance.",
+  "tags": [
+    "Visual",
+    "Effects",
+    "Aircraft",
+    "Flavor",
+    "AI assisted"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/yoururb/NuclearOption-AircraftWaterSpray"
+    }
+  ],
+  "authors": [
+    "yoururb"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "yoururb",
+  "githubRepoName": "NuclearOption-AircraftWaterSpray",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "AircraftWaterSpray-1.3.2.zip",
+      "version": "1.3.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/yoururb/NuclearOption-AircraftWaterSpray/releases/download/v1.3.2/AircraftWaterSpray-1.3.2.zip",
+      "hash": "sha256:558ea98ccf720d4795ef0102df95aa3233e8de159709a3708278073fdac74160",
+      "dependencies": []
+    }
+  ]
+}
