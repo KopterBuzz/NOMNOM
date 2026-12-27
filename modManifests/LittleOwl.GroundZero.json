@@ -1,0 +1,65 @@
+{
+  "id": "LittleOwl.GroundZero",
+  "displayName": "Ground Zero Infantry + Little Owl",
+  "description": "Command infantry, build missions and fly the AH-16N Little Owl in single-player. Deploy by helicopter, parachute or landing craft, order AI airlifts and recover survivors. Includes Little Owl. Disable standalone Little Owl before installing.",
+  "tags": [
+    "mod",
+    "infantry",
+    "aircraft",
+    "helicopter",
+    "transport",
+    "mission-editor",
+    "blueprinter",
+    "single-player"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero"
+    },
+    {
+      "name": "Player guide",
+      "url": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/blob/main/Guide.md"
+    },
+    {
+      "name": "Patch notes",
+      "url": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/blob/main/Changes.md"
+    },
+    {
+      "name": "Issues",
+      "url": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/issues"
+    }
+  ],
+  "authors": [
+    "Talon-One-Fighter-Squadron"
+  ],
+  "githubOwner": "Talon-One-Fighter-Squadron",
+  "githubRepoName": "Little-Owl-Ground-Zero",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "imageUrl": "https://raw.githubusercontent.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/c36e3ea1889cf49d656e221744147faf00f53d71/Model/Maps/Status/Airframe.png",
+  "imageHash": "sha256:94aed74b1b06bbd4c17db8f10af4e5b2a74609398930de5c49c117db81babbf8",
+  "artifacts": [
+    {
+      "fileName": "Little-Owl-Ground-Zero-v1.1.0.5.zip",
+      "version": "1.1.0.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/releases/download/v1.1.0.5/Little-Owl-Ground-Zero-v1.1.0.5.zip",
+      "hash": "sha256:15f27a7ff7bd6c5a948a1ac907d9c9f05de0b922e44eb0cf4958daa8434f9999",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "LittleOwl",
+          "version": "1.0.8.53"
+        }
+      ]
+    }
+  ]
+}
