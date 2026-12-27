@@ -34,6 +34,15 @@
   "artifacts": [
     {
       "fileName": "AMMDD.zip",
+      "version": "0.6.12",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Leopodeo/AMMDD/releases/download/ammdd-v0.6.12/AMMDD.zip",
+      "hash": "sha256:b988ef8869e09d90ced83580200135c9564d2aade1de21e13add17162184261d"
+    },
+    {
+      "fileName": "AMMDD.zip",
       "version": "0.6.11",
       "category": "preRelease",
       "type": "plugin",
@@ -42,5 +51,5 @@
       "hash": "sha256:b9d2ecae0ae86eb29d18f421f58939ecb520a77ec551e1ae5e43932542fa77a4"
     }
   ],
-  "downloadCount": 129
+  "downloadCount": 133
 }

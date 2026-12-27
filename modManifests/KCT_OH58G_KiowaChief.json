@@ -24,6 +24,25 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "KCT_OH58G_KiowaChief-1.0.2.dll",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/KcTries/OH-58G-Kiowa-Chief/releases/download/v1.0.2/KCT_OH58G_KiowaChief-1.0.2.dll",
+      "hash": "sha256:f507e845a1dc2742053b5e96c42a4acd5398d2cf2e8da2bd19e51ecbdbe186a2",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "KCT_OH58G_KiowaChief-1.0.1.dll",
       "version": "1.0.1",
       "category": "release",
@@ -43,5 +62,5 @@
       ]
     }
   ],
-  "downloadCount": 942
+  "downloadCount": 1042
 }

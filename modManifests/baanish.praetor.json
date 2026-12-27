@@ -23,6 +23,25 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "Praetor-v0.1.2-nomm.zip",
+      "version": "0.1.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/SB-150-Praetor/releases/download/v0.1.2/Praetor-v0.1.2-nomm.zip",
+      "hash": "sha256:ea4ac2f9c53a4a6ac540fd05403e3b879457b0be9d6bfea17e22d74b04c8e5e1",
+      "dependencies": [
+        {
+          "id": "baanish.centurion",
+          "version": "0.5.4"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "Praetor-v0.1.1-nomm.zip",
       "version": "0.1.1",
       "category": "preRelease",
@@ -61,5 +80,5 @@
       ]
     }
   ],
-  "downloadCount": 853
+  "downloadCount": 944
 }
