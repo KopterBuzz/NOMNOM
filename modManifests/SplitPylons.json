@@ -1,0 +1,37 @@
+{
+  "id": "SplitPylons",
+  "displayName": "Split Pylons",
+  "description": "Lets you arm the left and right side of an aircraft separately. Each pair of pylons gets a \"Mirrored\" checkbox: leave it ticked for the same on both sides, or untick it to choose each side. Bays that can't be used together get a selector instead, and weapon names show how many you end up with in total. Weapon lists are widened so long names aren't cut off. With More Loadouts, the VT-7 Vagrant's centre pylon and the two beside it can be used together. In multiplayer, everyone needs this mod: a server running it turns away players without it.",
+  "tags": [
+    "QoL",
+    "Weapon"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Echocean20/SplitPylons"
+    }
+  ],
+  "authors": [
+    "Echocean20"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Echocean20/SplitPylons/main/images/thumbnail.jpg",
+  "imageHash": "4c205c23c127fdc874a87666917e8bfe983b852a3ee5c02079687992a87645e1",
+  "isClientOrServer": "Both",
+  "githubOwner": "Echocean20",
+  "githubRepoName": "SplitPylons",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "SplitPylons.dll",
+  "artifacts": [
+    {
+      "fileName": "SplitPylons.dll",
+      "version": "1.9.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Echocean20/SplitPylons/releases/download/v1.9.0/SplitPylons.dll",
+      "hash": "sha256:79dd0306c35eb19a8c7a768ee065529b9363f47cf725de6c06c2668c7fef26bc"
+    }
+  ]
+}
