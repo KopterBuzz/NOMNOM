@@ -1,0 +1,36 @@
+{
+  "id": "LegalAILoadouts",
+  "displayName": "Legal AI Loadouts",
+  "description": "Stops computer-controlled aircraft from carrying weapons on pylons or bays that can't be used together, which the game only checks for players. Where an aircraft would break the rule, one of the allowed combinations is kept and the rest stays empty. In multiplayer only the host needs it.",
+  "tags": [
+    "Gameplay"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Echocean20/LegalAILoadouts"
+    }
+  ],
+  "authors": [
+    "Echocean20"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Echocean20/LegalAILoadouts/main/images/thumbnail.jpg",
+  "imageHash": "9e24af40f552cd6aec8fb9c13bb8aba9cac9821589aa6787bf61f2588531ff79",
+  "isClientOrServer": "Server",
+  "githubOwner": "Echocean20",
+  "githubRepoName": "LegalAILoadouts",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "LegalAILoadouts.dll",
+  "artifacts": [
+    {
+      "fileName": "LegalAILoadouts.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Echocean20/LegalAILoadouts/releases/download/v1.0.0/LegalAILoadouts.dll",
+      "hash": "sha256:e76205c16a5a5b58d6d8efdf668cc135783f6de2b00b38e0b6728e09ecc29a89"
+    }
+  ]
+}
