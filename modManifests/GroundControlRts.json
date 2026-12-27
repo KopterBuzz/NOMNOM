@@ -24,6 +24,21 @@
   "artifacts": [
     {
       "fileName": "GroundControlRts.zip",
+      "version": "1.0.0.8",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.8/GroundControlRts.zip",
+      "hash": "sha256:632f204d7ca9a34336ec06f8d183b7cb12980642ef04e9441e127cb124d33d88",
+      "incompatibilities": [
+        {
+          "id": "NuclearOptionCommander",
+          "version": "0.1.2.0"
+        }
+      ]
+    },
+    {
+      "fileName": "GroundControlRts.zip",
       "version": "1.0.0.7",
       "category": "release",
       "type": "plugin",
@@ -128,6 +143,6 @@
       ]
     }
   ],
-  "downloadCount": 12148,
+  "downloadCount": 12310,
   "isAiAssisted": "False"
 }

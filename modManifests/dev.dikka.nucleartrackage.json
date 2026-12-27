@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearTrackAge.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearTrackAge-v0.2.0/NuclearTrackAge.zip",
+      "hash": "sha256:aed9ad5372d7458339a66a2bfcf43554b8bc892aa31d638912867ae5a32cb26a"
+    },
+    {
+      "fileName": "NuclearTrackAge.zip",
       "version": "0.1.8",
       "category": "release",
       "type": "plugin",
@@ -93,5 +102,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 1672
+  "downloadCount": 1674
 }

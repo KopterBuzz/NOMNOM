@@ -24,6 +24,25 @@
   "isAiAssisted": "False",
   "artifacts": [
     {
+      "fileName": "General.s.GroundEx1_1.1.17.nobp",
+      "version": "1.1.17",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/GeneralSkyrat/Gen-s-GroundEx-Vol.-1/releases/download/v1.1.17/General.s.GroundEx1_1.1.17.nobp",
+      "hash": "sha256:19ca9713878d1fc433925a41e7b8038a22938590ae061fcaf0d605b573f39c1b",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.1.1"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "General's GroundEx1_1.0.1.nobp",
       "version": "1.0.1",
       "category": "release",
@@ -43,5 +62,5 @@
       ]
     }
   ],
-  "downloadCount": 1102
+  "downloadCount": 1107
 }

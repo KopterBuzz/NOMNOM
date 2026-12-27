@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearMinimap.zip",
+      "version": "0.7.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMinimap-v0.7.1/NuclearMinimap.zip",
+      "hash": "sha256:d70226ba0ebaa20894f8fc870dd3b5293fa2dad2a93f7df591116fe52811006e"
+    },
+    {
+      "fileName": "NuclearMinimap.zip",
       "version": "0.7.0",
       "category": "release",
       "type": "plugin",
@@ -103,5 +112,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 858
+  "downloadCount": 859
 }

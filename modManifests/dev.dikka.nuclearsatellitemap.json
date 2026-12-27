@@ -30,6 +30,15 @@
   "artifacts": [
     {
       "fileName": "NuclearSatelliteMap.zip",
+      "version": "0.3.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearSatelliteMap-v0.3.1/NuclearSatelliteMap.zip",
+      "hash": "sha256:d4bc5ade1066cbb9836f8f64cd11b43b94a3077a2e756ae5378033b7875aba91"
+    },
+    {
+      "fileName": "NuclearSatelliteMap.zip",
       "version": "0.3.0",
       "category": "release",
       "type": "plugin",
@@ -57,5 +66,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 1232
+  "downloadCount": 1236
 }
