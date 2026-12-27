@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx_F16M_KingViper_1.2.9.dll",
+      "version": "1.2.9",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-F-16M/releases/download/1.2.9/Aryx_F16M_KingViper_1.2.9.dll",
+      "hash": "sha256:faebf065b8018adc5847323e4bbc66fd1f6ca0926e1fbc8afcc3cdef876dacbf",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.17"
+      }
+    },
+    {
       "fileName": "Aryx_F16M_KingViper_1.2.8.dll",
       "version": "1.2.8",
       "category": "release",
@@ -416,6 +429,6 @@
       }
     }
   ],
-  "downloadCount": 150591,
+  "downloadCount": 150877,
   "isAiAssisted": "False"
 }

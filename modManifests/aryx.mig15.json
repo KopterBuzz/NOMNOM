@@ -26,6 +26,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Aryx.s.MiG-15_1.1.5.nobp",
+      "version": "1.15",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Aryx3D/Aryx-MiG-15/releases/download/1.15/Aryx.s.MiG-15_1.1.5.nobp",
+      "hash": "sha256:87af5a5d4e5b9efe3c13ccc8f6fcf073e111b64e8472c8e19e6d4a05e481bc3a",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "1.8.17"
+      }
+    },
+    {
       "fileName": "Aryx.s.MiG-15_1.1.4.nobp",
       "version": "1.14",
       "category": "release",
@@ -130,6 +143,6 @@
       }
     }
   ],
-  "downloadCount": 62008,
+  "downloadCount": 62093,
   "isAiAssisted": "False"
 }
