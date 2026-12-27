@@ -8,6 +8,8 @@
     "helicopter",
     "blueprinter"
   ],
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/project-66-mk4/4e885c5202379a419eb9a768c637574df329e352/media/icon.jpg",
+  "imageHash": "546a1f9b6f9b86a86f95347fcb47249b2f2f9d55bbd58731161044368c1ea080",
   "urls": [
     {
       "name": "info",
@@ -26,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "Project_66_mk4.zip",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "category": "preRelease",
       "type": "addon",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.1.0/Project_66_mk4.zip",
-      "hash": "sha256:83134ddd00e4662e35220f1681dd27775755f43397b5e934a9e16736fa8af32a",
+      "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.2.1/Project_66_mk4.zip",
+      "hash": "sha256:faa9a31d5d1c0bdf8a3c45622e3e429b9e88f54034692e18159f4f80d8685d06",
       "extends": {
         "id": "com.nikkorap.blueprinter",
         "version": "2.2.2"
