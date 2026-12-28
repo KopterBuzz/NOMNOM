@@ -22,7 +22,7 @@
     },
     {
       "name": "credits",
-      "url": "https://github.com/su30smr771n011m/AL-62-Goliath/blob/v1.0.0/README.md#attribution"
+      "url": "https://github.com/su30smr771n011m/AL-62-Goliath/blob/v1.0.1/README.md#attribution"
     }
   ],
   "githubOwner": "su30smr771n011m",
@@ -31,13 +31,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "AL-62-Goliath-1.0.0.zip",
-      "version": "1.0.0",
+      "fileName": "AL-62-Goliath-1.0.1.zip",
+      "version": "1.0.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/su30smr771n011m/AL-62-Goliath/releases/download/v1.0.0/AL-62-Goliath-1.0.0.zip",
-      "hash": "sha256:55c442510fb2ae89180a8088f145eb4f99bc1e3846b31cf38c47008a6fb2dbfc"
+      "downloadUrl": "https://github.com/su30smr771n011m/AL-62-Goliath/releases/download/v1.0.1/AL-62-Goliath-1.0.1.zip",
+      "hash": "sha256:2e7763586468b19111232be6368a9f252cf1af169c7c8c48818d29282124ac37"
     }
   ]
 }
