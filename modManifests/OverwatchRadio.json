@@ -1,0 +1,39 @@
+{
+  "id": "OverwatchRadio",
+  "displayName": "Overwatch | Dynamic Radio Network",
+  "description": "Recorded radio, Overwatch support tasks, tower and approach, and player voice. The entire radio bank and CPU recognition are included. NVIDIA recognition is optional.",
+  "tags": [
+    "Audio",
+    "Radio",
+    "QoL",
+    "Multiplayer"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/tommad/OVERWATCH"
+    }
+  ],
+  "authors": [
+    "tommad",
+    "lnenad (original RadioChatter)"
+  ],
+  "isClientOrServer": "Client",
+  "isAiAssisted": "True",
+  "githubOwner": "tommad",
+  "githubRepoName": "OVERWATCH",
+  "autoUpdateArtifacts": "False",
+  "releaseTagPrefix": "overwatch-v",
+  "releaseAssetName": "OVERWATCH-1.12-NOMM.zip",
+  "artifacts": [
+    {
+      "fileName": "OVERWATCH-1.12-NOMM.zip",
+      "version": "1.12.0",
+      "category": "Release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/tommad/OVERWATCH/releases/download/overwatch-v1.12.0/OVERWATCH-1.12-NOMM.zip",
+      "hash": "sha256:1ac602a1eb61f7cee50f8765882b86dbf5a34e001e555e8123e566089fe155e8"
+    }
+  ]
+}
