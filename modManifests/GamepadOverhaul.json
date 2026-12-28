@@ -1,0 +1,37 @@
+{
+  "id": "GamepadOverhaul",
+  "displayName": "Gamepad Overhaul - Full Controller Support",
+  "description": "Makes Nuclear Option playable on a gamepad without reaching for the mouse: a crosshair on the big map, a wheel for target filters, picking targets by looking at them, orders to units, choosing and arming an aircraft, and every menu, with the game's own button pictures. Buttons are set in the game's controls screen. Made for an Xbox pad. Client-side.",
+  "tags": [
+    "mod",
+    "QoL",
+    "UI",
+    "Controls"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/RAGessler/GamepadOverhaul"
+    }
+  ],
+  "authors": [
+    "RAGessler"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "RAGessler",
+  "githubRepoName": "GamepadOverhaul",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "GamepadOverhaul.dll",
+  "artifacts": [
+    {
+      "fileName": "GamepadOverhaul.dll",
+      "version": "0.10.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/GamepadOverhaul/releases/download/v0.10.0/GamepadOverhaul.dll",
+      "hash": "sha256:8658ab66e1ac55d759a6de6a0fd47d68f1b8c56e9ad275667f75f22fd7440a7a"
+    }
+  ]
+}
