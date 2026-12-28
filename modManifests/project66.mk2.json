@@ -1,0 +1,45 @@
+{
+  "id": "project66.mk2",
+  "displayName": "KY-66 mk.2 Threadwaist",
+  "description": "Single-seat attack helicopter with her own flight model and cockpit, a 57 or 76 mm gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/project-66-mk2/50cce858f289b37e20e1b41368318da6f3e02f66/media/icon.jpg",
+  "imageHash": "5f749f642e2c3fec5fd97daa812e69790a150fbe00b4fc08abb5926daa145983",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/napalmigel/project-66-mk2"
+    }
+  ],
+  "authors": [
+    "Napalmigel"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "napalmigel",
+  "githubRepoName": "project-66-mk2",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "Project_66_mk2.zip",
+  "artifacts": [
+    {
+      "fileName": "Project_66_mk2.zip",
+      "version": "0.4.0",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/project-66-mk2/releases/download/v0.4.0/Project_66_mk2.zip",
+      "hash": "sha256:6a1513d83e87c33b2c70f789e252e228549cd4646833c2d4d59c75e948d866f8",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ]
+}
