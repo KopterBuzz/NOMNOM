@@ -1,0 +1,44 @@
+{
+  "id": "Armory",
+  "displayName": "Ascendant's Armory",
+  "description": "The shared weapons library for all of Ascendant's aircraft: missiles, bombs, rockets, gun pods, cargo pallets and vehicles, with their mounts. Every one of Ascendant's aircraft needs it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Armory"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Armory-v",
+  "releaseAssetName": "Armory.zip",
+  "artifacts": [
+    {
+      "fileName": "Armory.zip",
+      "version": "2.7.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Armory-v2.7.0/Armory.zip",
+      "hash": "sha256:e8bb56f82375f717bb3fb933722c913cc6503748a1869c8c226c0b92d2e063d2",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
