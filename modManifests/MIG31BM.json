@@ -1,0 +1,49 @@
+{
+  "id": "MIG31BM",
+  "displayName": "Ascendant's MiG-31BM",
+  "description": "Twin-engine, two-seat high-speed interceptor with a heavy radar-guided missile armament. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MIG31BM"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MIG31BM-v",
+  "releaseAssetName": "MIG31BM.zip",
+  "artifacts": [
+    {
+      "fileName": "MIG31BM.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG31BM-v0.2.1/MIG31BM.zip",
+      "hash": "sha256:c398dbd2430de845bccd95ca99b7a916bd13c788675857a839d2fe4aa5d5f765",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

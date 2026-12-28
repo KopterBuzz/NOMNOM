@@ -1,0 +1,49 @@
+{
+  "id": "F15EX",
+  "displayName": "Ascendant's F-15EX Eagle II",
+  "description": "Twin-engine, two-seat heavy fighter with a modernised cockpit and a large external weapon load. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/F15EX"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "F15EX-v",
+  "releaseAssetName": "F15EX.zip",
+  "artifacts": [
+    {
+      "fileName": "F15EX.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F15EX-v0.1.0/F15EX.zip",
+      "hash": "sha256:a9d213e819b55d87538ad098371d153e1cf141af4e0c4151f99a76d6dbf45cfb",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

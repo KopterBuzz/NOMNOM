@@ -1,0 +1,49 @@
+{
+  "id": "Z19",
+  "displayName": "Ascendant's Z-19 Black Whirlwind",
+  "description": "Light tandem two-seat reconnaissance and attack helicopter with four weapon pylons and no gun. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z19"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z19-v",
+  "releaseAssetName": "Z19.zip",
+  "artifacts": [
+    {
+      "fileName": "Z19.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z19-v0.1.0/Z19.zip",
+      "hash": "sha256:a42f8a7b3bc4ac9c099efeea65381a7d48bae47fd2ca2158e4f8d6c4775da5b9",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

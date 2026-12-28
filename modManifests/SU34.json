@@ -1,0 +1,50 @@
+{
+  "id": "SU34",
+  "displayName": "Ascendant's Su-34",
+  "description": "Two-seat Flanker-family strike fighter with a side-by-side armoured cockpit, a laser/TV sight and an ECM suite. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/SU34"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "SU34-v",
+  "releaseAssetName": "SU34.zip",
+  "artifacts": [
+    {
+      "fileName": "SU34.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU34-v0.2.1/SU34.zip",
+      "hash": "sha256:e91e09c3796e57840b8f53dc4535d80694c18cf1731196a4342b420fe2e9fd47",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

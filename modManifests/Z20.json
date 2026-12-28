@@ -1,0 +1,45 @@
+{
+  "id": "Z20",
+  "displayName": "Ascendant's Z-20T",
+  "description": "Medium assault helicopter with twin engines, a five-blade main rotor and two weapon pylons on each side. Seats a rifle squad and takes a sling load. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "transport"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z20"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z20-v",
+  "releaseAssetName": "Z20.zip",
+  "artifacts": [
+    {
+      "fileName": "Z20.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z20-v0.1.0/Z20.zip",
+      "hash": "sha256:1dba24ca3afb7251d3be6992797cbe33cfaab968e3978f41078b5e342179e991",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

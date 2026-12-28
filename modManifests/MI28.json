@@ -1,0 +1,44 @@
+{
+  "id": "MI28",
+  "displayName": "Ascendant's Mi-28N Havoc",
+  "description": "Tandem two-seat attack helicopter with a five-blade main rotor, a cross-shaped tail rotor and twin engines. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MI28"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MI28-v",
+  "releaseAssetName": "MI28.zip",
+  "artifacts": [
+    {
+      "fileName": "MI28.zip",
+      "version": "0.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI28-v0.3.0/MI28.zip",
+      "hash": "sha256:5c4c43d67806f02ad28c8e39e8b6b9dc26808658edb190da674e8b58fca6313e",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

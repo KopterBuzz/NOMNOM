@@ -1,0 +1,49 @@
+{
+  "id": "J15",
+  "displayName": "Ascendant's J-15 Flying Shark",
+  "description": "Carrier-capable multirole fighter with twin engines, all-moving foreplanes, an automatic arresting hook and a single-seat glass cockpit. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/J15"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "J15-v",
+  "releaseAssetName": "J15.zip",
+  "artifacts": [
+    {
+      "fileName": "J15.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J15-v0.2.1/J15.zip",
+      "hash": "sha256:888bdf39317f50cfd3a8830e40042d050d68df86973360a271bb7d3927c7fee3",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "MIG35",
+  "displayName": "Ascendant's MiG-35 Fulcrum-F",
+  "description": "Single-seat multirole fighter with twin engines, a glass cockpit and nine external stations. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MIG35"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MIG35-v",
+  "releaseAssetName": "MIG35.zip",
+  "artifacts": [
+    {
+      "fileName": "MIG35.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG35-v0.2.0/MIG35.zip",
+      "hash": "sha256:e805a5f6d315f18becb28bf888132b6c005fadd17042e28dbf9a1147cba2929e",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

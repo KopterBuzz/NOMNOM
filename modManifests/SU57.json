@@ -1,0 +1,49 @@
+{
+  "id": "SU57",
+  "displayName": "Ascendant's Su-57",
+  "description": "Single-seat twin-engine fifth-generation multirole fighter with internal weapon bays, all-moving fins and three-axis thrust vectoring. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/SU57"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "SU57-v",
+  "releaseAssetName": "SU57.zip",
+  "artifacts": [
+    {
+      "fileName": "SU57.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU57-v0.2.0/SU57.zip",
+      "hash": "sha256:74cef18912c7676ec669d65ef4bb653f3a122c5c60c835202b76fb213ab24ea4",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

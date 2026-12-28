@@ -1,0 +1,49 @@
+{
+  "id": "SU35",
+  "displayName": "Ascendant's Su-35S",
+  "description": "Single-seat multirole fighter with twin thrust-vectoring engines, twelve external stations and a 30 mm internal cannon. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/SU35"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "SU35-v",
+  "releaseAssetName": "SU35.zip",
+  "artifacts": [
+    {
+      "fileName": "SU35.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU35-v0.2.1/SU35.zip",
+      "hash": "sha256:53db51527fc78ac3acef9ded683b86553ee8c9c7fe0a03a59cb7c2085608f3b9",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

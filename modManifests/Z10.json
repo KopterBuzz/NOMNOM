@@ -1,0 +1,49 @@
+{
+  "id": "Z10",
+  "displayName": "Ascendant's Z-10 Thunderbolt",
+  "description": "Tandem two-seat attack helicopter with the pilot in the rear seat and a five-blade main rotor. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z10"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z10-v",
+  "releaseAssetName": "Z10.zip",
+  "artifacts": [
+    {
+      "fileName": "Z10.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z10-v0.1.0/Z10.zip",
+      "hash": "sha256:937ba6c54a07bf00cc31b0a0ac23618aaea20688ca5360545c3745523dc00ff4",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

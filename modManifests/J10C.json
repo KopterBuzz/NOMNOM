@@ -1,0 +1,49 @@
+{
+  "id": "J10C",
+  "displayName": "Ascendant's J-10C",
+  "description": "Single-seat canard-delta fighter with a ventral intake and one engine with reheat. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/J10C"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "J10C-v",
+  "releaseAssetName": "J10C.zip",
+  "artifacts": [
+    {
+      "fileName": "J10C.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J10C-v0.2.0/J10C.zip",
+      "hash": "sha256:678a7200c8211c1f128317b0b7381d912cd467ca2d7ffb527a77652d90c4cb03",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

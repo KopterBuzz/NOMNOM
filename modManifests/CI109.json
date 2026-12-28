@@ -1,0 +1,49 @@
+{
+  "id": "CI109",
+  "displayName": "Ascendant's CI-109",
+  "description": "Single-seat propeller-driven Boscali scout and light fighter. Two cowl machine guns, a hub-mounted motor cannon and two light wing stations for a rocket pod, bomb or gun pod. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/CI109"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "CI109-v",
+  "releaseAssetName": "CI109.zip",
+  "artifacts": [
+    {
+      "fileName": "CI109.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/CI109-v0.2.0/CI109.zip",
+      "hash": "sha256:34ec3fb033185c921f95553c8fccc619c9e02f7d1be4abbb1911d1dd5a695fb8",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

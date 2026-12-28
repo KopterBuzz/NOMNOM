@@ -1,0 +1,49 @@
+{
+  "id": "J20",
+  "displayName": "Ascendant's J-20",
+  "description": "Single-seat twin-engine canard-delta fighter with all-moving foreplanes, internal weapon bays and canted fins. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/J20"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "J20-v",
+  "releaseAssetName": "J20.zip",
+  "artifacts": [
+    {
+      "fileName": "J20.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J20-v0.2.0/J20.zip",
+      "hash": "sha256:9ff0560c0621edb0cd3bc05a09d3906c482f474ea4b962adafc0b4f53af6e7f1",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

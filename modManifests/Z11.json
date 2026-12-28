@@ -1,0 +1,44 @@
+{
+  "id": "Z11",
+  "displayName": "Ascendant's Z-11WB",
+  "description": "Light attack and scout helicopter with one engine, a three-blade main rotor, skids and two weapon pylons on each side. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z11"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z11-v",
+  "releaseAssetName": "Z11.zip",
+  "artifacts": [
+    {
+      "fileName": "Z11.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z11-v0.1.0/Z11.zip",
+      "hash": "sha256:589c4174c5199f82b47fb39dd3ba509b7e41d68657d5eb18979bfa13344da09a",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

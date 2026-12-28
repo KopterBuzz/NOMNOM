@@ -1,0 +1,49 @@
+{
+  "id": "Z21",
+  "displayName": "Ascendant's Z-21",
+  "description": "Heavy two-seat attack helicopter with a mast radar, a chin cannon, four wing pylons and two wing-end rails. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z21"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z21-v",
+  "releaseAssetName": "Z21.zip",
+  "artifacts": [
+    {
+      "fileName": "Z21.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z21-v0.1.0/Z21.zip",
+      "hash": "sha256:9e5d9fc506b6242112c93bff2e68bca28cb8a81761e6bf3b1229529c0e732b8b",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

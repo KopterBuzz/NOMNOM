@@ -1,0 +1,44 @@
+{
+  "id": "Z9",
+  "displayName": "Ascendant's Z-9WA",
+  "description": "Light army attack and utility helicopter with a fan-in-fin tail rotor, a stabilised sight and one weapon pylon on each side. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Z9"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Z9-v",
+  "releaseAssetName": "Z9.zip",
+  "artifacts": [
+    {
+      "fileName": "Z9.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z9-v0.1.0/Z9.zip",
+      "hash": "sha256:5c85d0dea99f40b30ce0b2c7cfa81e55fe6fecbe09f88c34f9fd44df6115d205",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

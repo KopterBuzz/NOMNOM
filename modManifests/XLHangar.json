@@ -1,0 +1,43 @@
+{
+  "id": "XLHangar",
+  "displayName": "Ascendant's XL Hangar",
+  "description": "An extra-large hangar with a 120 x 32 m door for the heaviest aircraft. It is placed by itself at airbases with a long runway, and it is in the mission editor. Tested in single player only.",
+  "tags": [
+    "mod",
+    "building"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/XLHangar"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "XLHangar-v",
+  "releaseAssetName": "XLHangar.zip",
+  "artifacts": [
+    {
+      "fileName": "XLHangar.zip",
+      "version": "2.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/XLHangar-v2.0.1/XLHangar.zip",
+      "hash": "sha256:a1be44be7c84675ef8585b9edfda3e6feeded31c236e25d7693c9b73b37e50f7",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "SU47",
+  "displayName": "Ascendant's Su-47 Berkut",
+  "description": "Single-seat experimental fighter with forward-swept wings, moving foreplanes and twin engines with reheat. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/SU47"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "SU47-v",
+  "releaseAssetName": "SU47.zip",
+  "artifacts": [
+    {
+      "fileName": "SU47.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU47-v0.2.0/SU47.zip",
+      "hash": "sha256:fe4d08dd096bfaedd666d7362a8f990c9feca8be5b455ef739a5bd4f10a76a25",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

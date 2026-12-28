@@ -1,0 +1,49 @@
+{
+  "id": "AH64E",
+  "displayName": "Ascendant's AH-64E Apache Guardian",
+  "description": "Tandem two-seat attack helicopter with the pilot in the rear seat, a four-blade main rotor and six wing stations. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/AH64E"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "AH64E-v",
+  "releaseAssetName": "AH64E.zip",
+  "artifacts": [
+    {
+      "fileName": "AH64E.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/AH64E-v0.1.0/AH64E.zip",
+      "hash": "sha256:af181817e2c3ee0807d020a4770a6f99235700080b7913d56ba826809e10e702",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

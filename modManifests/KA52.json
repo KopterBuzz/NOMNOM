@@ -1,0 +1,44 @@
+{
+  "id": "KA52",
+  "displayName": "Ascendant's Ka-52 Alligator",
+  "description": "Side-by-side coaxial attack helicopter with a 30 mm autocannon and six underwing stations for guided missiles and rocket pods. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/KA52"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "KA52-v",
+  "releaseAssetName": "KA52.zip",
+  "artifacts": [
+    {
+      "fileName": "KA52.zip",
+      "version": "0.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/KA52-v0.5.0/KA52.zip",
+      "hash": "sha256:3528d2f152bcaa3531e6e7b84e1617b6bff919b42da21d3430a4356d87fb24c7",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

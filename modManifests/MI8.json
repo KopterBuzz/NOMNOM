@@ -1,0 +1,45 @@
+{
+  "id": "MI8",
+  "displayName": "Ascendant's Mi-8T Hip",
+  "description": "Twin-turbine utility helicopter with a five-blade main rotor, fixed tricycle gear and an optional cargo sling. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "transport"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MI8"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MI8-v",
+  "releaseAssetName": "MI8.zip",
+  "artifacts": [
+    {
+      "fileName": "MI8.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI8-v0.2.0/MI8.zip",
+      "hash": "sha256:c1dabe11bfdfc25819ef410413377df577ce34803aa454ab7699f675bc0fbd41",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

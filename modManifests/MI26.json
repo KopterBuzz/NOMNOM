@@ -1,0 +1,50 @@
+{
+  "id": "MI26",
+  "displayName": "Ascendant's Mi-26T2 Halo",
+  "description": "Heavy-lift helicopter with an eight-blade main rotor, a large hold and a rear ramp for vehicles and cargo. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MI26"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MI26-v",
+  "releaseAssetName": "MI26.zip",
+  "artifacts": [
+    {
+      "fileName": "MI26.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI26-v0.2.1/MI26.zip",
+      "hash": "sha256:f8b6fb535e4fe848befee03b51899066da3714a73a6fb0efb9c7c750a99489a6",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

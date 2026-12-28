@@ -1,0 +1,49 @@
+{
+  "id": "F35A",
+  "displayName": "Ascendant's F-35A Lightning II",
+  "description": "Single-seat stealth multirole fighter. One engine with reheat, two internal weapon bays, a 25 mm cannon in the left shoulder and six wing stations. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/F35A"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "F35A-v",
+  "releaseAssetName": "F35A.zip",
+  "artifacts": [
+    {
+      "fileName": "F35A.zip",
+      "version": "0.2.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F35A-v0.2.2/F35A.zip",
+      "hash": "sha256:f461fb6194140f13bca0437024d46f442ca5301250ebb910d4e905c16c8120e4",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

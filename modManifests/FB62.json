@@ -1,0 +1,45 @@
+{
+  "id": "FB62",
+  "displayName": "Ascendant's FB-62 Caracal",
+  "description": "PALA heavy fighter-bomber with a broad delta wing. Two crew sit side by side. Fighter and long-range fits. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "bomber"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/FB62"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "FB62-v",
+  "releaseAssetName": "FB62.zip",
+  "artifacts": [
+    {
+      "fileName": "FB62.zip",
+      "version": "0.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB62-v0.3.0/FB62.zip",
+      "hash": "sha256:653b30ea890e298b958326709eab0ddeb13e4149dc343a2cb3b4d5ffd779a233",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

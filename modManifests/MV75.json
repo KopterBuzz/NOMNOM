@@ -1,0 +1,50 @@
+{
+  "id": "MV75",
+  "displayName": "Ascendant's MV-75 Cheyenne II",
+  "description": "Tiltrotor assault transport. The rotors tilt from hover to cruise at 280 knots. Fourteen troops or 4.5 tons on the hook, and removable stub wings for missiles and rockets. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "tiltrotor",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MV75"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MV75-v",
+  "releaseAssetName": "MV75.zip",
+  "artifacts": [
+    {
+      "fileName": "MV75.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MV75-v0.1.4/MV75.zip",
+      "hash": "sha256:5463b1c6f3f99e772e90900da010ca769f958941a1bc3a867c2bbb9431cffdc7",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

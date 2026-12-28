@@ -1,0 +1,43 @@
+{
+  "id": "AerialRefuel",
+  "displayName": "Ascendant's Aerial Refuel",
+  "description": "Adds air-to-air refuelling to the game. Used by Ascendant's KC-46A Pegasus tanker. Tested in single player only.",
+  "tags": [
+    "mod",
+    "gameplay"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/AerialRefuel"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "AerialRefuel-v",
+  "releaseAssetName": "AerialRefuel.zip",
+  "artifacts": [
+    {
+      "fileName": "AerialRefuel.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/AerialRefuel-v0.1.0/AerialRefuel.zip",
+      "hash": "sha256:acdc88cf6c8d941ecd8496a6b8aa7595af0a545cbe6dc1d7dd25f3ca3da90c35",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "MH47",
+  "displayName": "Ascendant's MH-47G Chinook",
+  "description": "Heavy special operations transport helicopter with tandem rotors, a rear ramp, door guns and a cargo hook. Pre-release: only short test flights so far.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MH47"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MH47-v",
+  "releaseAssetName": "MH47.zip",
+  "artifacts": [
+    {
+      "fileName": "MH47.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH47-v0.1.0/MH47.zip",
+      "hash": "sha256:5df90780d0eceb0a91477fe71f8a7c073edc060a407b4359bd375c7e3c1f5810",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

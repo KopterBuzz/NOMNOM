@@ -1,0 +1,50 @@
+{
+  "id": "FB48",
+  "displayName": "Ascendant's FB-48 Skua",
+  "description": "Tandem-seat Boscali heavy fighter-bomber for long coastal sorties. Two engines with reheat, four internal positions, four external pairs and shoulder tanks. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/FB48"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "FB48-v",
+  "releaseAssetName": "FB48.zip",
+  "artifacts": [
+    {
+      "fileName": "FB48.zip",
+      "version": "0.4.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB48-v0.4.0/FB48.zip",
+      "hash": "sha256:24ed80d11f04cd4de61d17870ba6b0cc7ca612e3e73f5d336febe4bfd8c3ac20",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

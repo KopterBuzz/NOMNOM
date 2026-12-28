@@ -1,0 +1,47 @@
+{
+  "id": "TridentReach",
+  "displayName": "Ascendant's Trident Reach",
+  "description": "An island map with cities, harbours, three large international airports, outlying airfields and a mountain airbase. A map for NOCustomMaps. The host and every player need the same version. Tested in single player only.",
+  "tags": [
+    "Map",
+    "Terrain"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/TridentReach"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "TridentReach-v",
+  "releaseAssetName": "TridentReach.zip",
+  "artifacts": [
+    {
+      "fileName": "TridentReach.zip",
+      "version": "0.25.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/TridentReach-v0.25.1/TridentReach.zip",
+      "hash": "sha256:064b83f250000a97aafa3835115c8097faff00f89bab107e515aec6a3b9ae358",
+      "extends": {
+        "id": "NOCustomMaps",
+        "version": "1.5.1"
+      },
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

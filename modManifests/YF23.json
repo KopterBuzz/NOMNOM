@@ -1,0 +1,49 @@
+{
+  "id": "YF23",
+  "displayName": "Ascendant's YF-23 Black Widow II",
+  "description": "Single-seat stealth air superiority fighter with a diamond wing and a V-tail. Front bay, main bay, a 20 mm cannon and four removable wing stations. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/YF23"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "YF23-v",
+  "releaseAssetName": "YF23.zip",
+  "artifacts": [
+    {
+      "fileName": "YF23.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/YF23-v0.1.0/YF23.zip",
+      "hash": "sha256:af78b035608b084b9f9b4678641a8df8410150421153272962e13637c35fcb89",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

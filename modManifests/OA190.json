@@ -1,0 +1,49 @@
+{
+  "id": "OA190",
+  "displayName": "Ascendant's OA-190",
+  "description": "Single-seat propeller-driven PALA fighter and fighter-bomber with an armoured radial engine. Cowl machine guns, wing cannon and underwing stores. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/OA190"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "OA190-v",
+  "releaseAssetName": "OA190.zip",
+  "artifacts": [
+    {
+      "fileName": "OA190.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/OA190-v0.2.0/OA190.zip",
+      "hash": "sha256:4edc569ede6fcc9c456fe232e0ccf910561c17a2056d9dc8a96c00dd962c3d97",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}

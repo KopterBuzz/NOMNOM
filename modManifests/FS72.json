@@ -1,0 +1,49 @@
+{
+  "id": "FS72",
+  "displayName": "Ascendant's FS-72 Gyrfalcon",
+  "description": "Single-seat Boscali air superiority fighter with a cranked wing, twin flat outlets and a low panoramic flight deck. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "fighter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/FS72"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "FS72-v",
+  "releaseAssetName": "FS72.zip",
+  "artifacts": [
+    {
+      "fileName": "FS72.zip",
+      "version": "0.4.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FS72-v0.4.0/FS72.zip",
+      "hash": "sha256:33b76a454d241559600dc9d0c3441ce002eee2e3b580ab343e2f1286f0bb7760",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
