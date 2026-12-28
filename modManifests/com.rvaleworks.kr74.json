@@ -1,0 +1,42 @@
+{
+  "id": "com.rvaleworks.kr74",
+  "displayName": "KR-74",
+  "description": "A heavy, twin engine strike fighter developed from the KR-67 Ifrit: two seats, enlarged weapon bays, side bays for heat seekers, stealthy wing pods and a 35 mm cannon. Includes the AAM-30 missile and eight liveries. Multiplayer was only tested with two copies on one PC.",
+  "authors": [
+    "RValeWorks"
+  ],
+  "tags": [
+    "Aircraft",
+    "Weapons",
+    "Single-player"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/su30smr771n011m/KR-74/releases/latest"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/su30smr771n011m/KR-74"
+    },
+    {
+      "name": "credits",
+      "url": "https://github.com/su30smr771n011m/KR-74/releases/tag/v1.0.0#attribution"
+    }
+  ],
+  "githubOwner": "su30smr771n011m",
+  "githubRepoName": "KR-74",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "KR-74-1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/su30smr771n011m/KR-74/releases/download/v1.0.0/KR-74-1.0.0.zip",
+      "hash": "sha256:fde3cf5c9ae7f14b8a16fce3cc8d79cd5b65998f8864069fedaf2bda4dcb24a2"
+    }
+  ]
+}
