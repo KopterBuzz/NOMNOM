@@ -1,0 +1,42 @@
+{
+  "id": "cah621.behemoth",
+  "displayName": "CAH-621 Behemoth",
+  "description": "Armoured cargo attack helicopter of more than 60 tons: rank 5, 220M, crossing rotors, 85 mm and 30 mm nose guns, eight pylons, cargo bay with ramp, floats on water, nine skins. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/cah621-behemoth"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "cah621-behemoth",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "CAH621_Behemoth.zip",
+      "version": "0.1.5",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/cah621-behemoth/releases/download/v0.1.5/CAH621_Behemoth.zip",
+      "hash": "sha256:f511d9b18afaaca6e4696cb450762a8cf5c9a417d92b47c6d9ccef728c342068",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "CAH621_Behemoth.zip"
+}
