@@ -1,0 +1,29 @@
+{
+  "id": "infpdev.autolevel",
+  "displayName": "Auto Level",
+  "description": "An Ace Combat style flight assist that automatically levels your plane or helicopter. Hold 2 to use it briefly, or press Alt+2 to toggle it on or off. Keys can be changed in the game's keybind settings.",
+  "tags": ["QoL", "Aircraft"],
+  "urls": [
+    { "name": "info", "url": "https://github.com/infpdev/NO-AutoLevel" },
+    { "name": "tutorial", "url": "https://www.youtube.com/watch?v=wvwVR6SANao" }
+  ],
+  "authors": ["infpdev"],
+  "githubOwner": "infpdev",
+  "githubRepoName": "NO-AutoLevel",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "isClientOrServer": "Client",
+  "imageUrl": "https://raw.githubusercontent.com/infpdev/NO-AutoLevel/deba7813c6c81c2b5d58683b94be99f33553f87d/AutoLevel.png",
+  "imageHash": "sha256:65e44b2e2ba688bce21d74284ef1fc131d6d35f8f7c15c9bc8ce4b04f607f3d1",
+  "artifacts": [
+    {
+      "fileName": "AutoLevel.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/infpdev/NO-AutoLevel/releases/download/v1.0.0/AutoLevel.dll",
+      "hash": "sha256:2d1d23a93f55cdbc089ce3849903cf10fa516188cf6125fc90d76163d3d157b8"
+    }
+  ]
+}
