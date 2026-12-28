@@ -1,0 +1,37 @@
+{
+  "id": "HangarPresets",
+  "displayName": "Hangar Presets",
+  "description": "Adds a panel to the aircraft selection screen for saving loadouts as named presets, separately for each aircraft. Presets can be loaded, renamed, overwritten and deleted, and dragged into categories and subcategories. Hovering over one shows what's in it and anything that can't be used right now. Also widens the weapon lists so long names aren't cut off. Works with Split Pylons.",
+  "tags": [
+    "QoL",
+    "UI"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Echocean20/HangarPresets"
+    }
+  ],
+  "authors": [
+    "Echocean20"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Echocean20/HangarPresets/main/images/thumbnail.jpg",
+  "imageHash": "420428d999ed1bb97b6dbfa356d32d68d5ed1ca2ed51a849b87daf5a9fd8b4cd",
+  "isClientOrServer": "Client",
+  "githubOwner": "Echocean20",
+  "githubRepoName": "HangarPresets",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "HangarPresets.dll",
+  "artifacts": [
+    {
+      "fileName": "HangarPresets.dll",
+      "version": "1.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Echocean20/HangarPresets/releases/download/v1.2.1/HangarPresets.dll",
+      "hash": "sha256:ea95d976e2cf4b590fedc279286e1aed5d45fc1b29e93ed6d58a5c24b3e7663f"
+    }
+  ]
+}
