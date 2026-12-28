@@ -1,0 +1,37 @@
+{
+  "id": "MoreLoadouts",
+  "displayName": "More Loadouts",
+  "description": "Lets every pylon and weapon bay carry more of the weapons that really fit it. Each combination is checked automatically for size, weight, mounting and clipping, also with flaps, landing gear and doors moving, and new aircraft and weapon mods are checked when you add them. Added weapons are at the bottom of each list, with an x to hide the ones you don't like, and weapons that would go through one on a nearby pylon are greyed out. Weapon lists are widened so long names aren't cut off. It adds no new weapons or loads, only shares existing ones between aircraft. Not balanced: most aircraft can carry a lot more than usual. In multiplayer everyone needs this mod.",
+  "tags": [
+    "Weapon",
+    "Gameplay"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Echocean20/MoreLoadouts"
+    }
+  ],
+  "authors": [
+    "Echocean20"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Echocean20/MoreLoadouts/main/images/thumbnail.jpg",
+  "imageHash": "561996b860eb451c0b0b9dde72efcb812099637dc72cd8562e7093d9be644622",
+  "isClientOrServer": "Both",
+  "githubOwner": "Echocean20",
+  "githubRepoName": "MoreLoadouts",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "MoreLoadouts.dll",
+  "artifacts": [
+    {
+      "fileName": "MoreLoadouts.dll",
+      "version": "1.6.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Echocean20/MoreLoadouts/releases/download/v1.6.0/MoreLoadouts.dll",
+      "hash": "sha256:01874d36a540cf46debb64c0580cc70375418534cf30f2762b3c03fad028ae23"
+    }
+  ]
+}
