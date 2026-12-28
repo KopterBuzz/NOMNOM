@@ -1,0 +1,44 @@
+{
+  "id": "VG31_Manticore",
+  "displayName": "VG-31 Manticore",
+  "description": "Adds the VG-31 Manticore, a one-seat attack aircraft carried by two tilting ducted fans. Twin turning 30 mm rotary cannons, its own Super Hellfire missile and unguided rockets, a rocket sight with lead mark, flight help for the hover and for turns, and three cover pictures on the loading screen.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Overlord9S/VG-31-Manticore/main/pictures/01.jpg",
+  "imageHash": "sha256:71c53297df20fe17219535654e5aaf0979cb58b644d7bb52c0a4cc60839ea59c",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Overlord9S/VG-31-Manticore"
+    }
+  ],
+  "authors": [
+    "Overlord9S"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Overlord9S",
+  "githubRepoName": "VG-31-Manticore",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "VG-31_Manticore_1.0.21.zip",
+      "version": "1.0.21",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Overlord9S/VG-31-Manticore/releases/download/v1.0.21/VG-31_Manticore_1.0.21.zip",
+      "hash": "sha256:56a460ccc2d7e901effe7c3daac81a1afc2aebc4b62477c042db343ac94e702f",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    }
+  ]
+}
