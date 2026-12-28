@@ -1,14 +1,19 @@
 {
   "id": "MafatWeaponsPack",
-  "displayName": "Mafat Weapons Pack",
-  "description": "Adds the RQ-4D Hammerhead recon drone (C-75), the LM-50 Hornet loitering munition and the Firefly illumination missile (helicopters, A-19 Brawler, CI-22 Cricket), and the Chandelier illumination bomb (jets and bombers). Also lets you choose the target of armed Q-4D drones, including those in Aryx's Weapons Pack if installed.\n\nHow to use: open the full map, point at a spot and press J to set the target point, then fire. Press J on the point again to clear it. The RQ-4D, Q-4D and Firefly also accept a selected unit. The Chandelier needs no target: release it 300 to 3,000 m above the ground.\n\nIn multiplayer the host and every player need the same version. Fan-made, with no connection to any real organization.",
+  "displayName": "Mafat Planes & Weapons Pack",
+  "description": "Two flyable fighters, eleven weapons and a targeting pod.\n\nPlanes: the Lion L1, a strike fighter based on the IAI Lavi, and the Cub C7, a fast multi-role fighter based on the IAI Kfir C.7. Both have their own cockpit, and both sides can buy them.\n\nWeapons: Popeye-HE and Popeye-BB heavy missiles, Dragon cruise missiles dropped on a pallet, MPB-1000 and gliding MPB-1000G 1-ton bombs, Derby-LR air-to-air missile, LM-50 Hornet loitering munition, Firefly and Chandelier flares that light and reveal the ground, RQ-4D recon drone, and armed Q-4D drones whose target you choose. The Caracal pod finds and marks targets. The game's own aircraft can carry them too.\n\nHow to use: select a target and fire. For weapons that fly to a point, open the full map, point at a spot and press J. The brochure on the GitHub page explains every plane and weapon.\n\nIn multiplayer the host and every player need the same version. Fan-made, with no connection to any real organization. Formerly called Mafat Weapons Pack.",
   "tags": [
+    "Aircraft",
     "Weapon"
   ],
   "urls": [
     {
       "name": "info",
       "url": "https://github.com/Baeloha/MafatWeaponsPack"
+    },
+    {
+      "name": "brochure",
+      "url": "https://github.com/Baeloha/MafatWeaponsPack/blob/main/docs/Mafat-Weapons-Pack-brochure.pdf"
     }
   ],
   "authors": [
@@ -19,8 +24,17 @@
   "githubRepoName": "MafatWeaponsPack",
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
-  "releaseAssetName": "MafatWeaponsPack.dll",
+  "releaseAssetName": "MafatWeaponsPack.zip",
   "artifacts": [
+    {
+      "fileName": "MafatWeaponsPack.zip",
+      "version": "0.16.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Baeloha/MafatWeaponsPack/releases/download/v0.16.3/MafatWeaponsPack.zip",
+      "hash": "sha256:228c75d787c016e2b5c987f33a1f6654540e3a62284b6733a0caca0740cc378e"
+    },
     {
       "fileName": "MafatWeaponsPack.dll",
       "version": "0.15.2",
