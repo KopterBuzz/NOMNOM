@@ -24,13 +24,7 @@
       "type": "plugin",
       "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Cenwulf/NuclearOptionSwitchSync/releases/download/v1.0.0/NOSS.zip",
-      "hash": "sha256:73f5b943320fb8de29339679f4155a204e39f6d93070b5f5751315d90d1181f0",
-      "dependencies": [
-        {
-          "id": "BepInEx.BepInEx",
-          "version": "5.4.23"
-        }
-      ]
+      "hash": "sha256:73f5b943320fb8de29339679f4155a204e39f6d93070b5f5751315d90d1181f0"
     }
   ]
 }
