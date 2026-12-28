@@ -30,7 +30,7 @@
       "version": "1.1.4",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Aryx3D/Aryx-RAH-72-Knockout/releases/download/1.1.4/Aryx_RAH_72_Knockout_1.1.4.dll",
       "hash": "sha256:7057eddb682a5f152b4285deae48a4929a163885361be47b4352a12eb22bb1b6",
       "extends": {
@@ -221,6 +221,6 @@
       }
     }
   ],
-  "downloadCount": 113252,
+  "downloadCount": 113545,
   "isAiAssisted": "False"
 }

@@ -34,7 +34,7 @@
       "version": "0.1.2",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearNightVision-v0.1.2/NuclearNightVision.zip",
       "hash": "sha256:7b07df7bf08827e14387f6ab11f01978bb6ae7d16094a580e913f5505671b247"
     },
@@ -58,5 +58,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 685
+  "downloadCount": 689
 }

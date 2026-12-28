@@ -21,6 +21,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "HeavyLift_0.8.5.zip",
+      "version": "0.8.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/bobcards/VL-85-Goliath/releases/download/v0.8.5/HeavyLift_0.8.5.zip",
+      "hash": "sha256:b9319d9bf3e5e33db52ae2e745eab5ade32e05b965e3e26cc583e1e5b6ba740a"
+    },
+    {
       "fileName": "Goliath_0.8.3.nommpack",
       "version": "0.8.3",
       "category": "preRelease",
@@ -75,5 +84,5 @@
       "hash": "sha256:faf5751ea4b29c36bf641aeef829041a3f66cb73880a644e2ba370f08f1e5722"
     }
   ],
-  "downloadCount": 2408
+  "downloadCount": 2900
 }

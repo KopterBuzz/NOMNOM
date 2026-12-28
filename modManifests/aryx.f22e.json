@@ -30,7 +30,7 @@
       "version": "1.0.6",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Aryx3D/Aryx_F22E_StrikeRaptor/releases/download/1.0.6/Aryx_F22E_StrikeRaptor_1.0.6.dll",
       "hash": "sha256:b2af1def7e84b05be5dddeca72b47471d07c4caf759d76b7a27cd3abcb314bd0",
       "extends": {
@@ -117,6 +117,6 @@
       }
     }
   ],
-  "downloadCount": 56214,
+  "downloadCount": 56470,
   "isAiAssisted": "False"
 }

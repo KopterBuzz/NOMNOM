@@ -39,7 +39,7 @@
       "version": "1.2.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.3",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/0reo1/Project-C-75-Mothership/releases/download/v1.2.0/MercatorStealthPods.dll",
       "hash": "sha256:b5e4d3fa66b33b18ba733c7910fc030068f858cf3a55eb9eaf90102bfe4f25cf"
     },
@@ -53,5 +53,5 @@
       "hash": "sha256:2b415cb8ee79d526a065a636a79ab88f07393f987ad198519f9a37cb53d24cea"
     }
   ],
-  "downloadCount": 3134
+  "downloadCount": 3348
 }

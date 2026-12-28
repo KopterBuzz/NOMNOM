@@ -30,7 +30,7 @@
       "version": "1.2.9",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Aryx3D/Aryx-F-16M/releases/download/1.2.9/Aryx_F16M_KingViper_1.2.9.dll",
       "hash": "sha256:faebf065b8018adc5847323e4bbc66fd1f6ca0926e1fbc8afcc3cdef876dacbf",
       "extends": {
@@ -429,6 +429,6 @@
       }
     }
   ],
-  "downloadCount": 154172,
+  "downloadCount": 154816,
   "isAiAssisted": "False"
 }

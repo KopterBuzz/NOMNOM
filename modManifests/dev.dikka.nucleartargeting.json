@@ -33,7 +33,7 @@
       "version": "0.2.9",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearTargeting-v0.2.9/NuclearTargeting.zip",
       "hash": "sha256:768dc8d7d9def6a288fc90987027974de965d0f33104f5a343ad199d6259ae70"
     },
@@ -102,5 +102,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 525
+  "downloadCount": 535
 }

@@ -46,6 +46,21 @@
   "artifacts": [
     {
       "fileName": "Mercator-Family.zip",
+      "version": "0.1.5.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/jptecr2314/Mercator-Family/releases/download/v0.1.5.4/Mercator-Family.zip",
+      "hash": "sha256:bb89759c031d3a1c49e43d179404c2092286eb6e1bde230572120e73036ea0d3",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Mercator-Family.zip",
       "version": "0.1.5.3",
       "category": "preRelease",
       "type": "plugin",
@@ -225,5 +240,5 @@
       "hash": "sha256:0d9259e3a62a66777318d4caa21b6c240e371aa32244cdb21b87f14ea06edd71"
     }
   ],
-  "downloadCount": 5399
+  "downloadCount": 5921
 }

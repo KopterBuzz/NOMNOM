@@ -33,7 +33,7 @@
       "version": "0.1.8",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMapMarkings-v0.1.8/NuclearMapMarkings.zip",
       "hash": "sha256:0b8eb0fd7cfadcdf4a54276808b781f73bbf81698ef15d1fb6d23f4d3d73f86b"
     },
@@ -57,5 +57,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 1349
+  "downloadCount": 1361
 }

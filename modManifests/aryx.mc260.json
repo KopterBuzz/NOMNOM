@@ -30,7 +30,7 @@
       "version": "1.2.9",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.35.0",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Aryx3D/Aryx-MC260-Chimera/releases/download/1.2.9/Aryx_MC260_Chimera_1.2.9.dll",
       "hash": "sha256:e72d6ba1ba194ddb88d11c6802e971b24789cc1a35966c2331df1ca29b943ce1",
       "extends": {
@@ -468,6 +468,6 @@
       }
     }
   ],
-  "downloadCount": 187410,
+  "downloadCount": 187800,
   "isAiAssisted": "False"
 }

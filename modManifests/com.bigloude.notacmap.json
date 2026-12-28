@@ -29,7 +29,7 @@
       "version": "1.6.0",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.35.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Big-LouDE/NOTacMap/releases/download/v1.6.0/com.bigloude.notacmap_v1.6.0.zip",
       "hash": "sha256:f4893211d351d74ffab99be6dd8dac71ff1e3ecc38f20a339fbedf6c0037df4b"
     },
@@ -151,7 +151,7 @@
       "category": "Release"
     }
   ],
-  "downloadCount": 2435,
+  "downloadCount": 2457,
   "imageUrl": "https://raw.githubusercontent.com/Big-LouDE/NOTacMap/63b7a4b1dde6dca567f041b475d57cd90fcdfcc9/thunderstore/icon.png",
   "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359",
   "isAiAssisted": "False"

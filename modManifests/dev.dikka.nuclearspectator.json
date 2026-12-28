@@ -34,7 +34,7 @@
       "version": "0.1.17",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearSpectator-v0.1.17/NuclearSpectator.zip",
       "hash": "sha256:e9c6efcb4ef0abf77945352df3c981c606525094319c3d656ef6620c1951e571"
     },
@@ -76,5 +76,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 476
+  "downloadCount": 486
 }

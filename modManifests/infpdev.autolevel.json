@@ -29,6 +29,15 @@
   "artifacts": [
     {
       "fileName": "AutoLevel.dll",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/infpdev/NO-AutoLevel/releases/download/v1.1.0/AutoLevel.dll",
+      "hash": "sha256:c09cb43449853ff2e2a8df8d8745ed56ea6e5295824d1e26e6923ffac9969895"
+    },
+    {
+      "fileName": "AutoLevel.dll",
       "version": "1.0.0",
       "category": "release",
       "type": "plugin",
@@ -37,5 +46,5 @@
       "hash": "sha256:2d1d23a93f55cdbc089ce3849903cf10fa516188cf6125fc90d76163d3d157b8"
     }
   ],
-  "downloadCount": 1
+  "downloadCount": 32
 }

@@ -29,6 +29,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NuclearReplay-0.7.3-plugins.zip",
+      "version": "0.7.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Talamander/nuclear-replay/releases/download/v0.7.3/NuclearReplay-0.7.3-plugins.zip",
+      "hash": "sha256:71775f6441c6fd3b1fe2ad7e32f19825d67f48d16fdfa118a5ab0846b2a7a7ca"
+    },
+    {
       "fileName": "NuclearReplay-0.7.2-plugins.zip",
       "version": "0.7.2",
       "category": "release",
@@ -92,6 +101,6 @@
       "hash": "sha256:99df596c3eee73e57024d7848e31271a5e4f6cac5b512af77541f0865b6da752"
     }
   ],
-  "downloadCount": 2508,
+  "downloadCount": 2519,
   "isAiAssisted": "False"
 }
