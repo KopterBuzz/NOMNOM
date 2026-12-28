@@ -1,0 +1,48 @@
+{
+  "id": "jpt.crashlab",
+  "displayName": "Jp.T Crash Lab",
+  "description": "Build offline aircraft test scenes in Nuclear Option. Draw routes, inspect native damage and debris in 3D, compare runs and record multiple camera angles. MP4 recording requires a local FFmpeg installation.",
+  "tags": [
+    "Utility",
+    "Testing"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/jptecr2314/JpT-Crash-Lab"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/jptecr2314/JpT-Crash-Lab/tree/v0.7.1/src/CrashLab"
+    },
+    {
+      "name": "release notes",
+      "url": "https://github.com/jptecr2314/JpT-Crash-Lab/releases/tag/v0.7.1"
+    },
+    {
+      "name": "issues",
+      "url": "https://github.com/jptecr2314/JpT-Crash-Lab/issues"
+    }
+  ],
+  "authors": [
+    "Jp.T"
+  ],
+  "githubOwner": "jptecr2314",
+  "githubRepoName": "JpT-Crash-Lab",
+  "releaseAssetName": "JpT-Crash-Lab-NOMM.zip",
+  "autoUpdateArtifacts": "True",
+  "isClientOrServer": "Client",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "JpT-Crash-Lab-NOMM.zip",
+      "version": "0.7.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/jptecr2314/JpT-Crash-Lab/releases/download/v0.7.1/JpT-Crash-Lab-NOMM.zip",
+      "dependencies": [],
+      "hash": "sha256:bcc990c10b0a49c98eea292d686de77bf09b0b1c0678b61098813593f636321e"
+    }
+  ]
+}
