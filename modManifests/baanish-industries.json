@@ -2,14 +2,20 @@
   "id": "baanish-industries",
   "displayName": "Baanish Industries",
   "description": "The HLT 155-AA Birdshot fires big AOE flak rounds to intercept inbound salvos and planes. It reaches ~8 km and fires six rounds, one every 1.5 seconds, then takes ~10 seconds to reload. Flak Range is a bundled mission with eight Birdshots to fly against.",
-  "tags": ["mod", "Ground Vehicles", "Gameplay"],
+  "tags": [
+    "mod",
+    "Ground Vehicles",
+    "Gameplay"
+  ],
   "urls": [
     {
       "name": "info",
       "url": "https://github.com/baanish/baanish-industries#readme"
     }
   ],
-  "authors": ["baanish"],
+  "authors": [
+    "baanish"
+  ],
   "isClientOrServer": "Both",
   "githubOwner": "baanish",
   "githubRepoName": "baanish-industries",
@@ -26,5 +32,6 @@
       "hash": "sha256:8d474ea4a9ed2b520426c238909ef465860521ec8d9b9ca734c0f3672f5e41a7",
       "dependencies": []
     }
-  ]
+  ],
+  "downloadCount": 10
 }
