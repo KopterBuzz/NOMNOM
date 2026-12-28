@@ -1,0 +1,43 @@
+{
+  "id": "com.scramd.nuclearhold",
+  "displayName": "NuclearHold",
+  "description": "Hold altitude and heading or follow a flight path. Adjust targets with the stick. Includes terrain avoidance for planes and helicopters in forward flight.",
+  "tags": [
+    "QoL",
+    "Controls",
+    "HUD"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearHold"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "nuclear-option-client-mods",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "NuclearHold-v",
+  "releaseAssetName": "NuclearHold.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/nuclear-option-client-mods/b68f121d0be036a429e173a2b08085d1b9b16cd2/NuclearHold/docs/assets/icon.png",
+  "imageHash": "26902a0ca5188142741f914e67eb698ee2755a2a260ca047da8c8418daac1c88",
+  "artifacts": [
+    {
+      "fileName": "NuclearHold.zip",
+      "version": "0.5.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearHold-v0.5.0/NuclearHold.zip",
+      "hash": "sha256:d87fd3331073b9ed185b1f27348ea3f3d4bfecc6c427310490bd9f6629b46eae"
+    }
+  ],
+  "isAiAssisted": "True"
+}

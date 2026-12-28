@@ -1,0 +1,42 @@
+{
+  "id": "dev.dikka.nuclearmapfocus",
+  "displayName": "NuclearMapFocus",
+  "description": "Client-side Nuclear Option mod that keeps the camera still while you use the expanded map: the mouse wheel zooms only the map and the right mouse button does not turn the view.",
+  "tags": [
+    "QoL",
+    "Map"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearMapFocus"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "nuclear-option-client-mods",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "NuclearMapFocus-v",
+  "releaseAssetName": "NuclearMapFocus.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/nuclear-option-client-mods/b68f121d0be036a429e173a2b08085d1b9b16cd2/NuclearMapFocus/docs/assets/icon.png",
+  "imageHash": "54341856d224f8ee8b3222254e6ad7f9fa82a1e833821707d3cb6f417994ebf3",
+  "artifacts": [
+    {
+      "fileName": "NuclearMapFocus.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearMapFocus-v0.1.0/NuclearMapFocus.zip",
+      "hash": "sha256:9bd1de37bad25e17353e9f4998337d55ae4cf23f0fb9ee2f8a979df946b17312"
+    }
+  ],
+  "isAiAssisted": "True"
+}

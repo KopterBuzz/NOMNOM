@@ -1,0 +1,49 @@
+{
+  "id": "com.scramd.nuclearboxselect",
+  "displayName": "Nuclear Box Select",
+  "description": "Drag a box on the expanded map to select targets. Use Shift to add targets and Ctrl to remove them. A selection-focused fork of Kerbiter's Map Mouse Select (GPL-3.0).",
+  "tags": [
+    "Map",
+    "Targeting",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/NuclearBoxSelect"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/NuclearBoxSelect"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "NuclearBoxSelect",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "v",
+  "releaseAssetName": "NuclearBoxSelect.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/NuclearBoxSelect/15efecb0086b06eef5d0574f1ba622c47336c37e/docs/media/icon.png",
+  "imageHash": "adfedc00aa6e4f1a3f1ed94552dcc9298de1dc2e6663cbd82718a104899352b1",
+  "artifacts": [
+    {
+      "fileName": "NuclearBoxSelect.zip",
+      "version": "0.6.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/NuclearBoxSelect/releases/download/v0.6.0/NuclearBoxSelect.zip",
+      "hash": "sha256:53a59fafda3f1b5a822500dadb29e25168938b4ee064c49a926cff02de32e81f",
+      "incompatibilities": [
+        {
+          "id": "MapMouseSelect",
+          "version": "0.3.4"
+        }
+      ]
+    }
+  ],
+  "isAiAssisted": "True"
+}

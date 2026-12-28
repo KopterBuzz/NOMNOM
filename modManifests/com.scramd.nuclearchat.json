@@ -1,0 +1,43 @@
+{
+  "id": "com.scramd.nuclearchat",
+  "displayName": "NuclearChat",
+  "description": "Scroll through chat history, expand grouped events and adjust the size and timing of chat and kill feed messages.",
+  "tags": [
+    "QoL",
+    "HUD",
+    "Multiplayer"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearChat"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "nuclear-option-client-mods",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "NuclearChat-v",
+  "releaseAssetName": "NuclearChat.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/nuclear-option-client-mods/b68f121d0be036a429e173a2b08085d1b9b16cd2/NuclearChat/docs/assets/icon.png",
+  "imageHash": "f3379736eb4a38ccb863469aa4f205bf7d63ff90548a27e7d5a23d0ee535f006",
+  "artifacts": [
+    {
+      "fileName": "NuclearChat.zip",
+      "version": "0.1.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearChat-v0.1.2/NuclearChat.zip",
+      "hash": "sha256:f70c488712ab65d3753f4d880f8189a380ef9140f575226418f4d2df10d1e637"
+    }
+  ],
+  "isAiAssisted": "True"
+}

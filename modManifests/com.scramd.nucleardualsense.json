@@ -1,0 +1,43 @@
+{
+  "id": "com.scramd.nucleardualsense",
+  "displayName": "NuclearDualSense",
+  "description": "Client-side Nuclear Option mod for the Sony DualSense controller: touchpad movement and zoom on the expanded map, adaptive rudder triggers driven by the aircraft's live rudder force, USB HD haptics and optional gyro head look.",
+  "tags": [
+    "QoL",
+    "Controls",
+    "Immersion"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearDualSense"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "nuclear-option-client-mods",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "NuclearDualSense-v",
+  "releaseAssetName": "NuclearDualSense.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/nuclear-option-client-mods/b68f121d0be036a429e173a2b08085d1b9b16cd2/NuclearDualSense/docs/assets/icon.png",
+  "imageHash": "18d1b709310f359d98838b4ce92fb1feaf43577d60a37346f722ed97302c9f94",
+  "artifacts": [
+    {
+      "fileName": "NuclearDualSense.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearDualSense-v0.1.4/NuclearDualSense.zip",
+      "hash": "sha256:7a09fe1011687156314676ee2da31664ef785ee2296e7e49f6198268d8b01d07"
+    }
+  ],
+  "isAiAssisted": "True"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "com.scramd.nuclearinfantry",
+  "displayName": "NuclearInfantry",
+  "description": "Watch UH-90 Ibis passengers deploy in pairs, guard the perimeter during a base capture and board again. Visual only.",
+  "tags": [
+    "Immersion",
+    "Visual"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/scramd/nuclear-option-client-mods/tree/main/NuclearInfantry"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/scramd/nuclear-option-client-mods"
+    }
+  ],
+  "authors": [
+    "dikkadev"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "scramd",
+  "githubRepoName": "nuclear-option-client-mods",
+  "autoUpdateArtifacts": "True",
+  "releaseTagPrefix": "NuclearInfantry-v",
+  "releaseAssetName": "NuclearInfantry.zip",
+  "imageUrl": "https://raw.githubusercontent.com/scramd/nuclear-option-client-mods/b68f121d0be036a429e173a2b08085d1b9b16cd2/NuclearInfantry/docs/assets/icon.png",
+  "imageHash": "167dad082181cdeb116d8242520b554f5334a621fea7821af5701642e34d3171",
+  "artifacts": [
+    {
+      "fileName": "NuclearInfantry.zip",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearInfantry-v0.1.1/NuclearInfantry.zip",
+      "hash": "sha256:44c334d2dcce13d94500d0b532dc62da70258dbccd9826f014482795a44b1a19"
+    }
+  ],
+  "isAiAssisted": "True"
+}
