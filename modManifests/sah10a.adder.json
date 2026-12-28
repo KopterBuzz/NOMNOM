@@ -1,0 +1,42 @@
+{
+  "id": "sah10a.adder",
+  "displayName": "SAH-10A Adder",
+  "description": "Light two-seat attack helicopter: rank 1, 32M, own flight model, two chin turrets, six weapon stations, radar pod, own air-to-air missile and eight skins. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/sah10a-adder"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "sah10a-adder",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "SAH10A_Adder.zip",
+      "version": "0.0.19",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/sah10a-adder/releases/download/v0.0.19/SAH10A_Adder.zip",
+      "hash": "sha256:e35f6240e1203a6b4d330adcdea07332dfa4bd15c4f81f958c0aba440974cd25",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "SAH10A_Adder.zip"
+}
