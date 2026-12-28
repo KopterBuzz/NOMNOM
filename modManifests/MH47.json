@@ -1,7 +1,7 @@
 {
   "id": "MH47",
   "displayName": "Ascendant's MH-47G Chinook",
-  "description": "Heavy special operations transport helicopter with tandem rotors, a rear ramp, door guns and a cargo hook. Pre-release: only short test flights so far.",
+  "description": "Heavy special operations transport helicopter with tandem rotors, a rear ramp, door guns and a cargo hook. Tested in single player only.",
   "tags": [
     "mod",
     "aircraft",
@@ -29,11 +29,11 @@
     {
       "fileName": "MH47.zip",
       "version": "0.1.0",
-      "category": "preRelease",
+      "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH47-v0.1.0/MH47.zip",
-      "hash": "sha256:5df90780d0eceb0a91477fe71f8a7c073edc060a407b4359bd375c7e3c1f5810",
+      "hash": "sha256:75c33fbe5ed65943525e1991ab25bdf754d15bdca9e7c0857217ef0668019189",
       "dependencies": [
         {
           "id": "Armory",
