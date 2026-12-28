@@ -1,0 +1,36 @@
+{
+  "id": "DeepStrike",
+  "displayName": "Deep Strike",
+  "description": "Submarine warfare: two submarines run by the computer that dive, launch cruise missiles from the water and hide again, and the gear to hunt them. Adds sonar buoys, the RQ-4N naval patrol drone (C-75), an anti-submarine rocket, a guided depth bomb, two depth charges and a skip bomb against ships, for the Cricket, Ibis, Chicane, Tarantula, C-75, A-19 Brawler, EW-25 Medusa and the bombers. Computer pilots hunt too.\n\nHow to use: drop a buoy or send the drone, select the submarine that they find, then attack. Submarines appear only in missions that contain them: the two ready missions are in the zip on the GitHub page.\n\nIn multiplayer the host and every player need the same version. Early version: multiplayer has not been tested.",
+  "tags": [
+    "Weapon",
+    "Ship",
+    "Gameplay"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Baeloha/DeepStrike"
+    }
+  ],
+  "authors": [
+    "Baeloha"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Baeloha",
+  "githubRepoName": "DeepStrike",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "DeepStrike.dll",
+  "artifacts": [
+    {
+      "fileName": "DeepStrike.dll",
+      "version": "0.4.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Baeloha/DeepStrike/releases/download/v0.4.2/DeepStrike.dll",
+      "hash": "sha256:8600f7aecfb69e9d7103a69f74ec43f40f559cf8faa5a4500ccb1c8ef3e81272"
+    }
+  ]
+}
