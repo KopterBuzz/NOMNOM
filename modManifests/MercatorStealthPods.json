@@ -1,15 +1,15 @@
 {
   "id": "MercatorStealthPods",
   "displayName": "C-75 Mothership",
-  "description": "Turns the C-75 Mercator into a drone carrier. Four stealth pods and the drop bays launch six Q-4D Hammerheads; an arrestor arm catches them in mid-air, rearms them and sends them out again. With an orders wheel (attack my target, escort me, hold here, come home), a list of your drones on the screen and five new Hammerhead classes, among them the Guardian, which shoots down incoming missiles. In multiplayer everyone needs the same version.",
+  "description": "Turns the C-75 Mercator into a drone carrier. Four stealth pods and the drop bays launch six Q-4D Hammerheads; an arrestor arm catches them in mid-air, rearms them, as another class if you like, and sends them out again. With an orders wheel, orders on the map, a list of your drones on the screen, computer-flown motherships and eleven new Hammerhead classes, among them the Guardian, which shoots down incoming missiles, and the Hive, whose twelve mini drones find their own targets. In multiplayer everyone needs the same version.",
   "tags": [
     "Aircraft",
     "Weapon",
     "Gameplay",
     "Multiplayer"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/0reo1/Project-C-75-Mothership/v1.1.0/docs/images/nomm.jpg",
-  "imageHash": "78d0060a3a2ca8b21b2c391c60b6025418388331af5316a56da549c0bcc4dadb",
+  "imageUrl": "https://raw.githubusercontent.com/0reo1/Project-C-75-Mothership/v1.2.0/docs/images/nomm.jpg",
+  "imageHash": "a92dd86c127f62107ca7531f70848a4e0ca4bd1749d0095e6d306d0289d0d5cd",
   "urls": [
     {
       "name": "info",
