@@ -23,6 +23,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "HF-30-Varun-v0.1.1-nomm.zip",
+      "version": "0.1.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/NO-HF-30-Varun/releases/download/v0.1.1/HF-30-Varun-v0.1.1-nomm.zip",
+      "hash": "sha256:69692cc45fed30650090eee920b14cbc752cb71c85b4f0e13639e81ea36f2424",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "HF-30-Varun-v0.1.0-nomm.zip",
       "version": "0.1.0",
       "category": "preRelease",
@@ -38,5 +53,5 @@
       ]
     }
   ],
-  "downloadCount": 1202
+  "downloadCount": 1351
 }

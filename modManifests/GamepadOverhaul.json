@@ -26,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "GamepadOverhaul.dll",
+      "version": "0.11.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/GamepadOverhaul/releases/download/v0.11.0/GamepadOverhaul.dll",
+      "hash": "sha256:8b058a215a0167f553ff104e377de698d39471f7f9d40c2317c4c7cf3e27bc6d"
+    },
+    {
+      "fileName": "GamepadOverhaul.dll",
       "version": "0.10.0",
       "category": "release",
       "type": "plugin",
@@ -34,5 +43,5 @@
       "hash": "sha256:8658ab66e1ac55d759a6de6a0fd47d68f1b8c56e9ad275667f75f22fd7440a7a"
     }
   ],
-  "downloadCount": 52
+  "downloadCount": 73
 }

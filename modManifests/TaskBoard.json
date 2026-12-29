@@ -27,6 +27,15 @@
   "artifacts": [
     {
       "fileName": "TaskBoard.zip",
+      "version": "0.1.13",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Peregrine7/NO-TaskBoard/releases/download/v0.1.13/TaskBoard.zip",
+      "hash": "sha256:a2fbac9c6a7ecac2f450057edad10d48110c81ae7ab7dc3dbaada515db623c5a"
+    },
+    {
+      "fileName": "TaskBoard.zip",
       "version": "0.1.12",
       "category": "release",
       "type": "plugin",
@@ -134,7 +143,7 @@
       "hash": "sha256:d4413f47fd11f05a8ecf9a6b60713773c84677e3c161d0c831baadfbbc5fd792"
     }
   ],
-  "downloadCount": 174,
+  "downloadCount": 197,
   "imageUrl": "https://raw.githubusercontent.com/Peregrine7/NO-TaskBoard/v0.1.5/docs/images/icon.png",
   "imageHash": "b8f6399388934de7577ec65a8528f6cc14992c7462f26c7a7ba9ea1a6073b751"
 }

@@ -23,6 +23,44 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "Praetor-v0.1.4-nomm.zip",
+      "version": "0.1.4",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/SB-150-Praetor/releases/download/v0.1.4/Praetor-v0.1.4-nomm.zip",
+      "hash": "sha256:4f0e9b94325e31409af481628b215093b2173363f81ea36fb4092aadc359664d",
+      "dependencies": [
+        {
+          "id": "baanish.centurion",
+          "version": "0.5.4"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Praetor-v0.1.3-nomm.zip",
+      "version": "0.1.3",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/SB-150-Praetor/releases/download/v0.1.3/Praetor-v0.1.3-nomm.zip",
+      "hash": "sha256:e593a8f49c48e9e1b9e970f7f154364dbbc2657eea0abd392b2b2f9c80984cc9",
+      "dependencies": [
+        {
+          "id": "baanish.centurion",
+          "version": "0.5.4"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "Praetor-v0.1.2-nomm.zip",
       "version": "0.1.2",
       "category": "preRelease",
@@ -80,5 +118,5 @@
       ]
     }
   ],
-  "downloadCount": 1977
+  "downloadCount": 2153
 }

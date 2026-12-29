@@ -28,6 +28,44 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "SB-3_Super_Buccaneer_1.4.3.dll",
+      "version": "1.4.3",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.4.3/SB-3_Super_Buccaneer_1.4.3.dll",
+      "hash": "sha256:80183b6df2939aa0662d2d150279d0ab43d6e136e0e432d541064466fe014c5f",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "SB-3_Super_Buccaneer_1.4.2.dll",
+      "version": "1.4.2",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.4.2/SB-3_Super_Buccaneer_1.4.2.dll",
+      "hash": "sha256:dfa62d431fb0ea49f7a3f02a6e9e5dbd62c51b3ece71ceee44be2778f124246d",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.0"
+      },
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "SB-3_Super_Buccaneer_1.4.1.dll",
       "version": "1.4.1",
       "category": "release",
@@ -275,5 +313,5 @@
       ]
     }
   ],
-  "downloadCount": 17657
+  "downloadCount": 17971
 }

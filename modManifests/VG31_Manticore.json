@@ -26,6 +26,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "VG-31_Manticore_1.0.22.zip",
+      "version": "1.0.22",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Overlord9S/VG-31-Manticore/releases/download/v1.0.22/VG-31_Manticore_1.0.22.zip",
+      "hash": "sha256:2be3f9fa71fd7f6dd94827c98b191300875ff5fb12b33994267eb29bbabc011e",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "VG-31_Manticore_1.0.21.zip",
       "version": "1.0.21",
       "category": "release",
@@ -41,5 +56,5 @@
       ]
     }
   ],
-  "downloadCount": 4
+  "downloadCount": 243
 }
