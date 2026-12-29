@@ -26,6 +26,21 @@
   "artifacts": [
     {
       "fileName": "PTA_Optimisation.zip",
+      "version": "2.5.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/Tomosnuclearbombos/pta-optimisation-and-fixes-pack/releases/download/v2.5.1/PTA_Optimisation.zip",
+      "hash": "sha256:41c74b66d69fdecf3e41dcfbbfe6af0de2ea907128605e0bbe035a5b075a4b86",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "PTA_Optimisation.zip",
       "version": "2.5.0",
       "category": "release",
       "type": "plugin",
@@ -40,5 +55,5 @@
       ]
     }
   ],
-  "downloadCount": 175
+  "downloadCount": 192
 }

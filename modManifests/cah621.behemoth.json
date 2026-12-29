@@ -24,6 +24,19 @@
   "artifacts": [
     {
       "fileName": "CAH621_Behemoth.zip",
+      "version": "0.1.12",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/cah621-behemoth/releases/download/v0.1.12/CAH621_Behemoth.zip",
+      "hash": "sha256:b81a7167cc9e64a6730c2ab65e3bb7bf22f0c83e718cee5ebb91e1ac9a9b9d4e",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "fileName": "CAH621_Behemoth.zip",
       "version": "0.1.11",
       "category": "preRelease",
       "type": "addon",
@@ -91,5 +104,5 @@
     }
   ],
   "releaseAssetName": "CAH621_Behemoth.zip",
-  "downloadCount": 1081
+  "downloadCount": 1454
 }
