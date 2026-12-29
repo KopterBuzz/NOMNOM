@@ -41,6 +41,27 @@
   "imageHash": "sha256:94aed74b1b06bbd4c17db8f10af4e5b2a74609398930de5c49c117db81babbf8",
   "artifacts": [
     {
+      "fileName": "Little-Owl-Ground-Zero-v1.2.0.18.zip",
+      "version": "1.2.0.18",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/releases/download/v1.2.0.18/Little-Owl-Ground-Zero-v1.2.0.18.zip",
+      "hash": "sha256:f08f69fdb1bf2d125ca2eddc1e258a57243d28e7f8d241b03b133c933fa17ec3",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "LittleOwl",
+          "version": "1.0.8.53"
+        }
+      ]
+    },
+    {
       "fileName": "Little-Owl-Ground-Zero-v1.1.0.11.zip",
       "version": "1.1.0.11",
       "category": "release",
@@ -125,5 +146,5 @@
       ]
     }
   ],
-  "downloadCount": 482
+  "downloadCount": 630
 }
