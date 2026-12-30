@@ -30,6 +30,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "KR-74-1.0.1.zip",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/su30smr771n011m/KR-74/releases/download/v1.0.1/KR-74-1.0.1.zip",
+      "hash": "sha256:6c947362907873a6d1c050723a30c22a8fb1d9b8fc9e3dc06465023ecc0d409e"
+    },
+    {
       "fileName": "KR-74-1.0.0.zip",
       "version": "1.0.0",
       "category": "release",
@@ -38,5 +47,6 @@
       "downloadUrl": "https://github.com/su30smr771n011m/KR-74/releases/download/v1.0.0/KR-74-1.0.0.zip",
       "hash": "sha256:fde3cf5c9ae7f14b8a16fce3cc8d79cd5b65998f8864069fedaf2bda4dcb24a2"
     }
-  ]
+  ],
+  "downloadCount": 42
 }

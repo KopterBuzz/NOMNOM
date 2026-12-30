@@ -23,6 +23,19 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "BVR-BalanceAndVarietyRework1.2.7.zip",
+      "version": "1.2.7",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/Drkn420/BVR-BalanceAndVarietyRework/releases/download/1.2.7/BVR-BalanceAndVarietyRework1.2.7.zip",
+      "hash": "sha256:df90ba00b15a486b06693fb672b0ece176aaa9ff0684d74198bfb4c8d0b3ed7e",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.0.1"
+      }
+    },
+    {
       "fileName": "BVR-BalanceAndVarietyRework1.2.5.zip",
       "version": "1.2.5",
       "category": "release",
@@ -88,6 +101,6 @@
       }
     }
   ],
-  "downloadCount": 3244,
+  "downloadCount": 3269,
   "isAiAssisted": "False"
 }

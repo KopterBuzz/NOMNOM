@@ -2,11 +2,20 @@
   "id": "BetterFlares",
   "displayName": "Better Flares",
   "description": "This changes the flares visually, with no gameplay changes. It also changes the flare pattern on the C-75 Mercator to look like the C-130 angel flares! (toggleable and disabled in MP)",
-  "tags": ["mod", "Visual", "Immersion"],
-  "urls": [
-    { "name": "info", "url": "https://github.com/WaifuLiller/BetterFlares" }
+  "tags": [
+    "mod",
+    "Visual",
+    "Immersion"
   ],
-  "authors": ["WaifuLiller"],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/WaifuLiller/BetterFlares"
+    }
+  ],
+  "authors": [
+    "WaifuLiller"
+  ],
   "isClientOrServer": "Client",
   "githubOwner": "WaifuLiller",
   "githubRepoName": "BetterFlares",
@@ -23,5 +32,6 @@
       "hash": "sha256:e908881e627050038db76fbaf6829543d01338f58a9fd6ad00b994621c98fa26",
       "dependencies": []
     }
-  ]
+  ],
+  "downloadCount": 429
 }

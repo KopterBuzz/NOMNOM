@@ -2,14 +2,21 @@
   "id": "NOSS",
   "displayName": "Nuclear Option Switch Sync (NOSS)",
   "description": "Adds native Toggle, Hold, Hold (Inv), and dual-switch Chord modes, two controller binding columns, delayed-transition state polling, and separated Flight Assist / Auto-Hover actions to Nuclear Option's Controls menu.",
-  "tags": ["QoL", "UI", "Controls", "HOTAS"],
+  "tags": [
+    "QoL",
+    "UI",
+    "Controls",
+    "HOTAS"
+  ],
   "urls": [
     {
       "name": "info",
       "url": "https://github.com/Cenwulf/NuclearOptionSwitchSync"
     }
   ],
-  "authors": ["Cenwulf"],
+  "authors": [
+    "Cenwulf"
+  ],
   "isClientOrServer": "Client",
   "githubOwner": "Cenwulf",
   "githubRepoName": "NuclearOptionSwitchSync",
@@ -19,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "NOSS.zip",
+      "version": "1.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Cenwulf/NuclearOptionSwitchSync/releases/download/v1.1.0/NOSS.zip",
+      "hash": "sha256:fa8cd0670f22b29b786e9d7f08ab6c8fa3433afa0a5a65c05c613fcd2d258c09"
+    },
+    {
+      "fileName": "NOSS.zip",
       "version": "1.0.0",
       "category": "release",
       "type": "plugin",
@@ -26,5 +42,6 @@
       "downloadUrl": "https://github.com/Cenwulf/NuclearOptionSwitchSync/releases/download/v1.0.0/NOSS.zip",
       "hash": "sha256:488c4b5434dcacd5835c3b3e5ff2fd4d974023ad93a794dc7aafddb14384ca46"
     }
-  ]
+  ],
+  "downloadCount": 15
 }

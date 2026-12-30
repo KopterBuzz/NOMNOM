@@ -28,6 +28,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "R3PLAY-1.2.1.zip",
+      "version": "1.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/EmptiedBankz/R3PLAY/releases/download/v1.2.1/R3PLAY-1.2.1.zip",
+      "hash": "sha256:027e7b9ac3c70927b9cfdc95f6ee80403a006f1ca2df8df2c87cc77efa6c2cf1"
+    },
+    {
       "fileName": "R3PLAY-1.2.0.zip",
       "version": "1.2.0",
       "category": "release",
@@ -55,5 +64,5 @@
       "hash": "sha256:9cf452e1aac08961c79f5528667817a9f1321149d3fc7d6b3f58568828d53c51"
     }
   ],
-  "downloadCount": 36
+  "downloadCount": 48
 }

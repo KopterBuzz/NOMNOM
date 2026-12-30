@@ -20,6 +20,15 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "NOXMFD_0.94.1.zip",
+      "version": "0.94.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.94.1/NOXMFD_0.94.1.zip",
+      "hash": "sha256:3d1ac817a4c24ef43e1b5d158435eaa3a174f3c4bc633e740facfaf3eb3486d4"
+    },
+    {
       "fileName": "NOXMFD_0.94.0.zip",
       "version": "0.94.0",
       "category": "release",
@@ -1426,6 +1435,6 @@
   ],
   "imageUrl": "https://raw.githubusercontent.com/roke77/NOXMFD/main/docs/images/icon.png",
   "imageHash": "c8cbf823cb5147537769080ef8753109bf1bac3515d17d1c70af68c336294de0",
-  "downloadCount": 16108,
+  "downloadCount": 16154,
   "isAiAssisted": "True"
 }
