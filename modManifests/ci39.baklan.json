@@ -1,0 +1,44 @@
+{
+  "id": "ci39.baklan",
+  "displayName": "CI-39 Baklan",
+  "description": "Old two-seat jet trainer with a near-future refit, an early choice beside the Cricket: 23 mm twin cannon or radar pod under the belly, four pylons, a worn cockpit full of working dials with two screens, two canopies and two kinds of wingtips. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/ci-39-baklan/d639f66c6549514cef060d417ad98190515ac273/media/icon.jpg",
+  "imageHash": "145f623a41e293011fb50831d66b08285fdd88e5b636e4c720bc5e71869b519e",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/napalmigel/ci-39-baklan"
+    }
+  ],
+  "authors": [
+    "Napalmigel"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "napalmigel",
+  "githubRepoName": "ci-39-baklan",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "CI-39_Baklan.zip",
+  "artifacts": [
+    {
+      "fileName": "CI-39_Baklan.zip",
+      "version": "0.1.0",
+      "category": "preRelease",
+      "type": "addOn",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/ci-39-baklan/releases/download/v0.1.0/CI-39_Baklan.zip",
+      "hash": "sha256:30cd5507ec7bbb4ab34a13d0778dce7aa4dcbafa638f41a7a8665e39792eaa72",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ]
+}
