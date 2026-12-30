@@ -33,6 +33,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "Jp.T-Ground-Units-Pack-0.1.8.4-NOMM.zip",
+      "version": "0.1.8.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.34.6",
+      "downloadUrl": "https://github.com/jptecr2314/Ground-Units-Pack/releases/download/v0.1.8.4/Jp.T-Ground-Units-Pack-0.1.8.4-NOMM.zip",
+      "hash": "sha256:2c7f6c8bd02f0494b90905c8ce4170ddc0e33bfd61cc1c89ff882561a4344936",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "Jp.T-Ground-Units-Pack-0.1.8.3-NOMM.zip",
       "version": "0.1.8.3",
       "category": "release",
@@ -213,5 +228,5 @@
       ]
     }
   ],
-  "downloadCount": 1920
+  "downloadCount": 1947
 }

@@ -36,6 +36,15 @@
   "artifacts": [
     {
       "fileName": "JpT-Crash-Lab-NOMM.zip",
+      "version": "0.7.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/jptecr2314/JpT-Crash-Lab/releases/download/v0.7.5/JpT-Crash-Lab-NOMM.zip",
+      "hash": "sha256:b3766a445bc35966b5361e21134cf99d7a5f99454ec5222b013a3908a42357ac"
+    },
+    {
+      "fileName": "JpT-Crash-Lab-NOMM.zip",
       "version": "0.7.2",
       "category": "preRelease",
       "type": "plugin",
@@ -54,5 +63,5 @@
       "hash": "sha256:bcc990c10b0a49c98eea292d686de77bf09b0b1c0678b61098813593f636321e"
     }
   ],
-  "downloadCount": 24
+  "downloadCount": 26
 }
