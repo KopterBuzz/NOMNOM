@@ -8,18 +8,18 @@
     "blueprinter",
     "PALA"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/JoshHoover2021/SB-31-Wraith/main/images/icon.png",
+  "imageUrl": "https://raw.githubusercontent.com/Kenobi132/SB-31-Wraith/main/images/cover.png",
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/JoshHoover2021/SB-31-Wraith"
+      "url": "https://github.com/Kenobi132/SB-31-Wraith"
     }
   ],
   "authors": [
     "Kenobi"
   ],
   "isClientOrServer": "Both",
-  "githubOwner": "JoshHoover2021",
+  "githubOwner": "Kenobi132",
   "githubRepoName": "SB-31-Wraith",
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
@@ -30,7 +30,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/JoshHoover2021/SB-31-Wraith/releases/download/v1.0.1/SB31_Wraith.dll",
+      "downloadUrl": "https://github.com/Kenobi132/SB-31-Wraith/releases/download/v1.0.1/SB31_Wraith.dll",
       "hash": "sha256:83cfbc567339a031b8d4e937bd9a6449629c6e6d645e80cff549e497417feea1",
       "dependencies": [
         {
@@ -45,7 +45,7 @@
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/JoshHoover2021/SB-31-Wraith/releases/download/v1.0.0/SB-31-Wraith_1.0.0.zip",
+      "downloadUrl": "https://github.com/Kenobi132/SB-31-Wraith/releases/download/v1.0.0/SB-31-Wraith_1.0.0.zip",
       "hash": "sha256:08f659573678023ae3b13c78591e4bee161ea1cc78cdca1b22f7ae1957d87a9b",
       "dependencies": [
         {
