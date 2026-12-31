@@ -1,7 +1,7 @@
 {
   "id": "NuclearOptionWarpBridge",
   "displayName": "Nuclear Option Async Timewarp (ATW)",
-  "description": "6-DoF cockpit Asynchronous Timewarp (ATW) for Nuclear Option on DirectX 12 (NVIDIA RTX only). Requires NuclearOptionDLSS, ReShade 6.9+ (full add-on), and user-supplied nvngx_latewarp.dll — see README for setup.",
+  "description": "Standalone 6-DoF cockpit Asynchronous Timewarp (ATW) for Nuclear Option on DirectX 12. Works on NVIDIA, AMD, and Intel GPUs — only BepInEx 5 required. Requires DX12 (-force-d3d12) and Borderless Windowed mode.",
   "tags": [
     "mod",
     "QoL",
