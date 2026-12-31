@@ -1,0 +1,36 @@
+{
+  "id": "AIRankMod",
+  "displayName": "AI Rank Restrictions",
+  "description": "Gives friendly and hostile AI faction-spawned aircraft rank restrictions similar to player rank progression. In dynamic mode, each faction's AI can only field aircraft whose required rank is at or below the cap its own score has earned. Static mode sets one fixed cap for all AI. Player spawns are never affected.",
+  "tags": [
+    "Gameplay",
+    "AI",
+    "QoL"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Shadblade5/NO-AIRanks"
+    }
+  ],
+  "authors": [
+    "Shadblade5"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Shadblade5",
+  "githubRepoName": "NO-AIRanks",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "AIRankMod.zip",
+  "artifacts": [
+    {
+      "fileName": "AIRankMod.zip",
+      "version": "1.3.0",
+      "category": "Release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Shadblade5/NO-AIRanks/releases/download/v1.3.0/AIRankMod.zip",
+      "hash": "sha256:ca41019af7f6cc0213188fd890a2fa38e8ef1d809cf471a649e95161931293d3"
+    }
+  ]
+}
