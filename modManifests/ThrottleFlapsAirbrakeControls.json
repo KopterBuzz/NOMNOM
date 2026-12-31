@@ -1,5 +1,5 @@
 {
-  "id": "ThrottleControlPreview",
+  "id": "ThrottleFlapsAirbrakeControls",
   "displayName": "Throttle, Flaps & Airbrake Controls",
   "description": "Adds preview throttle latch and optional two-jet split controls, an independent flap toggle with HUD status reports, and a hold-to-deploy airbrake for the local aircraft. Keyboard and native controller bindings are configurable.",
   "tags": [
@@ -9,7 +9,7 @@
   "urls": [
     {
       "name": "info",
-      "url": "https://github.com/marwanomran/NuclearOption-ThrottleControlPreview"
+      "url": "https://github.com/marwanomran/NuclearOption-ThrottleFlapsAirbrakeControls"
     }
   ],
   "authors": [
@@ -17,19 +17,19 @@
   ],
   "isClientOrServer": "Client",
   "githubOwner": "marwanomran",
-  "githubRepoName": "NuclearOption-ThrottleControlPreview",
+  "githubRepoName": "NuclearOption-ThrottleFlapsAirbrakeControls",
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
-  "releaseAssetName": "ThrottleControlPreview.dll",
+  "releaseAssetName": "ThrottleFlapsAirbrakeControls.dll",
   "artifacts": [
     {
-      "fileName": "ThrottleControlPreview.dll",
-      "version": "0.4.6",
+      "fileName": "ThrottleFlapsAirbrakeControls.dll",
+      "version": "0.5.0",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/marwanomran/NuclearOption-ThrottleControlPreview/releases/download/v0.4.6/ThrottleControlPreview.dll",
-      "hash": "sha256:cdd381e9ff50767086533cad7913f55e6abfd28c04b47f6e26f0fb67b2f66548"
+      "downloadUrl": "https://github.com/marwanomran/NuclearOption-ThrottleFlapsAirbrakeControls/releases/download/v0.5.0/ThrottleFlapsAirbrakeControls.dll",
+      "hash": "sha256:8ec26d51fcefa1060fa13fdfe0a8a3b0552ccec5d2bedfc81b0c93a3352844e5"
     }
   ]
 }
