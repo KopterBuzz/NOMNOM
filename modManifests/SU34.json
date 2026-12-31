@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "SU34.zip",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU34-v0.2.1/SU34.zip",
-      "hash": "sha256:e91e09c3796e57840b8f53dc4535d80694c18cf1731196a4342b420fe2e9fd47",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU34-v0.2.2/SU34.zip",
+      "hash": "sha256:0b4f59cc2051e3db234afdfd01a4349a904cbc003ec2fef70275d280679bbf14",
       "dependencies": [
         {
           "id": "Armory",

@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "OA190.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/OA190-v0.2.0/OA190.zip",
-      "hash": "sha256:4edc569ede6fcc9c456fe232e0ccf910561c17a2056d9dc8a96c00dd962c3d97",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/OA190-v0.2.1/OA190.zip",
+      "hash": "sha256:78fb794211f596c0aced87684f2eb6d54bc00d8fb0a3578c67cc4a674c1a4b51",
       "dependencies": [
         {
           "id": "Armory",

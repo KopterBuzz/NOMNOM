@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "FS72.zip",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FS72-v0.4.0/FS72.zip",
-      "hash": "sha256:33b76a454d241559600dc9d0c3441ce002eee2e3b580ab343e2f1286f0bb7760",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FS72-v0.4.1/FS72.zip",
+      "hash": "sha256:bfba847e04d3845c5d40c128c45a5f33cb61174c768f2c394a665e540bfacffe",
       "dependencies": [
         {
           "id": "Armory",

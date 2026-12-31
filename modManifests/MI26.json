@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "MI26.zip",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI26-v0.2.1/MI26.zip",
-      "hash": "sha256:f8b6fb535e4fe848befee03b51899066da3714a73a6fb0efb9c7c750a99489a6",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI26-v0.2.2/MI26.zip",
+      "hash": "sha256:dfd879c3c6686932d380a5d2079540d121457a06b01b1ae9c5160d45e4aa118f",
       "dependencies": [
         {
           "id": "Armory",

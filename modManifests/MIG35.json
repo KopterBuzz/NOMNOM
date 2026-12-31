@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "MIG35.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG35-v0.2.0/MIG35.zip",
-      "hash": "sha256:e805a5f6d315f18becb28bf888132b6c005fadd17042e28dbf9a1147cba2929e",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG35-v0.2.1/MIG35.zip",
+      "hash": "sha256:20250170a1b398d2d62cdac0d64ee5ccd2a654831d2ec675b94bdf08185be8b3",
       "dependencies": [
         {
           "id": "Armory",

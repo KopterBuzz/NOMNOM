@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "MI8.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI8-v0.2.0/MI8.zip",
-      "hash": "sha256:c1dabe11bfdfc25819ef410413377df577ce34803aa454ab7699f675bc0fbd41",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MI8-v0.2.1/MI8.zip",
+      "hash": "sha256:483b15d374abf2a0819f2695f0c94ed61bf50358fed6a4321edf1fcff058a674",
       "dependencies": [
         {
           "id": "Armory",

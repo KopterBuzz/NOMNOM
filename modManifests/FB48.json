@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "FB48.zip",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB48-v0.4.0/FB48.zip",
-      "hash": "sha256:24ed80d11f04cd4de61d17870ba6b0cc7ca612e3e73f5d336febe4bfd8c3ac20",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB48-v0.4.1/FB48.zip",
+      "hash": "sha256:b153e50068225dbcc2dd573a46c621e0fc1459153e6cd2a0b70005ce47385285",
       "dependencies": [
         {
           "id": "Armory",

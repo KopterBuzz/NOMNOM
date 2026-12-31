@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "MIG31BM.zip",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG31BM-v0.2.1/MIG31BM.zip",
-      "hash": "sha256:c398dbd2430de845bccd95ca99b7a916bd13c788675857a839d2fe4aa5d5f765",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MIG31BM-v0.2.2/MIG31BM.zip",
+      "hash": "sha256:a50a60e851b23138e70373211b7af00c1b4d19560faf3b61b1e039d4fcd8d1cd",
       "dependencies": [
         {
           "id": "Armory",

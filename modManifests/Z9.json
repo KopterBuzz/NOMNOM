@@ -26,12 +26,12 @@
   "artifacts": [
     {
       "fileName": "Z9.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z9-v0.1.0/Z9.zip",
-      "hash": "sha256:5c85d0dea99f40b30ce0b2c7cfa81e55fe6fecbe09f88c34f9fd44df6115d205",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z9-v0.1.1/Z9.zip",
+      "hash": "sha256:122dba844366e2cb64646f0fb04a0ee8bf680e7c1d3219634ac1cb0aacac843b",
       "dependencies": [
         {
           "id": "Armory",

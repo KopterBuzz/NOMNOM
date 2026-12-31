@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "SU57.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU57-v0.2.0/SU57.zip",
-      "hash": "sha256:74cef18912c7676ec669d65ef4bb653f3a122c5c60c835202b76fb213ab24ea4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/SU57-v0.2.1/SU57.zip",
+      "hash": "sha256:6da1e6652cceba5a96b2c5e3176a4238acc2720dca9fa6d6c8169b57f0e0f3aa",
       "dependencies": [
         {
           "id": "Armory",

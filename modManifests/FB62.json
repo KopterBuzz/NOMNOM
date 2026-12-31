@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "FB62.zip",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB62-v0.3.0/FB62.zip",
-      "hash": "sha256:653b30ea890e298b958326709eab0ddeb13e4149dc343a2cb3b4d5ffd779a233",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/FB62-v0.3.1/FB62.zip",
+      "hash": "sha256:362717488ba997fe9646a015e18277f45c3d1af72e61eb10d4e658f0476817b3",
       "dependencies": [
         {
           "id": "Armory",

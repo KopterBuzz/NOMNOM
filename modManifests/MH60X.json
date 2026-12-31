@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "MH60X.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH60X-v0.1.0/MH60X.zip",
-      "hash": "sha256:e8e97c9070f4762a843fee617f1ce44e132d0c1d2aa7a0c0c5e23ed119c61fbe",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH60X-v0.1.1/MH60X.zip",
+      "hash": "sha256:746075e3b05cf4642f74f58c4a10d2c15876c8f644430b1797e3d2147f701fe2",
       "dependencies": [
         {
           "id": "Armory",

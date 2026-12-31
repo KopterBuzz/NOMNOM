@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "YF23.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/YF23-v0.1.0/YF23.zip",
-      "hash": "sha256:af78b035608b084b9f9b4678641a8df8410150421153272962e13637c35fcb89",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/YF23-v0.1.1/YF23.zip",
+      "hash": "sha256:8421f5ff67d1eb711cfa334151a2c7c2d732b9421f83d75e1c359005a0cf967f",
       "dependencies": [
         {
           "id": "Armory",

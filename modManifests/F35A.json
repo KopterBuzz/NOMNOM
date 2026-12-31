@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "F35A.zip",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F35A-v0.2.2/F35A.zip",
-      "hash": "sha256:f461fb6194140f13bca0437024d46f442ca5301250ebb910d4e905c16c8120e4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F35A-v0.2.3/F35A.zip",
+      "hash": "sha256:ccd1e4f743d60eeaae4bfd29af450f7ad8eb948b15e316ba19501451cdd25de9",
       "dependencies": [
         {
           "id": "Armory",

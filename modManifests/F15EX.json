@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "F15EX.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F15EX-v0.1.0/F15EX.zip",
-      "hash": "sha256:a9d213e819b55d87538ad098371d153e1cf141af4e0c4151f99a76d6dbf45cfb",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/F15EX-v0.1.1/F15EX.zip",
+      "hash": "sha256:d37c9ad9afe2fb56a539a8ff299fd146d753221d357b1958e05b3ab280754131",
       "dependencies": [
         {
           "id": "Armory",

@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "J15.zip",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J15-v0.2.1/J15.zip",
-      "hash": "sha256:888bdf39317f50cfd3a8830e40042d050d68df86973360a271bb7d3927c7fee3",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J15-v0.2.2/J15.zip",
+      "hash": "sha256:ea3d5a6f3e692ba2d0af0510443147ecdaee91208afe23296a29189cbcdc8386",
       "dependencies": [
         {
           "id": "Armory",

@@ -26,12 +26,12 @@
   "artifacts": [
     {
       "fileName": "J36.zip",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J36-v0.3.0/J36.zip",
-      "hash": "sha256:eacceb2b02441570bd77ff85605508c162a86910b67c1d60f7c78dfe9e2a1359",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J36-v0.3.1/J36.zip",
+      "hash": "sha256:9d72429b708156e90593507c31746f2d3323d572fa859b151d28024549c4666b",
       "dependencies": [
         {
           "id": "Armory",

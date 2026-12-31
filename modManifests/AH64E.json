@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "AH64E.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/AH64E-v0.1.0/AH64E.zip",
-      "hash": "sha256:af181817e2c3ee0807d020a4770a6f99235700080b7913d56ba826809e10e702",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/AH64E-v0.1.1/AH64E.zip",
+      "hash": "sha256:35fbac84deed48e40a8b043794d769dec51f7848ac901f4c2e44419aefb2dbe5",
       "dependencies": [
         {
           "id": "Armory",

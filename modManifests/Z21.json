@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "Z21.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z21-v0.1.0/Z21.zip",
-      "hash": "sha256:9e5d9fc506b6242112c93bff2e68bca28cb8a81761e6bf3b1229529c0e732b8b",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Z21-v0.1.1/Z21.zip",
+      "hash": "sha256:79f8b331823fb9ca49a98650260686cdc0ea0b31183415ca15164583f3bca1fa",
       "dependencies": [
         {
           "id": "Armory",

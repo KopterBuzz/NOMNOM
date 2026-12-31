@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "MH47.zip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH47-v0.1.0/MH47.zip",
-      "hash": "sha256:75c33fbe5ed65943525e1991ab25bdf754d15bdca9e7c0857217ef0668019189",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MH47-v0.1.1/MH47.zip",
+      "hash": "sha256:2fed86ea833921b51e5d6bca9a105f1d720056e58785a196f0058724469271c4",
       "dependencies": [
         {
           "id": "Armory",

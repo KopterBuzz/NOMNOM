@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "CI109.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/CI109-v0.2.0/CI109.zip",
-      "hash": "sha256:34ec3fb033185c921f95553c8fccc619c9e02f7d1be4abbb1911d1dd5a695fb8",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/CI109-v0.2.1/CI109.zip",
+      "hash": "sha256:2c083aa50d32f8c638143fc9b2be7afc86d88a9096507b0509d79fbf92053c04",
       "dependencies": [
         {
           "id": "Armory",

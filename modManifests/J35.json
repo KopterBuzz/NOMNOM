@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "J35.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J35-v0.2.0/J35.zip",
-      "hash": "sha256:3657388679504bd786689d69a29564568598ca08cc4fc42c75e35c5c31e24671",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J35-v0.2.1/J35.zip",
+      "hash": "sha256:1b2aa82fecf31c3df32561b0709935d8b4cc8fdb1cae82bac01b5112729fcc5b",
       "dependencies": [
         {
           "id": "Armory",

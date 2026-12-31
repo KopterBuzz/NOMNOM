@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "J10C.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J10C-v0.2.0/J10C.zip",
-      "hash": "sha256:678a7200c8211c1f128317b0b7381d912cd467ca2d7ffb527a77652d90c4cb03",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/J10C-v0.2.1/J10C.zip",
+      "hash": "sha256:074770bed2cda63ce793a8540ddf3526487cc49dc1d14d65524011b0b16482af",
       "dependencies": [
         {
           "id": "Armory",
