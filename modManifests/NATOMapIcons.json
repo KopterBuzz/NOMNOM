@@ -1,0 +1,38 @@
+{
+  "id": "NATOMapIcons",
+  "displayName": "NATO Map Icons",
+  "description": "Replaces Nuclear Option's default map, target-list tab, bezel filter-button, target-camera, 2D HUD, and Physical HUD icons with 58 distinct APP-6 inspired military symbols (464 embedded 128x128 PNG sprites across 4 affiliations and 2 styles).\n\n- **Map & Target Tab:** Filled or Outline style (configurable), dedicated ground vehicle scaling, and heading rotation.\n- **HUD & Target Camera:** Always uses clean **Outline** symbology for cockpit visibility.\n- **Note:** Unofficial fan mod, not affiliated with or endorsed by NATO or Shockfront Studios.",
+  "tags": [
+    "mod",
+    "QoL",
+    "Map",
+    "HUD",
+    "Icons",
+    "UI"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/oguzdeler/NATO-Map-Icons"
+    }
+  ],
+  "authors": [
+    "oguzdeler"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "oguzdeler",
+  "githubRepoName": "NATO-Map-Icons",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NATO-Map-Icons-v1.3.0.zip",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/oguzdeler/NATO-Map-Icons/releases/download/v1.3.0/NATO-Map-Icons-v1.3.0.zip",
+      "hash": "sha256:65baa52190830d45254029c818b59e4e8cb5330f5eb17d80f7f1762d89018f75"
+    }
+  ]
+}
