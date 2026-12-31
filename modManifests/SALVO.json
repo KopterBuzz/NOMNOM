@@ -1,14 +1,14 @@
 {
   "id": "SALVO",
   "displayName": "SALVO+",
-  "description": "Back-seat Weapon Systems Officer (WSO) mod for Nuclear Option: smart salvos with [MIN..MAX] bounds, CCIP/glide-bomb lead, EW notching, IR auto-throttle, Laser PD, native 3D HUD, optional Combat Streak & Kill-Feed, and a live 20-OSB MFD console. Runs automation in singleplayer/host only and automatically switches to passive read-only mode on MP clients (strictly uses faction-observed contacts).",
+  "description": "Your automated co-pilot & WSO: you fly the aircraft while SALVO+ handles weapon selection, smart salvos, flares, ECM jamming, laser defense, and native 3D HUD markers — plus a customizable MFD console, minimap AA rings, kill-feed, and resupply tags. Full automation in SP/host; passive HUD-only mode on MP clients.",
   "tags": [
     "mod",
     "QoL",
     "HUD",
     "Gameplay"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/PlusMinusWow/SALVO/main/docs/media/mfd_ordnance.jpg",
+  "imageUrl": "https://raw.githubusercontent.com/PlusMinusWow/SALVO/main/docs/media/icon-centered.jpg",
   "urls": [
     {
       "name": "info",
