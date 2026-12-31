@@ -23,6 +23,21 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "baanish-armory-v0.9.2-nomm.zip",
+      "version": "0.9.2",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.1",
+      "downloadUrl": "https://github.com/baanish/baanish-armory/releases/download/v0.9.2/baanish-armory-v0.9.2-nomm.zip",
+      "hash": "sha256:2501d32dd81a285bab516e8ccb4c3a80061251cac512760ca454abf08fbfc39a",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "baanish-armory-v0.9.0-nomm.zip",
       "version": "0.9.0",
       "category": "preRelease",
@@ -173,5 +188,5 @@
       ]
     }
   ],
-  "downloadCount": 2990
+  "downloadCount": 3207
 }
