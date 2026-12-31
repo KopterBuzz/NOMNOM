@@ -1,0 +1,40 @@
+{
+  "id": "Nucleus",
+  "displayName": "Nucleus",
+  "description": "An extensive AI overhaul for bots. AI pilots fight smarter and find routes around threats, while an AI director for each faction plans sorties, packages, loadouts and logistics with its own budget. Only the host or server needs the mod, vanilla clients can join.",
+  "tags": [
+    "Gameplay",
+    "Server"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/croezus/nucleus/blob/master/Guide/Nucleus-Pilot-Manual.pdf"
+    },
+    {
+      "name": "discord",
+      "url": "https://discord.com/channels/1566773809032331327/1588295132300574821"
+    }
+  ],
+  "authors": [
+    "croezus",
+    "paintedblacknails"
+  ],
+  "isClientOrServer": "Server",
+  "githubOwner": "croezus",
+  "githubRepoName": "nucleus",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "Nucleus-NOMM.zip",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Nucleus-NOMM.zip",
+      "version": "1.0.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/croezus/nucleus/releases/download/v1.0.4/Nucleus-NOMM.zip",
+      "hash": "sha256:25e7dc51fcec4a1c97113a2fb9e36fb985fef214014176aca81423a6b39d1e61"
+    }
+  ]
+}
