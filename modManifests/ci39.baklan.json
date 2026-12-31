@@ -27,6 +27,19 @@
   "artifacts": [
     {
       "fileName": "CI-39_Baklan.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "addOn",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/ci-39-baklan/releases/download/v0.2.1/CI-39_Baklan.zip",
+      "hash": "sha256:7d98b30ae97b23d65cfa0a30a9354566bad31a640e7080950db27195b6f0b0e4",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "fileName": "CI-39_Baklan.zip",
       "version": "0.2.0",
       "category": "release",
       "type": "addOn",
@@ -54,5 +67,5 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 669
+  "downloadCount": 871
 }

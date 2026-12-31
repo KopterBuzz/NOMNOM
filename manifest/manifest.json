@@ -65,7 +65,7 @@
         }
       }
     ],
-    "downloadCount": 30090,
+    "downloadCount": 30143,
     "isAiAssisted": "False"
   },
   {
@@ -144,7 +144,7 @@
         }
       }
     ],
-    "downloadCount": 17340,
+    "downloadCount": 17355,
     "isAiAssisted": "False"
   },
   {
@@ -187,7 +187,7 @@
         }
       }
     ],
-    "downloadCount": 11173,
+    "downloadCount": 11185,
     "isAiAssisted": "False"
   },
   {
@@ -284,7 +284,7 @@
         ]
       }
     ],
-    "downloadCount": 9191
+    "downloadCount": 9241
   },
   {
     "id": "AceCombatReloads",
@@ -338,7 +338,7 @@
         "hash": "sha256:f41a51c3597f1b465d4c1c0f2fb2cab0481478754953deeb8971faf57666acc7"
       }
     ],
-    "downloadCount": 1242
+    "downloadCount": 1254
   },
   {
     "id": "AceOption",
@@ -427,7 +427,7 @@
         ]
       }
     ],
-    "downloadCount": 714
+    "downloadCount": 723
   },
   {
     "id": "AGR31Tenpin",
@@ -618,7 +618,7 @@
         ]
       }
     ],
-    "downloadCount": 21137,
+    "downloadCount": 21160,
     "isAiAssisted": "False"
   },
   {
@@ -652,7 +652,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 11076,
+    "downloadCount": 11083,
     "isAiAssisted": "False"
   },
   {
@@ -695,7 +695,7 @@
         "hash": "sha256:d9e7a84e89be951030e9210153f91544f32bd60883805c6da8e13073703717c9"
       }
     ],
-    "downloadCount": 129
+    "downloadCount": 139
   },
   {
     "id": "AircraftWaterSpray",
@@ -734,7 +734,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 310
+    "downloadCount": 339
   },
   {
     "id": "AircraftWaypoints",
@@ -775,7 +775,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-AircraftWaypoints/releases/download/v2.1.0/AircraftWaypoints.zip"
       }
     ],
-    "downloadCount": 3794,
+    "downloadCount": 3802,
     "isAiAssisted": "False"
   },
   {
@@ -835,7 +835,7 @@
         "hash": "bbcffdcba57d78f653a3f979ccf6c5280fc57501e8d314d032f7ea1a5ab50e9f"
       }
     ],
-    "downloadCount": 3459,
+    "downloadCount": 3469,
     "isAiAssisted": "False"
   },
   {
@@ -881,7 +881,7 @@
         "hash": "sha256:3d5f31c35999f79f86d1a4fb232ac0a347b2413a9fbaea8c3503256c1bc204fe"
       }
     ],
-    "downloadCount": 584
+    "downloadCount": 592
   },
   {
     "id": "Apex-6",
@@ -923,7 +923,7 @@
         ]
       }
     ],
-    "downloadCount": 8443,
+    "downloadCount": 8450,
     "isAiAssisted": "False"
   },
   {
@@ -1038,7 +1038,7 @@
         ]
       }
     ],
-    "downloadCount": 2375,
+    "downloadCount": 2386,
     "isAiAssisted": "False"
   },
   {
@@ -1213,7 +1213,7 @@
         ]
       }
     ],
-    "downloadCount": 756,
+    "downloadCount": 765,
     "isAiAssisted": "False"
   },
   {
@@ -1256,7 +1256,7 @@
         ]
       }
     ],
-    "downloadCount": 4078,
+    "downloadCount": 4087,
     "isAiAssisted": "False"
   },
   {
@@ -1391,7 +1391,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 3376
+    "downloadCount": 3390
   },
   {
     "id": "Armory",
@@ -1436,7 +1436,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 424
+    "downloadCount": 474
   },
   {
     "id": "Aryx_F22E_StrikeRaptor.FCS",
@@ -1973,7 +1973,7 @@
         ]
       }
     ],
-    "downloadCount": 24190,
+    "downloadCount": 24229,
     "isAiAssisted": "True"
   },
   {
@@ -2407,7 +2407,7 @@
         }
       }
     ],
-    "downloadCount": 158110,
+    "downloadCount": 158410,
     "isAiAssisted": "False"
   },
   {
@@ -2529,7 +2529,7 @@
         }
       }
     ],
-    "downloadCount": 58399,
+    "downloadCount": 58614,
     "isAiAssisted": "False"
   },
   {
@@ -2768,7 +2768,7 @@
         }
       }
     ],
-    "downloadCount": 118783,
+    "downloadCount": 119016,
     "isAiAssisted": "False"
   },
   {
@@ -3124,7 +3124,7 @@
         }
       }
     ],
-    "downloadCount": 143660,
+    "downloadCount": 143922,
     "isAiAssisted": "False"
   },
   {
@@ -3597,7 +3597,7 @@
         }
       }
     ],
-    "downloadCount": 190075,
+    "downloadCount": 190335,
     "isAiAssisted": "False"
   },
   {
@@ -3745,7 +3745,7 @@
         }
       }
     ],
-    "downloadCount": 65567,
+    "downloadCount": 65714,
     "isAiAssisted": "False"
   },
   {
@@ -3841,7 +3841,7 @@
         }
       }
     ],
-    "downloadCount": 56792,
+    "downloadCount": 56931,
     "isAiAssisted": "False"
   },
   {
@@ -3937,7 +3937,7 @@
         }
       }
     ],
-    "downloadCount": 49468,
+    "downloadCount": 49644,
     "isAiAssisted": "False"
   },
   {
@@ -4163,7 +4163,7 @@
         }
       }
     ],
-    "downloadCount": 115657,
+    "downloadCount": 115854,
     "isAiAssisted": "False"
   },
   {
@@ -4467,7 +4467,7 @@
         }
       }
     ],
-    "downloadCount": 97556,
+    "downloadCount": 97778,
     "isAiAssisted": "False"
   },
   {
@@ -4519,7 +4519,7 @@
         }
       }
     ],
-    "downloadCount": 6646,
+    "downloadCount": 6654,
     "isAiAssisted": "False"
   },
   {
@@ -4754,7 +4754,7 @@
         ]
       }
     ],
-    "downloadCount": 3207
+    "downloadCount": 3370
   },
   {
     "id": "baanish-industries",
@@ -4800,7 +4800,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 257
+    "downloadCount": 318
   },
   {
     "id": "baanish.centurion",
@@ -5051,7 +5051,7 @@
         ]
       }
     ],
-    "downloadCount": 35483,
+    "downloadCount": 35989,
     "isAiAssisted": "False"
   },
   {
@@ -5318,7 +5318,7 @@
         ]
       }
     ],
-    "downloadCount": 30768,
+    "downloadCount": 31058,
     "isAiAssisted": "False"
   },
   {
@@ -5361,7 +5361,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1868
+    "downloadCount": 1925
   },
   {
     "id": "baanish.praetor",
@@ -5502,7 +5502,7 @@
         ]
       }
     ],
-    "downloadCount": 3679
+    "downloadCount": 3794
   },
   {
     "id": "baanish.starfront",
@@ -5605,7 +5605,7 @@
         ]
       }
     ],
-    "downloadCount": 949
+    "downloadCount": 983
   },
   {
     "id": "baanish.varun",
@@ -5677,7 +5677,7 @@
         ]
       }
     ],
-    "downloadCount": 2779
+    "downloadCount": 3011
   },
   {
     "id": "BayDoorsMod",
@@ -5718,7 +5718,7 @@
         ]
       }
     ],
-    "downloadCount": 1529,
+    "downloadCount": 1536,
     "imageUrl": "https://raw.githubusercontent.com/mosdef31/NO-Bay-Doors/main/images/baydoors_icon_512.png",
     "imageHash": "e1176dd966942df347c6a1724f351eac7114295a9bfe3e05fc3dd2bcd245d293",
     "isAiAssisted": "False"
@@ -5753,7 +5753,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 4580,
+    "downloadCount": 4584,
     "isAiAssisted": "False"
   },
   {
@@ -5816,6 +5816,15 @@
     "artifacts": [
       {
         "fileName": "BetterFlares.dll",
+        "version": "1.0.1",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.4",
+        "downloadUrl": "https://github.com/WaifuLiller/BetterFlares/releases/download/v1.0.1/BetterFlares.dll",
+        "hash": "sha256:c93bcfff49299e917c611efb10e34ef5baa418f92bc34a361a3b9f0af1008656"
+      },
+      {
+        "fileName": "BetterFlares.dll",
         "version": "1.0.0",
         "category": "release",
         "type": "plugin",
@@ -5825,7 +5834,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 672
+    "downloadCount": 770
   },
   {
     "id": "BetterHUD",
@@ -5989,7 +5998,7 @@
         }
       }
     ],
-    "downloadCount": 10252,
+    "downloadCount": 10266,
     "isAiAssisted": "False"
   },
   {
@@ -6183,7 +6192,7 @@
         ]
       }
     ],
-    "downloadCount": 6403,
+    "downloadCount": 6476,
     "isAiAssisted": "False",
     "imageUrl": "https://raw.githubusercontent.com/blacknight2u/nuclear-option-f117/v0.6.4/Store/F117A-Nighthawk-NOMM.png",
     "imageHash": "174ed28bfccdf5aeb623940144b9f2c3763305f86088256fed9abf89a34f5728"
@@ -6271,7 +6280,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 237,
+    "downloadCount": 247,
     "isAiAssisted": "False"
   },
   {
@@ -6360,7 +6369,7 @@
         "hash": "sha256:d97a04ddad4d6109de624329e0f61cf2d7624f67cdef57b087836c020bfc24df"
       }
     ],
-    "downloadCount": 2602
+    "downloadCount": 2642
   },
   {
     "id": "blueprinter.hydra",
@@ -6423,7 +6432,7 @@
     ],
     "isClientOrServer": "Both",
     "isAiAssisted": "False",
-    "downloadCount": 7589
+    "downloadCount": 7689
   },
   {
     "id": "blueprinter.kestrel",
@@ -6506,7 +6515,7 @@
         }
       }
     ],
-    "downloadCount": 62949,
+    "downloadCount": 63014,
     "isAiAssisted": "False"
   },
   {
@@ -6587,7 +6596,7 @@
         }
       }
     ],
-    "downloadCount": 53220,
+    "downloadCount": 53392,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -6819,7 +6828,7 @@
         }
       }
     ],
-    "downloadCount": 71784,
+    "downloadCount": 71825,
     "isAiAssisted": "False"
   },
   {
@@ -6981,7 +6990,7 @@
         }
       }
     ],
-    "downloadCount": 3412,
+    "downloadCount": 3460,
     "isAiAssisted": "False"
   },
   {
@@ -7029,7 +7038,7 @@
         "hash": "sha256:6212e8d17a925ceb4c08c44aa45aa3293bc75a6867c57cb3ae6f99f167e09df4"
       }
     ],
-    "downloadCount": 1680,
+    "downloadCount": 1704,
     "imageUrl": "https://raw.githubusercontent.com/the-cat-d/CCIPNukeArm/refs/heads/master/Assets/modIcon.png",
     "imageHash": "5e0881ced4b17bc76493d89ed3703a5606dd2ef261f50faa5b4d3ddb8ee43bc2"
   },
@@ -7074,7 +7083,7 @@
         "hash": "sha256:6dee4b2501f10dc0339f4e3aa577341c5bb12aebe858a173c1f5333984949f94"
       }
     ],
-    "downloadCount": 1517,
+    "downloadCount": 1528,
     "isAiAssisted": "False"
   },
   {
@@ -7157,7 +7166,7 @@
         "hash": "sha256:3097cf591bfeea1099ff3a5e2bb61ed64a88a4221174d2f80e8a9d6705edeff4"
       }
     ],
-    "downloadCount": 3724,
+    "downloadCount": 3741,
     "isAiAssisted": "False"
   },
   {
@@ -7208,7 +7217,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 2353
+    "downloadCount": 2393
   },
   {
     "id": "cah621.behemoth",
@@ -7316,7 +7325,7 @@
       }
     ],
     "releaseAssetName": "CAH621_Behemoth.zip",
-    "downloadCount": 3085
+    "downloadCount": 3235
   },
   {
     "id": "CameraPresets",
@@ -7349,7 +7358,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1249,
+    "downloadCount": 1253,
     "isAiAssisted": "False"
   },
   {
@@ -7391,7 +7400,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 3059,
+    "downloadCount": 3067,
     "isAiAssisted": "False"
   },
   {
@@ -7456,7 +7465,7 @@
         "hash": "sha256:9822762fb8d53880f52a103cce7cd6b22c009c4978414f585ff24db26c705368"
       }
     ],
-    "downloadCount": 724
+    "downloadCount": 751
   },
   {
     "id": "CarrierCatapultLab",
@@ -7498,7 +7507,7 @@
         "downloadUrl": "https://github.com/Patty5-Games/JuggernautClassCarrier/releases/download/v1.0.0/CarrierCatapultLab.dll"
       }
     ],
-    "downloadCount": 325
+    "downloadCount": 345
   },
   {
     "id": "ChaseCamPlus",
@@ -7533,7 +7542,7 @@
         "hash": "sha256:259cd6f69804b68691e20a4e41800db32c5f4daab85e44358b25b0c1221672cf"
       }
     ],
-    "downloadCount": 1379,
+    "downloadCount": 1387,
     "isAiAssisted": "False"
   },
   {
@@ -7610,7 +7619,7 @@
         ]
       }
     ],
-    "downloadCount": 927
+    "downloadCount": 948
   },
   {
     "id": "ChicanePusherLab",
@@ -7756,7 +7765,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 2915,
+    "downloadCount": 2923,
     "isAiAssisted": "False"
   },
   {
@@ -7818,7 +7827,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 3020,
+    "downloadCount": 3030,
     "isAiAssisted": "False"
   },
   {
@@ -7853,7 +7862,7 @@
         "hash": "sha256:08b7cd5ce9a8688de7c3acc4832288a03f4f654de405aadf204283fb03ef75b1"
       }
     ],
-    "downloadCount": 1994,
+    "downloadCount": 2000,
     "isAiAssisted": "False"
   },
   {
@@ -7917,7 +7926,7 @@
         }
       }
     ],
-    "downloadCount": 14057,
+    "downloadCount": 14081,
     "isAiAssisted": "False"
   },
   {
@@ -7949,6 +7958,19 @@
     "artifacts": [
       {
         "fileName": "CI-39_Baklan.zip",
+        "version": "0.2.1",
+        "category": "release",
+        "type": "addOn",
+        "gameVersion": "0.35.4",
+        "downloadUrl": "https://github.com/napalmigel/ci-39-baklan/releases/download/v0.2.1/CI-39_Baklan.zip",
+        "hash": "sha256:7d98b30ae97b23d65cfa0a30a9354566bad31a640e7080950db27195b6f0b0e4",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      },
+      {
+        "fileName": "CI-39_Baklan.zip",
         "version": "0.2.0",
         "category": "release",
         "type": "addOn",
@@ -7976,7 +7998,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 669
+    "downloadCount": 871
   },
   {
     "id": "CinemaCinematicCameraMode",
@@ -8010,7 +8032,7 @@
         "hash": "sha256:35E33A486136EE56648AA7292D2EC0700AD596BEDE8FE60B6B23E72CA99CEC40"
       }
     ],
-    "downloadCount": 130
+    "downloadCount": 135
   },
   {
     "id": "Circuit-Breaker",
@@ -8068,7 +8090,7 @@
         ]
       }
     ],
-    "downloadCount": 2399,
+    "downloadCount": 2409,
     "isAiAssisted": "False"
   },
   {
@@ -8153,7 +8175,7 @@
         "hash": "sha256:d3ee7cf5ad244ee6545df1d87ac2f3e410193c7dee660e575580c60b4b0230e8"
       }
     ],
-    "downloadCount": 1589
+    "downloadCount": 1607
   },
   {
     "id": "codyrm2014.lah38goshawk",
@@ -8192,7 +8214,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 2316
+    "downloadCount": 2338
   },
   {
     "id": "com.basicGrowl",
@@ -8276,7 +8298,7 @@
         "hash": "sha256:837dfb023b5ba23d8ac9683ec23b03b3d6a7d35c3e2c4ed97ac9cd9187baca13"
       }
     ],
-    "downloadCount": 7025,
+    "downloadCount": 7035,
     "isAiAssisted": "False"
   },
   {
@@ -8432,7 +8454,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 2579,
+    "downloadCount": 2595,
     "imageUrl": "https://raw.githubusercontent.com/Big-LouDE/NOTacMap/63b7a4b1dde6dca567f041b475d57cd90fcdfcc9/thunderstore/icon.png",
     "imageHash": "35a9158bc20b9daec9481fc6b623b9456ce7bd34e7be6e605eacc251c2a71359",
     "isAiAssisted": "False"
@@ -8496,7 +8518,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 1731,
+    "downloadCount": 1743,
     "isAiAssisted": "False"
   },
   {
@@ -8544,7 +8566,7 @@
         "hash": "sha256:a8eb2977c421c0082fbfe7ba78d959ee52c54dc3d5e2919a04e9db8cae0736fc"
       }
     ],
-    "downloadCount": 461
+    "downloadCount": 471
   },
   {
     "id": "com.darkskies.factiongate",
@@ -8605,7 +8627,7 @@
         ]
       }
     ],
-    "downloadCount": 192
+    "downloadCount": 200
   },
   {
     "id": "com.dsr.nors",
@@ -8737,7 +8759,7 @@
         "hash": "sha256:4b4211b339eda6c48142bcf9c190ed322acf3cfe2fefdfa3898af379e82dbd47"
       }
     ],
-    "downloadCount": 5773,
+    "downloadCount": 5782,
     "imageUrl": "https://raw.githubusercontent.com/NORehabRocket/NORS---Nuclear-Option-Radio-System/refs/heads/main/icon.png",
     "imageHash": "ea6fda81798f846fbadea9cb6dc55b305277a4418686006cba39100476597a94",
     "isAiAssisted": "False"
@@ -8782,7 +8804,7 @@
         "hash": "sha256:03858353393143de47bf3043910129e803458de6c80fac29b1b3c8f7a868f5ef"
       }
     ],
-    "downloadCount": 3707,
+    "downloadCount": 3708,
     "isAiAssisted": "False"
   },
   {
@@ -8853,7 +8875,7 @@
         "hash": "sha256:1ce74fc011e60199c4f98ca8c05d154e5be21470e0ebc336097890ac9f49a4da"
       }
     ],
-    "downloadCount": 6240,
+    "downloadCount": 6254,
     "isAiAssisted": "False"
   },
   {
@@ -8939,7 +8961,7 @@
         ]
       }
     ],
-    "downloadCount": 2546,
+    "downloadCount": 2555,
     "isAiAssisted": "False"
   },
   {
@@ -8995,7 +9017,7 @@
         ]
       }
     ],
-    "downloadCount": 3383,
+    "downloadCount": 3391,
     "isAiAssisted": "False"
   },
   {
@@ -9066,7 +9088,7 @@
         ]
       }
     ],
-    "downloadCount": 7843,
+    "downloadCount": 7857,
     "isAiAssisted": "False"
   },
   {
@@ -9109,7 +9131,7 @@
         "hash": "sha256:24b75fbcd9b8e930f3edfde6879549d72d90b9083d7a386a9305d4c3e9dc6635"
       }
     ],
-    "downloadCount": 2240,
+    "downloadCount": 2249,
     "isAiAssisted": "False"
   },
   {
@@ -9149,7 +9171,7 @@
         ]
       }
     ],
-    "downloadCount": 767,
+    "downloadCount": 771,
     "isAiAssisted": "False"
   },
   {
@@ -9223,7 +9245,7 @@
         ]
       }
     ],
-    "downloadCount": 905,
+    "downloadCount": 913,
     "isAiAssisted": "False"
   },
   {
@@ -9275,7 +9297,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 4796,
+    "downloadCount": 4801,
     "isAiAssisted": "False"
   },
   {
@@ -9303,6 +9325,21 @@
     "isAiAssisted": "True",
     "releaseAssetName": "OpenPlane-nomm.zip",
     "artifacts": [
+      {
+        "fileName": "OpenPlane-nomm.zip",
+        "version": "0.2.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.3",
+        "downloadUrl": "https://github.com/metasprojects/OpenPlane/releases/download/v0.2.5/OpenPlane-nomm.zip",
+        "hash": "sha256:e31fd1247c8f023dccc2f993349f7137ad285bb75592e8a953482dce8be2caee",
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.2"
+          }
+        ]
+      },
       {
         "fileName": "OpenPlane-nomm.zip",
         "version": "0.2.4",
@@ -9409,7 +9446,7 @@
         ]
       }
     ],
-    "downloadCount": 1113
+    "downloadCount": 1126
   },
   {
     "id": "com.minec.bote2082compat",
@@ -9468,7 +9505,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 2767
+    "downloadCount": 2775
   },
   {
     "id": "com.minec.CameraImprovements",
@@ -9501,7 +9538,7 @@
         "hash": "sha256:ceca2a5c7c816187da113d34dd6d07c2903ddedac0f5f8deefd03388d916b5ef"
       }
     ],
-    "downloadCount": 461,
+    "downloadCount": 466,
     "isAiAssisted": "False"
   },
   {
@@ -9551,7 +9588,7 @@
         ]
       }
     ],
-    "downloadCount": 359,
+    "downloadCount": 369,
     "isAiAssisted": "False"
   },
   {
@@ -9592,7 +9629,7 @@
         ]
       }
     ],
-    "downloadCount": 140,
+    "downloadCount": 144,
     "isAiAssisted": "False"
   },
   {
@@ -9669,7 +9706,7 @@
         ]
       }
     ],
-    "downloadCount": 7959,
+    "downloadCount": 7970,
     "isAiAssisted": "False"
   },
   {
@@ -9746,7 +9783,7 @@
         ]
       }
     ],
-    "downloadCount": 7193,
+    "downloadCount": 7203,
     "isAiAssisted": "False"
   },
   {
@@ -9838,7 +9875,7 @@
         ]
       }
     ],
-    "downloadCount": 11389,
+    "downloadCount": 11402,
     "isAiAssisted": "False"
   },
   {
@@ -9945,7 +9982,7 @@
         ]
       }
     ],
-    "downloadCount": 12410,
+    "downloadCount": 12426,
     "isAiAssisted": "False"
   },
   {
@@ -10100,7 +10137,7 @@
         "hash": "sha256:c5acfa50210aca58ff226b9a07c82f11aed14553c97a31b8d5042862ab0ee1eb"
       }
     ],
-    "downloadCount": 171701,
+    "downloadCount": 171996,
     "isAiAssisted": "False"
   },
   {
@@ -10170,7 +10207,7 @@
         "category": "release"
       }
     ],
-    "downloadCount": 4406,
+    "downloadCount": 4414,
     "isAiAssisted": "False"
   },
   {
@@ -10204,7 +10241,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 7075,
+    "downloadCount": 7082,
     "isAiAssisted": "False"
   },
   {
@@ -10244,7 +10281,7 @@
         ]
       }
     ],
-    "downloadCount": 1984,
+    "downloadCount": 1989,
     "isAiAssisted": "False"
   },
   {
@@ -10286,7 +10323,7 @@
         "hash": "sha256:9306a73e73b2376b69096bc7bbad5b0a81e605f104a10c96755735e0c38bd919"
       }
     ],
-    "downloadCount": 5477,
+    "downloadCount": 5491,
     "isAiAssisted": "False"
   },
   {
@@ -10330,7 +10367,7 @@
         ]
       }
     ],
-    "downloadCount": 60
+    "downloadCount": 64
   },
   {
     "id": "com.ruwing.nuclearoption",
@@ -10398,7 +10435,7 @@
         ]
       }
     ],
-    "downloadCount": 107
+    "downloadCount": 117
   },
   {
     "id": "com.rvaleworks.al62.goliath",
@@ -10442,7 +10479,7 @@
         "hash": "sha256:2e7763586468b19111232be6368a9f252cf1af169c7c8c48818d29282124ac37"
       }
     ],
-    "downloadCount": 1450
+    "downloadCount": 1547
   },
   {
     "id": "com.rvaleworks.kr74",
@@ -10494,7 +10531,7 @@
         "hash": "sha256:fde3cf5c9ae7f14b8a16fce3cc8d79cd5b65998f8864069fedaf2bda4dcb24a2"
       }
     ],
-    "downloadCount": 468
+    "downloadCount": 607
   },
   {
     "id": "com.rvaleworks.pala.iads",
@@ -10548,7 +10585,7 @@
         "hash": "sha256:166ef8f53d14d1ef39eca709a2d09c5149d5a921ed471724e8812681cf16d743"
       }
     ],
-    "downloadCount": 416
+    "downloadCount": 442
   },
   {
     "id": "com.rvaleworks.vl62.goliath",
@@ -10601,7 +10638,7 @@
         "hash": "sha256:eb8fff7a971f5ef80e76d8b6cfeb5f6bcf6d9b4cd69950079a99efeadc39c4d7"
       }
     ],
-    "downloadCount": 3177
+    "downloadCount": 3296
   },
   {
     "id": "com.scramd.nuclearboxselect",
@@ -10651,7 +10688,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 70
+    "downloadCount": 79
   },
   {
     "id": "com.scramd.nuclearchat",
@@ -10695,7 +10732,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 43
+    "downloadCount": 51
   },
   {
     "id": "com.scramd.nucleardualsense",
@@ -10730,6 +10767,15 @@
     "artifacts": [
       {
         "fileName": "NuclearDualSense.zip",
+        "version": "0.1.5",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.4",
+        "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearDualSense-v0.1.5/NuclearDualSense.zip",
+        "hash": "sha256:ce7751169dce2a477e54d551bac058431814ca8f98bfecdd4fc633ee9426dfe9"
+      },
+      {
+        "fileName": "NuclearDualSense.zip",
         "version": "0.1.4",
         "category": "release",
         "type": "plugin",
@@ -10739,7 +10785,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 29
+    "downloadCount": 36
   },
   {
     "id": "com.scramd.nuclearhold",
@@ -10783,7 +10829,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 83
+    "downloadCount": 92
   },
   {
     "id": "com.scramd.nuclearinfantry",
@@ -10826,7 +10872,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 147
+    "downloadCount": 159
   },
   {
     "id": "dani.AH31Kukri",
@@ -10897,7 +10943,7 @@
         "hash": "sha256:1a396e7c9474a7b20333e1b1efb0c34eacedff9b57923ce6e67e680aac6cb014"
       }
     ],
-    "downloadCount": 26671,
+    "downloadCount": 26730,
     "isAiAssisted": "False"
   },
   {
@@ -10934,7 +10980,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 8098
+    "downloadCount": 8135
   },
   {
     "id": "DeepStrike",
@@ -10971,7 +11017,7 @@
         "hash": "sha256:8600f7aecfb69e9d7103a69f74ec43f40f559cf8faa5a4500ccb1c8ef3e81272"
       }
     ],
-    "downloadCount": 144
+    "downloadCount": 158
   },
   {
     "id": "DelamereAerospace_weapons_pack",
@@ -11009,7 +11055,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 5092
+    "downloadCount": 5101
   },
   {
     "id": "dev.dikka.nuclearconnectivity",
@@ -11105,7 +11151,7 @@
         "hash": "sha256:0511ebb64fd6da8fef8780c4dcd81d8b9bc7e54d203ac55503b0813fe22c022b"
       }
     ],
-    "downloadCount": 305,
+    "downloadCount": 309,
     "isAiAssisted": "True"
   },
   {
@@ -11211,7 +11257,7 @@
         "hash": "sha256:1f572f62540d4cc7da88bf4555930330cc2540c323c64368f1fb53f29fa2a285"
       }
     ],
-    "downloadCount": 345,
+    "downloadCount": 355,
     "isAiAssisted": "True"
   },
   {
@@ -11309,7 +11355,7 @@
         "hash": "sha256:e6ae546f635beb2e37b8b2fc6e193689eb39cb13c46d8a1861f6e6ed0cd637bd"
       }
     ],
-    "downloadCount": 3859,
+    "downloadCount": 3870,
     "isAiAssisted": "True"
   },
   {
@@ -11416,7 +11462,7 @@
         "hash": "sha256:7735bd4cda0cd26193a39b7e7bef67eb83ab4eaedec36eef452a56f640bdbd16"
       }
     ],
-    "downloadCount": 1758,
+    "downloadCount": 1788,
     "isAiAssisted": "True"
   },
   {
@@ -11477,7 +11523,7 @@
         "hash": "sha256:e834ad02cfee34de3c256f215b2630c3fc3a93940fe02e9451bc8f3e880dc44c"
       }
     ],
-    "downloadCount": 317,
+    "downloadCount": 325,
     "isAiAssisted": "True"
   },
   {
@@ -11521,7 +11567,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 35
+    "downloadCount": 40
   },
   {
     "id": "dev.dikka.nuclearmapmarkings",
@@ -11582,7 +11628,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1494
+    "downloadCount": 1507
   },
   {
     "id": "dev.dikka.nuclearmappan",
@@ -11634,7 +11680,7 @@
         "hash": "sha256:57ed0c2c3a0577d437f3de4cebc859ed4d81f856e5c49935037e780d2b103d98"
       }
     ],
-    "downloadCount": 297
+    "downloadCount": 305
   },
   {
     "id": "dev.dikka.nuclearmapplayernames",
@@ -11741,7 +11787,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1342
+    "downloadCount": 1348
   },
   {
     "id": "dev.dikka.nuclearmaptrails",
@@ -11847,7 +11893,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 843
+    "downloadCount": 855
   },
   {
     "id": "dev.dikka.nuclearmfdweapons",
@@ -11936,7 +11982,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 966
+    "downloadCount": 976
   },
   {
     "id": "dev.dikka.nuclearminimap",
@@ -12052,7 +12098,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1002
+    "downloadCount": 1015
   },
   {
     "id": "dev.dikka.nuclearnightvision",
@@ -12114,7 +12160,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 760
+    "downloadCount": 775
   },
   {
     "id": "dev.dikka.nuclearsatellitemap",
@@ -12184,7 +12230,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1442
+    "downloadCount": 1452
   },
   {
     "id": "dev.dikka.nuclearsounds",
@@ -12263,7 +12309,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 815
+    "downloadCount": 823
   },
   {
     "id": "dev.dikka.nuclearspectator",
@@ -12343,7 +12389,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 535
+    "downloadCount": 548
   },
   {
     "id": "dev.dikka.nucleartargeting",
@@ -12449,7 +12495,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 597
+    "downloadCount": 609
   },
   {
     "id": "dev.dikka.nucleartrackage",
@@ -12555,7 +12601,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 1945
+    "downloadCount": 1960
   },
   {
     "id": "dev.dikka.nuclearunits",
@@ -12652,7 +12698,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 671
+    "downloadCount": 678
   },
   {
     "id": "emptiedbankz.r3play",
@@ -12738,7 +12784,7 @@
         "hash": "sha256:9cf452e1aac08961c79f5528667817a9f1321149d3fc7d6b3f58568828d53c51"
       }
     ],
-    "downloadCount": 81
+    "downloadCount": 99
   },
   {
     "id": "evictor.a55b",
@@ -12769,6 +12815,25 @@
     "autoUpdateArtifacts": "True",
     "isAiAssisted": "True",
     "artifacts": [
+      {
+        "fileName": "A-55B_Evictor_1.0.8.dll",
+        "version": "1.0.8",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.4",
+        "downloadUrl": "https://github.com/MangoHabanero99/A55B-Evictor/releases/download/1.0.8/A-55B_Evictor_1.0.8.dll",
+        "hash": "sha256:7752fdf659129f0bf9647e24cdb4bc0eaf5dc5dbdf4c7fb7d8ae64db241b9ac9",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.2"
+          }
+        ]
+      },
       {
         "fileName": "A-55B_Evictor_1.0.7.dll",
         "version": "1.0.7",
@@ -12979,7 +13044,7 @@
         ]
       }
     ],
-    "downloadCount": 12968
+    "downloadCount": 13190
   },
   {
     "id": "F16VaporTuner",
@@ -13023,7 +13088,7 @@
         ]
       }
     ],
-    "downloadCount": 20286,
+    "downloadCount": 20308,
     "isAiAssisted": "False"
   },
   {
@@ -13080,7 +13145,7 @@
         "hash": "sha256:0c17f81009bd4877386db09fabe6e1bfea5ccaf3ecbabfe016fce206336ec5e8"
       }
     ],
-    "downloadCount": 5797
+    "downloadCount": 5927
   },
   {
     "id": "FighterAmmoExpanded",
@@ -13130,7 +13195,7 @@
         }
       }
     ],
-    "downloadCount": 4291,
+    "downloadCount": 4303,
     "isAiAssisted": "False"
   },
   {
@@ -13189,7 +13254,7 @@
         "downloadUrl": "https://github.com/9138noms/FrontlineMap/releases/download/v1.2.1/FrontlineMap.dll"
       }
     ],
-    "downloadCount": 21423,
+    "downloadCount": 21442,
     "isAiAssisted": "False"
   },
   {
@@ -13864,7 +13929,7 @@
       }
     ],
     "releaseTagPrefix": "fs20-v",
-    "downloadCount": 24093
+    "downloadCount": 24219
   },
   {
     "id": "FS41JammingPod",
@@ -13910,7 +13975,7 @@
         ]
       }
     ],
-    "downloadCount": 2973,
+    "downloadCount": 2980,
     "isAiAssisted": "False"
   },
   {
@@ -13974,7 +14039,7 @@
         ]
       }
     ],
-    "downloadCount": 3958
+    "downloadCount": 4110
   },
   {
     "id": "FunnelGunSightMod",
@@ -14078,7 +14143,7 @@
         "hash": "sha256:4f8491978cc99c9bdd0c5be8a2e351613f8f0e34887c3954b852ef536ca00676"
       }
     ],
-    "downloadCount": 15644,
+    "downloadCount": 15662,
     "isAiAssisted": "False"
   },
   {
@@ -14144,6 +14209,15 @@
     "artifacts": [
       {
         "fileName": "GamepadOverhaul.dll",
+        "version": "0.13.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/GamepadOverhaul/releases/download/v0.13.0/GamepadOverhaul.dll",
+        "hash": "sha256:4659f7914e867c6d32827870a8a5c3f13bcac5e9cafb2c81ef662f6cfcc361a4"
+      },
+      {
+        "fileName": "GamepadOverhaul.dll",
         "version": "0.12.0",
         "category": "release",
         "type": "plugin",
@@ -14170,7 +14244,7 @@
         "hash": "sha256:8658ab66e1ac55d759a6de6a0fd47d68f1b8c56e9ad275667f75f22fd7440a7a"
       }
     ],
-    "downloadCount": 194
+    "downloadCount": 215
   },
   {
     "id": "GearHotkeys",
@@ -14227,7 +14301,7 @@
         ]
       }
     ],
-    "downloadCount": 235
+    "downloadCount": 243
   },
   {
     "id": "gen_groundex1",
@@ -14293,7 +14367,7 @@
         ]
       }
     ],
-    "downloadCount": 1386
+    "downloadCount": 1402
   },
   {
     "id": "GimbalDisplay",
@@ -14331,7 +14405,7 @@
         "hash": "sha256:3c35928d93ecf7ff7a5a371b7dabb9296f8e4fcd63a6f8bf3fdda2a4803f4598"
       }
     ],
-    "downloadCount": 107
+    "downloadCount": 111
   },
   {
     "id": "GroundControlFactions",
@@ -14404,7 +14478,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 889
+    "downloadCount": 904
   },
   {
     "id": "GroundControlRts",
@@ -14566,7 +14640,7 @@
         ]
       }
     ],
-    "downloadCount": 13770,
+    "downloadCount": 13849,
     "isAiAssisted": "False"
   },
   {
@@ -14686,7 +14760,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 475
+    "downloadCount": 485
   },
   {
     "id": "HammerheadEyeball",
@@ -14722,7 +14796,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 713
+    "downloadCount": 719
   },
   {
     "id": "HammerheadKamikaze",
@@ -14813,7 +14887,7 @@
         "hash": "sha256:efe92c1fd80ea9d8c05acc65abc80bcc3b6f587e3ee45e41d6d17d858b696e7d"
       }
     ],
-    "downloadCount": 1711
+    "downloadCount": 1734
   },
   {
     "id": "HangarPresets",
@@ -14851,7 +14925,7 @@
         "hash": "sha256:ea95d976e2cf4b590fedc279286e1aed5d45fc1b29e93ed6d58a5c24b3e7663f"
       }
     ],
-    "downloadCount": 84
+    "downloadCount": 92
   },
   {
     "id": "HeavyHangar",
@@ -14903,7 +14977,7 @@
         }
       }
     ],
-    "downloadCount": 3042,
+    "downloadCount": 3052,
     "isAiAssisted": "False"
   },
   {
@@ -15001,7 +15075,7 @@
         "hash": "sha256:faf5751ea4b29c36bf641aeef829041a3f66cb73880a644e2ba370f08f1e5722"
       }
     ],
-    "downloadCount": 4916
+    "downloadCount": 5203
   },
   {
     "id": "HeliBinds",
@@ -15035,7 +15109,7 @@
         "hash": "sha256:9a052051a0d563ea1b76fefa60d7ef51cf0721e0cafc58ec189832df1c867b54"
       }
     ],
-    "downloadCount": 178,
+    "downloadCount": 182,
     "isAiAssisted": "False"
   },
   {
@@ -15206,7 +15280,7 @@
         }
       }
     ],
-    "downloadCount": 11477
+    "downloadCount": 11542
   },
   {
     "id": "highfleet_ru_voice",
@@ -15300,7 +15374,7 @@
         ]
       }
     ],
-    "downloadCount": 357
+    "downloadCount": 370
   },
   {
     "id": "HorusMod",
@@ -15421,7 +15495,7 @@
         "hash": "sha256:f6414b84d1df84c691cdb80fa9db75cce592e066d66fe807e9e379f36449c5fe"
       }
     ],
-    "downloadCount": 5385,
+    "downloadCount": 5407,
     "isAiAssisted": "False"
   },
   {
@@ -15478,7 +15552,7 @@
         ]
       }
     ],
-    "downloadCount": 2881,
+    "downloadCount": 2893,
     "isAiAssisted": "False"
   },
   {
@@ -15524,7 +15598,7 @@
         "hash": "sha256:9e4613520c9578ca6dcffbc652e6937fbe42e3b938d52178e078bdf19cd75f12"
       }
     ],
-    "downloadCount": 381
+    "downloadCount": 396
   },
   {
     "id": "IbisDoorGunToggle",
@@ -15648,7 +15722,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 4024,
+    "downloadCount": 4032,
     "isAiAssisted": "False"
   },
   {
@@ -15754,7 +15828,7 @@
         "hash": "sha256:10641980a6526e6a49c83b12b8b6acfcb526135e27c7d32d7885b698fd87d86f"
       }
     ],
-    "downloadCount": 3307,
+    "downloadCount": 3315,
     "isAiAssisted": "False"
   },
   {
@@ -15936,7 +16010,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 6795,
+    "downloadCount": 6815,
     "isAiAssisted": "True"
   },
   {
@@ -15982,7 +16056,7 @@
         "hash": "sha256:158f4a698099180a09c3e693d5a12f18b3d95cc2db6639cdd27003c1f7ad04e4"
       }
     ],
-    "downloadCount": 109
+    "downloadCount": 119
   },
   {
     "id": "infpdev.autolevel",
@@ -16041,7 +16115,7 @@
         "hash": "sha256:2d1d23a93f55cdbc089ce3849903cf10fa516188cf6125fc90d76163d3d157b8"
       }
     ],
-    "downloadCount": 206
+    "downloadCount": 250
   },
   {
     "id": "IronjawSound",
@@ -16192,7 +16266,7 @@
         ]
       }
     ],
-    "downloadCount": 12328,
+    "downloadCount": 12354,
     "isAiAssisted": "False"
   },
   {
@@ -16226,7 +16300,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 897,
+    "downloadCount": 901,
     "isAiAssisted": "False"
   },
   {
@@ -16516,7 +16590,7 @@
         "hash": "sha256:0d9259e3a62a66777318d4caa21b6c240e371aa32244cdb21b87f14ea06edd71"
       }
     ],
-    "downloadCount": 8597
+    "downloadCount": 8794
   },
   {
     "id": "jpt.crashlab",
@@ -16583,7 +16657,7 @@
         "hash": "sha256:bcc990c10b0a49c98eea292d686de77bf09b0b1c0678b61098813593f636321e"
       }
     ],
-    "downloadCount": 39
+    "downloadCount": 49
   },
   {
     "id": "jpt.groundunits",
@@ -16830,7 +16904,7 @@
         ]
       }
     ],
-    "downloadCount": 2152
+    "downloadCount": 2192
   },
   {
     "id": "k_HLT_TBM",
@@ -16872,7 +16946,7 @@
         }
       }
     ],
-    "downloadCount": 2220,
+    "downloadCount": 2224,
     "isAiAssisted": "False"
   },
   {
@@ -16929,7 +17003,7 @@
         }
       }
     ],
-    "downloadCount": 4540,
+    "downloadCount": 4552,
     "isAiAssisted": "False"
   },
   {
@@ -17001,7 +17075,7 @@
         "hash": "sha256:571ad2daa961de9cdd9c56df23a983369ed06423452306433c410ddb331e8b50"
       }
     ],
-    "downloadCount": 16666,
+    "downloadCount": 16708,
     "isAiAssisted": "False"
   },
   {
@@ -17081,7 +17155,7 @@
         }
       }
     ],
-    "downloadCount": 50488,
+    "downloadCount": 50513,
     "isAiAssisted": "False"
   },
   {
@@ -17148,7 +17222,7 @@
         ]
       }
     ],
-    "downloadCount": 2885
+    "downloadCount": 2961
   },
   {
     "id": "KestrelCompatibility",
@@ -17189,7 +17263,7 @@
         ]
       }
     ],
-    "downloadCount": 2253,
+    "downloadCount": 2257,
     "isAiAssisted": "True"
   },
   {
@@ -17312,7 +17386,7 @@
         "hash": "sha256:1cb21af1577180fcaec008f70bc9ca2e191de79335fed9817c64463e2d5b4a8c"
       }
     ],
-    "downloadCount": 19795,
+    "downloadCount": 19815,
     "isAiAssisted": "False"
   },
   {
@@ -17351,7 +17425,7 @@
         "hash": "sha256:e31a98e31a1d72d07a8d1f8edfa7fd6f5c9cafe69142c876208156f9891cc6fb"
       }
     ],
-    "downloadCount": 180
+    "downloadCount": 187
   },
   {
     "id": "KR-EW.67",
@@ -17384,7 +17458,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 9017,
+    "downloadCount": 9027,
     "isAiAssisted": "False"
   },
   {
@@ -17516,7 +17590,7 @@
         "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
       }
     ],
-    "downloadCount": 6459
+    "downloadCount": 6598
   },
   {
     "id": "kuznia.arsenal",
@@ -17584,7 +17658,7 @@
       }
     ],
     "releaseAssetName": "Kuznia_Arsenal.zip",
-    "downloadCount": 1724
+    "downloadCount": 1797
   },
   {
     "id": "LaserRocketFix",
@@ -17616,7 +17690,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 15221,
+    "downloadCount": 15234,
     "isAiAssisted": "False"
   },
   {
@@ -17650,7 +17724,7 @@
         "hash": "sha256:b0605039b15a30db94fd09db162d37bad009981e363dcde84fcb67d6fbfa35b8"
       }
     ],
-    "downloadCount": 476,
+    "downloadCount": 484,
     "isAiAssisted": "False"
   },
   {
@@ -17688,7 +17762,7 @@
         "hash": "sha256:e76205c16a5a5b58d6d8efdf668cc135783f6de2b00b38e0b6728e09ecc29a89"
       }
     ],
-    "downloadCount": 133
+    "downloadCount": 146
   },
   {
     "id": "leo.no.infantry",
@@ -17860,7 +17934,7 @@
         ]
       }
     ],
-    "downloadCount": 3601
+    "downloadCount": 3807
   },
   {
     "id": "leo.nuclearoption.editortools",
@@ -17906,7 +17980,7 @@
         "hash": "sha256:6071da1252e67ccc11460426dc31d0cd71d78b568cfa9bf5fa7a5a491057dfc9"
       }
     ],
-    "downloadCount": 68
+    "downloadCount": 72
   },
   {
     "id": "leo.nuclearoption.missionmodchecker",
@@ -17961,7 +18035,7 @@
         "hash": "sha256:b9d2ecae0ae86eb29d18f421f58939ecb520a77ec551e1ae5e43932542fa77a4"
       }
     ],
-    "downloadCount": 243
+    "downloadCount": 254
   },
   {
     "id": "LittleOwl.GroundZero",
@@ -18111,7 +18185,7 @@
         ]
       }
     ],
-    "downloadCount": 1312
+    "downloadCount": 1396
   },
   {
     "id": "LittleOwl",
@@ -18292,7 +18366,7 @@
         ]
       }
     ],
-    "downloadCount": 8623
+    "downloadCount": 8710
   },
   {
     "id": "LiveryDownloader",
@@ -18325,7 +18399,7 @@
         "hash": "sha256:3632f0ebf44e752a506526c95b5cd244356abce8318cb6868f925755b5c08f81"
       }
     ],
-    "downloadCount": 5383,
+    "downloadCount": 5393,
     "isAiAssisted": "False"
   },
   {
@@ -18487,7 +18561,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 12843,
+    "downloadCount": 12860,
     "isAiAssisted": "False"
   },
   {
@@ -18548,7 +18622,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1005,
+    "downloadCount": 1013,
     "isAiAssisted": "False"
   },
   {
@@ -18897,7 +18971,7 @@
         ]
       }
     ],
-    "downloadCount": 1261,
+    "downloadCount": 1269,
     "isAiAssisted": "False"
   },
   {
@@ -19246,7 +19320,7 @@
         ]
       }
     ],
-    "downloadCount": 1186,
+    "downloadCount": 1194,
     "isAiAssisted": "False"
   },
   {
@@ -19649,7 +19723,7 @@
         ]
       }
     ],
-    "downloadCount": 938,
+    "downloadCount": 947,
     "isAiAssisted": "False"
   },
   {
@@ -20160,7 +20234,7 @@
         ]
       }
     ],
-    "downloadCount": 2041,
+    "downloadCount": 2050,
     "isAiAssisted": "False"
   },
   {
@@ -20509,7 +20583,7 @@
         ]
       }
     ],
-    "downloadCount": 390,
+    "downloadCount": 398,
     "isAiAssisted": "False"
   },
   {
@@ -20579,7 +20653,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 329,
+    "downloadCount": 337,
     "isAiAssisted": "False"
   },
   {
@@ -20668,7 +20742,7 @@
         "hash": "sha256:E78F676FA04AB9F3E4338ACC760AAC99A05E7192098715B3C5D18A29A73B4C15"
       }
     ],
-    "downloadCount": 12834,
+    "downloadCount": 12896,
     "isAiAssisted": "False"
   },
   {
@@ -20745,7 +20819,7 @@
         "hash": "sha256:44090d4847209cd170a7d869c8153ebf1ab1b5d6b190b07f906790cd42526588"
       }
     ],
-    "downloadCount": 669
+    "downloadCount": 707
   },
   {
     "id": "MapLoader",
@@ -20776,7 +20850,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-CustomMapLoader/releases/download/v3.0.0/MapLoader_v3.0.0.zip"
       }
     ],
-    "downloadCount": 3534,
+    "downloadCount": 3539,
     "isAiAssisted": "False"
   },
   {
@@ -20860,7 +20934,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/Metadorius/MapMouseSelect/6e08c30fd6d5315d6ce84650c2f91956e2cb7ab7/docs/media/icon.png",
     "imageHash": "adfedc00aa6e4f1a3f1ed94552dcc9298de1dc2e6663cbd82718a104899352b1",
-    "downloadCount": 2158,
+    "downloadCount": 2174,
     "isAiAssisted": "False"
   },
   {
@@ -20945,7 +21019,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 652
+    "downloadCount": 663
   },
   {
     "id": "MercatorStealthPods",
@@ -21002,7 +21076,7 @@
         "hash": "sha256:2b415cb8ee79d526a065a636a79ab88f07393f987ad198519f9a37cb53d24cea"
       }
     ],
-    "downloadCount": 4461
+    "downloadCount": 4542
   },
   {
     "id": "MercatorTanker",
@@ -21043,7 +21117,7 @@
         "hash": "sha256:b6ac99894592e5fab7bb971adda670bb847e21c33aeb216ff6a0e7eedaf09922"
       }
     ],
-    "downloadCount": 1047
+    "downloadCount": 1071
   },
   {
     "id": "MeridianWorks",
@@ -21189,7 +21263,7 @@
         ]
       }
     ],
-    "downloadCount": 18713,
+    "downloadCount": 18732,
     "isAiAssisted": "False"
   },
   {
@@ -21267,7 +21341,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1158,
+    "downloadCount": 1166,
     "isAiAssisted": "False"
   },
   {
@@ -21299,7 +21373,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-MFDVideoPlayer/releases/download/v2.0.0/MFDVideoPlayer.dll"
       }
     ],
-    "downloadCount": 2171,
+    "downloadCount": 2175,
     "isAiAssisted": "False"
   },
   {
@@ -21564,7 +21638,7 @@
         }
       }
     ],
-    "downloadCount": 39939,
+    "downloadCount": 40019,
     "isAiAssisted": "False"
   },
   {
@@ -21682,7 +21756,7 @@
         }
       }
     ],
-    "downloadCount": 22348,
+    "downloadCount": 22415,
     "isAiAssisted": "False"
   },
   {
@@ -21734,7 +21808,7 @@
         "hash": "sha256:0ece977a524ed76bf99b79704e661fdf9f3dea74cddcaafa9e558d36b0640c56"
       }
     ],
-    "downloadCount": 11333,
+    "downloadCount": 11358,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -21835,7 +21909,7 @@
         ]
       }
     ],
-    "downloadCount": 2632,
+    "downloadCount": 2641,
     "isClientOrServer": "Client",
     "isAiAssisted": "False"
   },
@@ -21888,7 +21962,7 @@
         "hash": "sha256:d2d6b04918625ad889134c850969e917b24ed32dbce47da645fbbe1e74489419"
       }
     ],
-    "downloadCount": 1621,
+    "downloadCount": 1632,
     "isAiAssisted": "False"
   },
   {
@@ -21953,7 +22027,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 528
+    "downloadCount": 548
   },
   {
     "id": "MoreLoadouts",
@@ -21991,7 +22065,7 @@
         "hash": "sha256:01874d36a540cf46debb64c0580cc70375418534cf30f2762b3c03fad028ae23"
       }
     ],
-    "downloadCount": 281
+    "downloadCount": 308
   },
   {
     "id": "MouseAimFlight",
@@ -22074,7 +22148,7 @@
         "hash": "sha256:7f163f350c972a714e5b6f1701840d7c553a3f6a3ed9d8469f9c923af8eef112"
       }
     ],
-    "downloadCount": 575
+    "downloadCount": 600
   },
   {
     "id": "MouseDPI",
@@ -22108,7 +22182,7 @@
         "hash": "sha256:ebf280e432360ac02535eeee6873458c8ac0371ef3c657d8a8c0671d1e087a66"
       }
     ],
-    "downloadCount": 149,
+    "downloadCount": 153,
     "isAiAssisted": "False"
   },
   {
@@ -22175,7 +22249,7 @@
         }
       }
     ],
-    "downloadCount": 3270
+    "downloadCount": 3366
   },
   {
     "id": "MultiMissile",
@@ -22345,7 +22419,7 @@
         "hash": "sha256:25710f1307ccff0a3238adf5921ddb5f99229722141d1cdd275d368077908784"
       }
     ],
-    "downloadCount": 22681,
+    "downloadCount": 22704,
     "isAiAssisted": "False"
   },
   {
@@ -22420,7 +22494,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/Metadorius/MultiplayerLobbyFixes/e56bbb61957a50018e9244196918bb340b1c86da/icon.png",
     "imageHash": "53b31b20ec71865ae2647606a80e093ab05d89d94c062ac35135aeb1a3e048c2",
-    "downloadCount": 1252,
+    "downloadCount": 1276,
     "isAiAssisted": "False"
   },
   {
@@ -22472,7 +22546,7 @@
         "hash": "sha256:63ca906086784554adc354fedabc2628e921c36b1aa840a5061f0245bb62c224"
       }
     ],
-    "downloadCount": 530,
+    "downloadCount": 539,
     "isAiAssisted": "False"
   },
   {
@@ -22710,7 +22784,7 @@
         ]
       }
     ],
-    "downloadCount": 3664,
+    "downloadCount": 3681,
     "isAiAssisted": "False"
   },
   {
@@ -22753,7 +22827,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 7075,
+    "downloadCount": 7096,
     "isAiAssisted": "False"
   },
   {
@@ -22828,7 +22902,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 928,
+    "downloadCount": 932,
     "isAiAssisted": "False"
   },
   {
@@ -22894,7 +22968,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 270,
+    "downloadCount": 274,
     "isAiAssisted": "False"
   },
   {
@@ -22946,7 +23020,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 9702,
+    "downloadCount": 9719,
     "isAiAssisted": "False"
   },
   {
@@ -23048,7 +23122,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 1503,
+    "downloadCount": 1507,
     "isAiAssisted": "False"
   },
   {
@@ -23090,7 +23164,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 949,
+    "downloadCount": 955,
     "isAiAssisted": "False"
   },
   {
@@ -23132,7 +23206,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 12611,
+    "downloadCount": 12623,
     "isAiAssisted": "False"
   },
   {
@@ -23212,7 +23286,7 @@
         "hash": "sha256:a31b7b53a21f76c4d98beaa09759a8c3fbf5b59629e49350bc442b9d34d24952"
       }
     ],
-    "downloadCount": 1305,
+    "downloadCount": 1316,
     "isAiAssisted": "False"
   },
   {
@@ -23299,7 +23373,7 @@
         ]
       }
     ],
-    "downloadCount": 590,
+    "downloadCount": 600,
     "isAiAssisted": "False"
   },
   {
@@ -23458,7 +23532,7 @@
         ]
       }
     ],
-    "downloadCount": 2156,
+    "downloadCount": 2172,
     "isAiAssisted": "False"
   },
   {
@@ -23654,7 +23728,7 @@
         ]
       }
     ],
-    "downloadCount": 26244,
+    "downloadCount": 26268,
     "isAiAssisted": "False"
   },
   {
@@ -23695,7 +23769,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-AH90/360183982c0c03d4e6cd88025920f16607005028/docs/images/ah90-nomm-icon.png",
     "imageHash": "d60df37e60760ca342de64e8007622351e9502871be524e0264e2aecc42d4a2a",
-    "downloadCount": 2540
+    "downloadCount": 2578
   },
   {
     "id": "no-autopilot-mod",
@@ -24175,7 +24249,7 @@
         "hash": "sha256:f526584e61ed46c25d10a0b46319f9e901fc5917d73dfcccc3aebb5ee0acaa5c"
       }
     ],
-    "downloadCount": 54864,
+    "downloadCount": 54926,
     "isAiAssisted": "False"
   },
   {
@@ -24214,7 +24288,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 153
+    "downloadCount": 159
   },
   {
     "id": "NO-Callouts",
@@ -24258,7 +24332,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 439
+    "downloadCount": 444
   },
   {
     "id": "NO-cargo-reticule",
@@ -24295,7 +24369,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 758
+    "downloadCount": 769
   },
   {
     "id": "NO-MissionMenuSearch",
@@ -24327,7 +24401,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1623,
+    "downloadCount": 1627,
     "isAiAssisted": "False"
   },
   {
@@ -24367,7 +24441,7 @@
         ]
       }
     ],
-    "downloadCount": 2371,
+    "downloadCount": 2375,
     "isAiAssisted": "False"
   },
   {
@@ -24442,7 +24516,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 4512,
+    "downloadCount": 4539,
     "imageUrl": "https://raw.githubusercontent.com/GeraldHofbauerWeb/NO-RevokerECR/43f8a1705e9469a55b51281ed8235ceb2da572cb/docs/images/ea12-nomm-icon.png",
     "imageHash": "c8f4fd75fe4fbda52a09f99ae3b80b7ac6b612a9d3dd63a19a210472125439f7"
   },
@@ -24492,7 +24566,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 62
+    "downloadCount": 71
   },
   {
     "id": "NoAbsoluteZoom",
@@ -24539,7 +24613,7 @@
         "hash": "sha256:8f669bef6cce12b4bbc45621e19a9d064469e05c1bfc2eb4c874a06da4343e1c"
       }
     ],
-    "downloadCount": 414,
+    "downloadCount": 422,
     "isAiAssisted": "False"
   },
   {
@@ -24665,7 +24739,7 @@
         ]
       }
     ],
-    "downloadCount": 1447
+    "downloadCount": 1462
   },
   {
     "id": "NOAIFlightFix",
@@ -24702,7 +24776,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 405
+    "downloadCount": 409
   },
   {
     "id": "NOAirbaseLightsFix",
@@ -24745,7 +24819,7 @@
         ]
       }
     ],
-    "downloadCount": 373
+    "downloadCount": 379
   },
   {
     "id": "NOBlackBox",
@@ -24832,7 +24906,7 @@
     "imageUrl": "https://www.tacview.net/img/ico-tacview.png",
     "imageHash": "ce9298cdcef30b7694a2dcc58bc50222b9b41954da553ff6588133964df605fa",
     "isClientOrServer": "Both",
-    "downloadCount": 8242,
+    "downloadCount": 8250,
     "isAiAssisted": "False"
   },
   {
@@ -24870,7 +24944,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 271
+    "downloadCount": 275
   },
   {
     "id": "NOCobra",
@@ -24921,7 +24995,7 @@
         "hash": "sha256:f26f4b2da6f8ecfa0e5c383ee2ac26c7bb8cdf793e12446612d34521f3442418"
       }
     ],
-    "downloadCount": 1540,
+    "downloadCount": 1550,
     "isAiAssisted": "False"
   },
   {
@@ -25007,7 +25081,7 @@
         ]
       }
     ],
-    "downloadCount": 1304,
+    "downloadCount": 1312,
     "isAiAssisted": "False"
   },
   {
@@ -25040,7 +25114,7 @@
         "hash": "sha256:0af5bd580d11285c5723828da014cf99f00e784dd14b7b40ea700a63e127449b"
       }
     ],
-    "downloadCount": 903,
+    "downloadCount": 907,
     "isAiAssisted": "False"
   },
   {
@@ -25085,7 +25159,7 @@
         }
       }
     ],
-    "downloadCount": 1118
+    "downloadCount": 1128
   },
   {
     "id": "NOCustomMaps.CascadiaFalling",
@@ -25133,7 +25207,7 @@
         ]
       }
     ],
-    "downloadCount": 8941,
+    "downloadCount": 8954,
     "isAiAssisted": "True"
   },
   {
@@ -25213,7 +25287,7 @@
         "hash": "sha256:dcad92ae51da5b46f38e709c81d07a8f448b2f08243a78b3814a28e137238af7"
       }
     ],
-    "downloadCount": 23581,
+    "downloadCount": 23682,
     "isAiAssisted": "False"
   },
   {
@@ -25259,7 +25333,7 @@
         }
       }
     ],
-    "downloadCount": 2994
+    "downloadCount": 3007
   },
   {
     "id": "NOCustomMaps.OpenSkies.KoreanPeninsula",
@@ -25304,7 +25378,7 @@
         }
       }
     ],
-    "downloadCount": 4529
+    "downloadCount": 4541
   },
   {
     "id": "NOCustomMaps.OpenSkies.LofotenNarvik",
@@ -25349,7 +25423,7 @@
         }
       }
     ],
-    "downloadCount": 2934
+    "downloadCount": 2944
   },
   {
     "id": "NOCustomMaps.OpenSkies.NevadaTestRanges",
@@ -25394,7 +25468,7 @@
         }
       }
     ],
-    "downloadCount": 292
+    "downloadCount": 305
   },
   {
     "id": "NOCustomMaps.OpenSkies.StraitOfHormuz",
@@ -25439,7 +25513,7 @@
         }
       }
     ],
-    "downloadCount": 4222
+    "downloadCount": 4238
   },
   {
     "id": "NOCustomMaps.OpenSkies.TaiwanStrait",
@@ -25484,7 +25558,7 @@
         }
       }
     ],
-    "downloadCount": 3055
+    "downloadCount": 3069
   },
   {
     "id": "NOCustomMaps.SwissAlps",
@@ -25548,7 +25622,7 @@
         }
       }
     ],
-    "downloadCount": 22128,
+    "downloadCount": 22183,
     "isAiAssisted": "False"
   },
   {
@@ -25618,7 +25692,7 @@
         ]
       }
     ],
-    "downloadCount": 1081,
+    "downloadCount": 1090,
     "isAiAssisted": "False"
   },
   {
@@ -25652,7 +25726,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 344,
+    "downloadCount": 348,
     "isAiAssisted": "False"
   },
   {
@@ -25692,7 +25766,7 @@
         ]
       }
     ],
-    "downloadCount": 5697,
+    "downloadCount": 5701,
     "isAiAssisted": "False"
   },
   {
@@ -25730,7 +25804,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 4701,
+    "downloadCount": 4714,
     "isAiAssisted": "True"
   },
   {
@@ -25767,7 +25841,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 631,
+    "downloadCount": 635,
     "isAiAssisted": "False"
   },
   {
@@ -25810,7 +25884,7 @@
         ]
       }
     ],
-    "downloadCount": 380
+    "downloadCount": 386
   },
   {
     "id": "NOLiveryPlus",
@@ -25901,7 +25975,7 @@
         "hash": "sha256:4b810f5ffdf1d1b0272b8d27b6b039a2ef9e6ee7973a0a700faff2f35ec698d2"
       }
     ],
-    "downloadCount": 556
+    "downloadCount": 565
   },
   {
     "id": "NOMapLoader",
@@ -25988,7 +26062,7 @@
         "hash": "sha256:d5097c29370682ad2e02ce56baf73de184d9afa2a3ebab8b9116b3bdf2058b3d"
       }
     ],
-    "downloadCount": 11219,
+    "downloadCount": 11239,
     "isAiAssisted": "False"
   },
   {
@@ -26158,7 +26232,7 @@
         "hash": "sha256:d7aba3f84cd835eaa5a84ff1e1fd4b068b32c4f5d6742051bdba99c7d57428e7"
       }
     ],
-    "downloadCount": 4794,
+    "downloadCount": 4814,
     "isAiAssisted": "False"
   },
   {
@@ -26221,7 +26295,7 @@
         "hash": "sha256:626645001525a51f2ae93e44af573e4960eb400726c468cc9a5b508eb972a96c"
       }
     ],
-    "downloadCount": 1064,
+    "downloadCount": 1073,
     "isAiAssisted": "False"
   },
   {
@@ -26281,7 +26355,7 @@
         "hash": "sha256:f160d8464641126ce271ce594fa1176267f0b72d35b2f9f5989915bfb5467cd7"
       }
     ],
-    "downloadCount": 1348,
+    "downloadCount": 1360,
     "isAiAssisted": "False"
   },
   {
@@ -26334,7 +26408,7 @@
         "hash": "sha256:b2a46d825f3c3d16fa2d08759e1a76ca05d999ca8999cf58de444e01db6bc7bb"
       }
     ],
-    "downloadCount": 825,
+    "downloadCount": 834,
     "isAiAssisted": "False"
   },
   {
@@ -26378,7 +26452,7 @@
         "hash": "sha256:d642242bb836ab78e33f8e50982972a4813d0da2b23328044d833e649ed83393"
       }
     ],
-    "downloadCount": 485,
+    "downloadCount": 493,
     "isAiAssisted": "False"
   },
   {
@@ -26435,7 +26509,7 @@
         ]
       }
     ],
-    "downloadCount": 440
+    "downloadCount": 462
   },
   {
     "id": "NonCriticalDamage",
@@ -26469,7 +26543,7 @@
         "hash": "sha256:b2e0cec81a9588cddeef5f10d27ac4a33187c79921d694b98e2278d5965a6a33"
       }
     ],
-    "downloadCount": 257
+    "downloadCount": 261
   },
   {
     "id": "NoNukeAftermath",
@@ -26528,7 +26602,7 @@
         "hash": "sha256:7e32a546b4ce21d698d23aa54ff872e825e655da65513926d6e6930de7b89c99"
       }
     ],
-    "downloadCount": 5503,
+    "downloadCount": 5526,
     "isAiAssisted": "False"
   },
   {
@@ -26698,7 +26772,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 140
+    "downloadCount": 148
   },
   {
     "id": "NOPlayerSlingload",
@@ -26732,7 +26806,7 @@
         "hash": "sha256:8b0e872ccc584840c971255cd849c08d347a86d762d88058592c38243767bfd2"
       }
     ],
-    "downloadCount": 1420,
+    "downloadCount": 1425,
     "isAiAssisted": "False"
   },
   {
@@ -26797,7 +26871,7 @@
         "hash": "sha256:7f4094305adf9fda13233bfb021a706413a50c174a0c7f49d17af5ac58ebfe31"
       }
     ],
-    "downloadCount": 2059,
+    "downloadCount": 2074,
     "isClientOrServer": "Both",
     "isAiAssisted": "False"
   },
@@ -26846,7 +26920,7 @@
         "hash": "sha256:488c4b5434dcacd5835c3b3e5ff2fd4d974023ad93a794dc7aafddb14384ca46"
       }
     ],
-    "downloadCount": 30
+    "downloadCount": 40
   },
   {
     "id": "NOStatsLogger",
@@ -26891,7 +26965,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 565,
+    "downloadCount": 573,
     "isAiAssisted": "False"
   },
   {
@@ -26954,7 +27028,7 @@
         "hash": "sha256:31df11fc9393423ae952cddb640b8355dd2bad4b8bb714b01d9a2a4685239089"
       }
     ],
-    "downloadCount": 248
+    "downloadCount": 257
   },
   {
     "id": "NOVISR",
@@ -27048,7 +27122,7 @@
         "hash": "sha256:d6eaea23d091965283601695dc08dd39269db7dab30eeef3fa2e047fa033cd0f"
       }
     ],
-    "downloadCount": 908
+    "downloadCount": 920
   },
   {
     "id": "NOVor",
@@ -27092,7 +27166,7 @@
         "hash": "sha256:5b2f92e108a326c96f66b54da1b2c3e89c62e9ec7738a9c1167d9100821ba87e"
       }
     ],
-    "downloadCount": 593,
+    "downloadCount": 601,
     "isAiAssisted": "False"
   },
   {
@@ -27236,7 +27310,7 @@
         ]
       }
     ],
-    "downloadCount": 1016
+    "downloadCount": 1029
   },
   {
     "id": "NOVRMod",
@@ -27390,7 +27464,7 @@
         "hash": "sha256:6180d1c9e760b145d5570edca4fa6f06b45c87b7cb0244a0a69d17c6fbeb4301"
       }
     ],
-    "downloadCount": 3399
+    "downloadCount": 3420
   },
   {
     "id": "NOWinWingBridge",
@@ -27648,7 +27722,7 @@
         "hash": "sha256:63c75a5c5d66f857852ae517e85fe09b899c4b08c19dc0d9bb4e3e1c52332ae7"
       }
     ],
-    "downloadCount": 763
+    "downloadCount": 774
   },
   {
     "id": "NOX",
@@ -27837,7 +27911,7 @@
         ]
       }
     ],
-    "downloadCount": 26644,
+    "downloadCount": 26664,
     "isAiAssisted": "False"
   },
   {
@@ -27861,6 +27935,33 @@
     "githubRepoName": "NOXMFD",
     "autoUpdateArtifacts": "True",
     "artifacts": [
+      {
+        "fileName": "NOXMFD_0.94.4.zip",
+        "version": "0.94.4",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.94.4/NOXMFD_0.94.4.zip",
+        "hash": "sha256:2f723f06e12093b5a35cd93e26ead9d59cb8574e3c69405e2fdb2ff48b43fd8e"
+      },
+      {
+        "fileName": "NOXMFD_0.94.3.zip",
+        "version": "0.94.3",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.94.3/NOXMFD_0.94.3.zip",
+        "hash": "sha256:8e0c763893df3ff12d87d80e28542e69433b68b6c9c1d8397377173abf7d72a4"
+      },
+      {
+        "fileName": "NOXMFD_0.94.2.zip",
+        "version": "0.94.2",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35.2",
+        "downloadUrl": "https://github.com/roke77/NOXMFD/releases/download/0.94.2/NOXMFD_0.94.2.zip",
+        "hash": "sha256:bcf4abeed654861935c6ce1698908a74f099e8737c80bd224a866576943e423c"
+      },
       {
         "fileName": "NOXMFD_0.94.1.zip",
         "version": "0.94.1",
@@ -29277,7 +29378,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/roke77/NOXMFD/main/docs/images/icon.png",
     "imageHash": "c8cbf823cb5147537769080ef8753109bf1bac3515d17d1c70af68c336294de0",
-    "downloadCount": 16388,
+    "downloadCount": 16456,
     "isAiAssisted": "True"
   },
   {
@@ -29329,7 +29430,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 7422,
+    "downloadCount": 7432,
     "isAiAssisted": "False"
   },
   {
@@ -29386,7 +29487,7 @@
         "hash": "sha256:5288eb2318f719d1057bbf49c0aaa7f839110939102ff888a37ee52698694936"
       }
     ],
-    "downloadCount": 170
+    "downloadCount": 186
   },
   {
     "id": "NuclearOption-InfiniteAmmo",
@@ -29457,7 +29558,7 @@
         "hash": "sha256:2408fe71dbf38ec325cc22feec1a75b59849bd29933a4e6131df62273f4a950e"
       }
     ],
-    "downloadCount": 6725,
+    "downloadCount": 6754,
     "isAiAssisted": "False"
   },
   {
@@ -29491,7 +29592,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 560
+    "downloadCount": 565
   },
   {
     "id": "NuclearOption-MouseAim",
@@ -29936,7 +30037,7 @@
         ]
       }
     ],
-    "downloadCount": 11658,
+    "downloadCount": 11768,
     "isAiAssisted": "True",
     "imageUrl": "https://raw.githubusercontent.com/cosistra/wt-mouse-aim/c7bff83ca933b7c47b3f76a54309169d8f8a0e49/mod-image.png",
     "imageHash": "bb7c59c15443503170ddccaab6e77fc5d3fdbea26764275e41ab1a38350bebf5"
@@ -29993,7 +30094,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 3600,
+    "downloadCount": 3625,
     "isAiAssisted": "True"
   },
   {
@@ -30029,7 +30130,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 1114,
+    "downloadCount": 1121,
     "isAiAssisted": "True"
   },
   {
@@ -30066,7 +30167,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 1472,
+    "downloadCount": 1481,
     "isAiAssisted": "True"
   },
   {
@@ -30145,7 +30246,7 @@
         ]
       }
     ],
-    "downloadCount": 2149,
+    "downloadCount": 2161,
     "isAiAssisted": "True"
   },
   {
@@ -30184,7 +30285,7 @@
         ]
       }
     ],
-    "downloadCount": 3646,
+    "downloadCount": 3652,
     "isAiAssisted": "False"
   },
   {
@@ -30220,7 +30321,7 @@
         "category": "Release"
       }
     ],
-    "downloadCount": 614,
+    "downloadCount": 618,
     "isAiAssisted": "False"
   },
   {
@@ -30363,7 +30464,7 @@
         "hash": "sha256:b57ff0cae168fccb1b6e927d4b9bc2681f244b70c5c6e40b28d6d01eb82d3011"
       }
     ],
-    "downloadCount": 1418,
+    "downloadCount": 1430,
     "isAiAssisted": "False"
   },
   {
@@ -30599,7 +30700,7 @@
         "hash": "sha256:a9931eab5c593e3d3f5676a16ddf54fd0b5e54e06f226fb7695d698602bad50a"
       }
     ],
-    "downloadCount": 71238,
+    "downloadCount": 71403,
     "isAiAssisted": "False"
   },
   {
@@ -30646,7 +30747,7 @@
         "hash": "sha256:5f3c31c899cf1ee65b48b50c609c1ad39f8f8a466c6a45019c167b274e36fab1"
       }
     ],
-    "downloadCount": 64
+    "downloadCount": 75
   },
   {
     "id": "NuclearReplay",
@@ -30751,7 +30852,7 @@
         "hash": "sha256:99df596c3eee73e57024d7848e31271a5e4f6cac5b512af77541f0865b6da752"
       }
     ],
-    "downloadCount": 2770,
+    "downloadCount": 2803,
     "isAiAssisted": "False"
   },
   {
@@ -30902,7 +31003,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 9569
+    "downloadCount": 9899
   },
   {
     "id": "NukeStats",
@@ -30957,7 +31058,7 @@
         "hash": "sha256:6f10be4ead9b868905dac46848b29004dcd9971f94fac3c9660b036d00a1b7dd"
       }
     ],
-    "downloadCount": 83
+    "downloadCount": 91
   },
   {
     "id": "NVGConfig",
@@ -30998,7 +31099,7 @@
         ]
       }
     ],
-    "downloadCount": 4864,
+    "downloadCount": 4868,
     "isAiAssisted": "False"
   },
   {
@@ -31094,7 +31195,7 @@
         "hash": "sha256:7cad781255ba7e946c7554c9bc7bbdd01a33b48e8543c0a244d749b1e5a3250e"
       }
     ],
-    "downloadCount": 549,
+    "downloadCount": 557,
     "isAiAssisted": "False"
   },
   {
@@ -31131,7 +31232,7 @@
         "hash": "sha256:a5f271a9b85917d5be45c84f8c42e705d4c08d875be2ee58bb349de9bd2cd40e"
       }
     ],
-    "downloadCount": 211
+    "downloadCount": 219
   },
   {
     "id": "Oritasy",
@@ -31239,7 +31340,7 @@
         "category": "release"
       }
     ],
-    "downloadCount": 5282,
+    "downloadCount": 5288,
     "isAiAssisted": "False"
   },
   {
@@ -31378,7 +31479,7 @@
         "hash": "sha256:9829adb5135f08d0b129453cb685628a7def130371f8f9770f5d3baf28feb66e"
       }
     ],
-    "downloadCount": 14751,
+    "downloadCount": 14766,
     "isAiAssisted": "False"
   },
   {
@@ -31423,7 +31524,7 @@
         "hash": "sha256:295535c345327aaf3f4a9e91ff51f635ef3a4bda8b4ffcf1337841e32b718ee4"
       }
     ],
-    "downloadCount": 1433,
+    "downloadCount": 1442,
     "isAiAssisted": "True"
   },
   {
@@ -31666,7 +31767,7 @@
         "hash": "sha256:5dcac9d50851f22d7921835771cb415b66160d7c669a033331fcc5f5ee5e419b"
       }
     ],
-    "downloadCount": 1291,
+    "downloadCount": 1302,
     "isAiAssisted": "True"
   },
   {
@@ -31737,7 +31838,7 @@
         "hash": "sha256:0560cf08576a3ed8c0aa103aba3d2b2912d304638651263de0f9998b2ce7dc1f"
       }
     ],
-    "downloadCount": 408,
+    "downloadCount": 417,
     "isAiAssisted": "True"
   },
   {
@@ -31842,7 +31943,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 15267
+    "downloadCount": 15317
   },
   {
     "id": "Pauel3312.NOCV",
@@ -31877,7 +31978,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 2983
+    "downloadCount": 2989
   },
   {
     "id": "Pauel3312.NOKillWeapons",
@@ -31956,7 +32057,7 @@
         "hash": "sha256:b8899af8d033a66218213b8a041f3d6ca5eddcb21e6617205822eab7cbdd477e"
       }
     ],
-    "downloadCount": 5095,
+    "downloadCount": 5119,
     "isAiAssisted": "False"
   },
   {
@@ -32035,7 +32136,7 @@
         "hash": "sha256:5a0d349411bfc2eccffdf0cfa29d82c2563766f52da82326a56ab9d639322af4"
       }
     ],
-    "downloadCount": 5859,
+    "downloadCount": 5876,
     "isAiAssisted": "False"
   },
   {
@@ -32187,7 +32288,7 @@
         "hash": "sha256:141f8733266f619096b85699271f673c1afc0404d30912d3c25817f2c9b22756"
       }
     ],
-    "downloadCount": 810,
+    "downloadCount": 826,
     "isAiAssisted": "False"
   },
   {
@@ -32232,7 +32333,7 @@
       }
     ],
     "isAiAssisted": "False",
-    "downloadCount": 50
+    "downloadCount": 58
   },
   {
     "id": "Phantasm.KR44",
@@ -32273,7 +32374,7 @@
         }
       }
     ],
-    "downloadCount": 2560
+    "downloadCount": 2643
   },
   {
     "id": "Phantasms-Arsenal",
@@ -32453,7 +32554,7 @@
         ]
       }
     ],
-    "downloadCount": 10273,
+    "downloadCount": 10295,
     "isAiAssisted": "False"
   },
   {
@@ -32486,7 +32587,7 @@
         "hash": "sha256:33076f4deceb06291c07c70a1ce0541548f99b882bdf6f5722d02a30898878c3"
       }
     ],
-    "downloadCount": 732,
+    "downloadCount": 737,
     "isAiAssisted": "False"
   },
   {
@@ -32523,7 +32624,7 @@
         "hash": "sha256:fca74a6f0d990d4e57bc4439bec46c5057e67254900f62359063319609a9ccec"
       }
     ],
-    "downloadCount": 191
+    "downloadCount": 196
   },
   {
     "id": "pixy_voice",
@@ -32714,7 +32815,7 @@
         "hash": "sha256:33d5363ba6f8329c9a809c900595c7c5e178e85e25fe615d9b6ca625e957cff4"
       }
     ],
-    "downloadCount": 10830,
+    "downloadCount": 10889,
     "isAiAssisted": "True"
   },
   {
@@ -32819,7 +32920,7 @@
         }
       }
     ],
-    "downloadCount": 3673,
+    "downloadCount": 3681,
     "isAiAssisted": "False"
   },
   {
@@ -32901,7 +33002,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 1042
+    "downloadCount": 1103
   },
   {
     "id": "project66.mk4",
@@ -32947,7 +33048,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 1260
+    "downloadCount": 1330
   },
   {
     "id": "PTA_Optimisation",
@@ -33006,7 +33107,7 @@
         ]
       }
     ],
-    "downloadCount": 343
+    "downloadCount": 367
   },
   {
     "id": "QS46Vandal",
@@ -33085,7 +33186,7 @@
         }
       }
     ],
-    "downloadCount": 4206
+    "downloadCount": 4582
   },
   {
     "id": "QuartermasterMod",
@@ -33187,7 +33288,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-RepairProgress/releases/download/v1.0.0/RepairProgress.zip"
       }
     ],
-    "downloadCount": 14025,
+    "downloadCount": 14042,
     "isAiAssisted": "False"
   },
   {
@@ -33226,7 +33327,7 @@
         "hash": "sha256:08dd8400304cc5b6d18ee26611879a39f89709e3140f2dc28f6528008ad38ea2"
       }
     ],
-    "downloadCount": 1334,
+    "downloadCount": 1338,
     "isAiAssisted": "False"
   },
   {
@@ -33282,7 +33383,7 @@
         "hash": "sha256:4ffdefb0b027061041387c4ff8212c90d090eabf3ad1d819e04851d5f22b417e"
       }
     ],
-    "downloadCount": 545
+    "downloadCount": 559
   },
   {
     "id": "RevertToStoneAge",
@@ -33346,7 +33447,7 @@
         "hash": "sha256:990fb5a50eaabe43659331c93a0d0d6e3b4fb1e0b5e07de355aa28a7102aebe1"
       }
     ],
-    "downloadCount": 1819,
+    "downloadCount": 1825,
     "isAiAssisted": "False"
   },
   {
@@ -33484,7 +33585,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 4378
+    "downloadCount": 4393
   },
   {
     "id": "RITA_RVWS",
@@ -33568,7 +33669,7 @@
         ]
       }
     ],
-    "downloadCount": 4617,
+    "downloadCount": 4637,
     "isClientOrServer": "Client",
     "imageUrl": "https://raw.githubusercontent.com/muhimin01/no-rita-rvws/refs/heads/main/RITA_icon.webp",
     "imageHash": "8856b86dd147008bf6589ceee72bcb092c64e61db742d6a1b671ecdd7d0ef2eb",
@@ -33641,7 +33742,7 @@
         "hash": "sha256:28596c0f68258f3e4d024c0ed89c8b5653fd86b1e619f945f9f7080ee6859734"
       }
     ],
-    "downloadCount": 152465,
+    "downloadCount": 152496,
     "isClientOrServer": "Client",
     "isAiAssisted": "False"
   },
@@ -33686,7 +33787,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 287,
+    "downloadCount": 293,
     "isAiAssisted": "False"
   },
   {
@@ -33758,7 +33859,7 @@
         ]
       }
     ],
-    "downloadCount": 7963,
+    "downloadCount": 7999,
     "isAiAssisted": "False"
   },
   {
@@ -33828,7 +33929,7 @@
       }
     ],
     "releaseAssetName": "SAH10A_Adder.zip",
-    "downloadCount": 2207
+    "downloadCount": 2314
   },
   {
     "id": "sah24.wildvepr",
@@ -33910,7 +34011,7 @@
       }
     ],
     "releaseAssetName": "SAH24_Wild_Vepr.zip",
-    "downloadCount": 6213
+    "downloadCount": 6369
   },
   {
     "id": "SALVO",
@@ -33948,7 +34049,7 @@
         "hash": "sha256:0ccdab7e72555d646feaf072ddc536b85796ff63e5f83c73149e66cd9fc9eef2"
       }
     ],
-    "downloadCount": 30
+    "downloadCount": 39
   },
   {
     "id": "SAMsForAircraft",
@@ -34125,7 +34226,7 @@
         ]
       }
     ],
-    "downloadCount": 2563,
+    "downloadCount": 2572,
     "isAiAssisted": "False"
   },
   {
@@ -34167,7 +34268,7 @@
         "hash": "sha256:a1038722ff26f04ba99bf56151892e123370f73ecbc8ae2967d6887dae8617f9"
       }
     ],
-    "downloadCount": 5847,
+    "downloadCount": 5855,
     "isAiAssisted": "False"
   },
   {
@@ -34198,6 +34299,15 @@
     "artifacts": [
       {
         "fileName": "ShortFinal.dll",
+        "version": "1.3.0",
+        "category": "release",
+        "type": "plugin",
+        "gameVersion": "0.35",
+        "downloadUrl": "https://github.com/RAGessler/ShortFinal/releases/download/v1.3.0/ShortFinal.dll",
+        "hash": "sha256:897fb98d85e1cd46bc1210d31a6d829884ec8932f6b83e0e9e4d38b3ddff20b2"
+      },
+      {
+        "fileName": "ShortFinal.dll",
         "version": "1.2.0",
         "category": "release",
         "type": "plugin",
@@ -34224,7 +34334,7 @@
         "hash": "sha256:f07e00e22a83738cc10febb21ad5cb294d6bf01126e7150898c930eb1fe04949"
       }
     ],
-    "downloadCount": 622
+    "downloadCount": 638
   },
   {
     "id": "Sitrep",
@@ -34267,7 +34377,7 @@
         "hash": "sha256:81a7192c8b138162096000b2d6608eb089316eca2fafc29cb350f00d1ead84ea"
       }
     ],
-    "downloadCount": 1222,
+    "downloadCount": 1229,
     "isAiAssisted": "False"
   },
   {
@@ -34362,7 +34472,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-SmokeTrail/releases/download/v2.1.0/SmokeTrail.dll"
       }
     ],
-    "downloadCount": 2254,
+    "downloadCount": 2260,
     "isAiAssisted": "False"
   },
   {
@@ -34428,7 +34538,7 @@
         ]
       }
     ],
-    "downloadCount": 14852,
+    "downloadCount": 14876,
     "isAiAssisted": "False"
   },
   {
@@ -34565,7 +34675,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/SolarUI.png",
     "imageHash": "cc068f1a83fcfc9e0fcdef28b8d1acd26521476f347317b66292a71910b2913a",
-    "downloadCount": 811,
+    "downloadCount": 818,
     "isAiAssisted": "False"
   },
   {
@@ -34610,7 +34720,7 @@
         "hash": "sha256:de848f759b6490454c0fb1a279d25497a881b7831874350947e26a734372552e"
       }
     ],
-    "downloadCount": 1182,
+    "downloadCount": 1194,
     "isAiAssisted": "True"
   },
   {
@@ -34649,7 +34759,7 @@
         "hash": "sha256:79dd0306c35eb19a8c7a768ee065529b9363f47cf725de6c06c2668c7fef26bc"
       }
     ],
-    "downloadCount": 122
+    "downloadCount": 131
   },
   {
     "id": "SplitThrottle",
@@ -34690,7 +34800,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-SplitThrottle/releases/download/v1.2.0/SplitThrottle_v1.2.0.zip"
       }
     ],
-    "downloadCount": 963,
+    "downloadCount": 969,
     "isAiAssisted": "False"
   },
   {
@@ -34869,7 +34979,7 @@
         ]
       }
     ],
-    "downloadCount": 5015
+    "downloadCount": 5026
   },
   {
     "id": "superbuccaneer.sb3",
@@ -34900,6 +35010,25 @@
     "autoUpdateArtifacts": "True",
     "isAiAssisted": "True",
     "artifacts": [
+      {
+        "fileName": "SB-3_Super_Buccaneer_1.4.4.dll",
+        "version": "1.4.4",
+        "category": "release",
+        "type": "addon",
+        "gameVersion": "0.35.4",
+        "downloadUrl": "https://github.com/MangoHabanero99/SB3-Super-Buccaneer/releases/download/1.4.4/SB-3_Super_Buccaneer_1.4.4.dll",
+        "hash": "sha256:ec5994846d90be0d5b45d9066c603e580227d6e77692a3b9e83e5bd1bea67683",
+        "extends": {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.0"
+        },
+        "dependencies": [
+          {
+            "id": "com.nikkorap.blueprinter",
+            "version": "2.2.2"
+          }
+        ]
+      },
       {
         "fileName": "SB-3_Super_Buccaneer_1.4.3.dll",
         "version": "1.4.3",
@@ -35186,7 +35315,7 @@
         ]
       }
     ],
-    "downloadCount": 20599
+    "downloadCount": 20811
   },
   {
     "id": "TacticalMapMFD",
@@ -35231,7 +35360,7 @@
         "hash": "sha256:61c85bfceef690663a389e77cafa767dbb0825aafc4ec4caa28f10711773189f"
       }
     ],
-    "downloadCount": 292
+    "downloadCount": 303
   },
   {
     "id": "TaigaArsenal",
@@ -35296,7 +35425,7 @@
         ]
       }
     ],
-    "downloadCount": 1309
+    "downloadCount": 1319
   },
   {
     "id": "TarantulaTiltSensitivity",
@@ -35329,7 +35458,7 @@
         "hash": "sha256:b1fb596a4a883aa1bfdb616bed0210c9c3c44d4d771601db5120e0c600010051"
       }
     ],
-    "downloadCount": 966,
+    "downloadCount": 969,
     "isAiAssisted": "False"
   },
   {
@@ -35368,7 +35497,7 @@
         ]
       }
     ],
-    "downloadCount": 781,
+    "downloadCount": 784,
     "isAiAssisted": "False"
   },
   {
@@ -35401,7 +35530,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 7358,
+    "downloadCount": 7361,
     "isAiAssisted": "False"
   },
   {
@@ -35444,7 +35573,7 @@
         ]
       }
     ],
-    "downloadCount": 104
+    "downloadCount": 108
   },
   {
     "id": "TaskBoard",
@@ -35591,7 +35720,7 @@
         "hash": "sha256:d4413f47fd11f05a8ecf9a6b60713773c84677e3c161d0c831baadfbbc5fd792"
       }
     ],
-    "downloadCount": 296,
+    "downloadCount": 312,
     "imageUrl": "https://raw.githubusercontent.com/Peregrine7/NO-TaskBoard/v0.1.5/docs/images/icon.png",
     "imageHash": "b8f6399388934de7577ec65a8528f6cc14992c7462f26c7a7ba9ea1a6073b751"
   },
@@ -35726,7 +35855,7 @@
         ]
       }
     ],
-    "downloadCount": 3723
+    "downloadCount": 3735
   },
   {
     "id": "TernionVaporTuner",
@@ -35798,7 +35927,7 @@
         ]
       }
     ],
-    "downloadCount": 4994,
+    "downloadCount": 5003,
     "isAiAssisted": "False"
   },
   {
@@ -35946,7 +36075,7 @@
         "downloadUrl": "https://github.com/9138noms/ThirdFaction/releases/download/v1.0.0/ThirdFaction.dll"
       }
     ],
-    "downloadCount": 7010,
+    "downloadCount": 7019,
     "isAiAssisted": "False"
   },
   {
@@ -36020,7 +36149,7 @@
         ]
       }
     ],
-    "downloadCount": 6429,
+    "downloadCount": 6464,
     "isAiAssisted": "True"
   },
   {
@@ -36064,7 +36193,7 @@
         ]
       }
     ],
-    "downloadCount": 483
+    "downloadCount": 489
   },
   {
     "id": "TyphoonMod",
@@ -36102,7 +36231,7 @@
         "dependencies": []
       }
     ],
-    "downloadCount": 4136
+    "downloadCount": 4157
   },
   {
     "id": "UIPlus",
@@ -36176,7 +36305,7 @@
       }
     ],
     "isAiAssisted": "True",
-    "downloadCount": 2619
+    "downloadCount": 2671
   },
   {
     "id": "UndelayedThrottle",
@@ -36208,7 +36337,7 @@
         "hash": "sha256:17002fd05e3fb01ee703f32d85656e2c06cf63977aa9bf81361ca70d67fa5710"
       }
     ],
-    "downloadCount": 783,
+    "downloadCount": 786,
     "isAiAssisted": "False"
   },
   {
@@ -36315,7 +36444,7 @@
         ]
       }
     ],
-    "downloadCount": 1618
+    "downloadCount": 1651
   },
   {
     "id": "UnitCopyPaste",
@@ -36364,7 +36493,7 @@
         "downloadUrl": "https://github.com/9138noms/UnitCopyPaste/releases/download/v1.0.0/UnitCopyPaste.dll"
       }
     ],
-    "downloadCount": 994,
+    "downloadCount": 1000,
     "isAiAssisted": "False"
   },
   {
@@ -36409,7 +36538,7 @@
         "hash": "sha256:ee434ea1aadb677b55878a9cfe802000a6345074e2b2b8a226667a3f33da4b60"
       }
     ],
-    "downloadCount": 38
+    "downloadCount": 41
   },
   {
     "id": "Unrestricted-Weapons",
@@ -36465,7 +36594,7 @@
         ]
       }
     ],
-    "downloadCount": 13221,
+    "downloadCount": 13239,
     "isAiAssisted": "False"
   },
   {
@@ -36546,7 +36675,7 @@
         "incompatibilities": []
       }
     ],
-    "downloadCount": 677
+    "downloadCount": 686
   },
   {
     "id": "VehicleControl",
@@ -36577,7 +36706,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-VehicleControl/releases/download/v2.3.2/VehicleControl.zip"
       }
     ],
-    "downloadCount": 10655,
+    "downloadCount": 10663,
     "isAiAssisted": "False"
   },
   {
@@ -36626,7 +36755,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/NuclearPlus.png",
     "imageHash": "a2fe8adf88a226a726616865ba477891e79607637f5e11689464363b79dda53a",
-    "downloadCount": 1717,
+    "downloadCount": 1721,
     "isAiAssisted": "False"
   },
   {
@@ -36685,7 +36814,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/FuelLeak.png",
     "imageHash": "ba3282a0a0095ba19a08382507e946dbbb703296f191e3250ca1c231ccb3da4c",
-    "downloadCount": 1479,
+    "downloadCount": 1482,
     "isAiAssisted": "False"
   },
   {
@@ -36731,7 +36860,7 @@
     ],
     "imageUrl": "https://raw.githubusercontent.com/SolarDyn/Assets/refs/heads/main/icon/CollimatedHUD.png",
     "imageHash": "a50838ad4f1c39eea75fbde2cb0f6769659dc69c25550478eff20a082e3f4d56",
-    "downloadCount": 2244,
+    "downloadCount": 2252,
     "isAiAssisted": "False"
   },
   {
@@ -36811,7 +36940,7 @@
         ]
       }
     ],
-    "downloadCount": 1650
+    "downloadCount": 1768
   },
   {
     "id": "VirtualJoystickToggle",
@@ -36848,7 +36977,7 @@
         "hash": "sha256:c7dcc472a0265b893cd991c1e7dc69184f262d239b599c4a1c4d6226f912412a"
       }
     ],
-    "downloadCount": 114
+    "downloadCount": 117
   },
   {
     "id": "vladzgrid.a37",
@@ -36889,7 +37018,7 @@
         "isAiAssisted": "True"
       }
     ],
-    "downloadCount": 3578
+    "downloadCount": 3585
   },
   {
     "id": "vladzgrid.f4ephantom",
@@ -36942,7 +37071,7 @@
         }
       }
     ],
-    "downloadCount": 13015,
+    "downloadCount": 13040,
     "isAiAssisted": "False"
   },
   {
@@ -36981,7 +37110,7 @@
         }
       }
     ],
-    "downloadCount": 9413,
+    "downloadCount": 9432,
     "isAiAssisted": "False"
   },
   {
@@ -37181,7 +37310,7 @@
         ]
       }
     ],
-    "downloadCount": 2199
+    "downloadCount": 2211
   },
   {
     "id": "WeatherController",
@@ -37212,7 +37341,7 @@
         "downloadUrl": "https://github.com/9138noms/NuclearOption-WeatherController/releases/download/v3.0.0/WeatherController_v3.0.0.zip"
       }
     ],
-    "downloadCount": 5293,
+    "downloadCount": 5298,
     "isAiAssisted": "False"
   },
   {
@@ -37329,7 +37458,7 @@
         "hash": "sha256:a5ca9f18d2ef36a3729b4a24eafd0d1adf56ba7d8495cbcb929a3413caca9671"
       }
     ],
-    "downloadCount": 5526,
+    "downloadCount": 5531,
     "isAiAssisted": "False"
   },
   {
@@ -37363,7 +37492,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 18292,
+    "downloadCount": 18305,
     "isAiAssisted": "False"
   },
   {
@@ -37488,7 +37617,7 @@
         ]
       }
     ],
-    "downloadCount": 6959
+    "downloadCount": 7063
   },
   {
     "id": "YawOnMouse",
@@ -37556,7 +37685,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 1915,
+    "downloadCount": 1926,
     "isAiAssisted": "False"
   },
   {
@@ -37626,7 +37755,7 @@
         "hash": null
       }
     ],
-    "downloadCount": 485,
+    "downloadCount": 492,
     "isAiAssisted": "False"
   }
 ]

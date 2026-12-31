@@ -26,6 +26,15 @@
   "artifacts": [
     {
       "fileName": "ShortFinal.dll",
+      "version": "1.3.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/RAGessler/ShortFinal/releases/download/v1.3.0/ShortFinal.dll",
+      "hash": "sha256:897fb98d85e1cd46bc1210d31a6d829884ec8932f6b83e0e9e4d38b3ddff20b2"
+    },
+    {
+      "fileName": "ShortFinal.dll",
       "version": "1.2.0",
       "category": "release",
       "type": "plugin",
@@ -52,5 +61,5 @@
       "hash": "sha256:f07e00e22a83738cc10febb21ad5cb294d6bf01126e7150898c930eb1fe04949"
     }
   ],
-  "downloadCount": 622
+  "downloadCount": 638
 }
