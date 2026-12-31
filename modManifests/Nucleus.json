@@ -1,7 +1,7 @@
 {
   "id": "Nucleus",
-  "displayName": "Nucleus",
-  "description": "An extensive AI overhaul for bots. AI pilots fight smarter and find routes around threats, while an AI director for each faction plans sorties, packages, loadouts and logistics with its own budget. Only the host or server needs the mod, vanilla clients can join.",
+  "displayName": "NUCLEUS: Intelligent, Humanlike Bots & AI Director",
+  "description": "An extensive AI overhaul for Nuclear Option. Improves the AI significantly by adding an AI Director to manage the faction that can manage it's own economy, AI Logistical overhaul to repair, upgrade, and maintain bases, and significantly improved individual bots to be comparable to human players. See 'info' for a full list of features!",
   "tags": [
     "Gameplay",
     "Server"
