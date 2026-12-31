@@ -22,6 +22,21 @@
   "autoUpdateArtifacts": "True",
   "artifacts": [
     {
+      "fileName": "Centurion-v0.5.5-nomm.zip",
+      "version": "0.5.5",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.34.2",
+      "downloadUrl": "https://github.com/baanish/MRB-100-Centurion/releases/download/v0.5.5/Centurion-v0.5.5-nomm.zip",
+      "hash": "sha256:a0510d4dde53b58e0ebcd83ec346a58ced8f5b3a21621bc178b2afb90a6c72f3",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
       "fileName": "Centurion-v0.5.4-nomm.zip",
       "version": "0.5.4",
       "category": "preRelease",
@@ -217,6 +232,6 @@
       ]
     }
   ],
-  "downloadCount": 34774,
+  "downloadCount": 34941,
   "isAiAssisted": "False"
 }

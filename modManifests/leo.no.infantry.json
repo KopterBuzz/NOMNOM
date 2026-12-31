@@ -34,6 +34,21 @@
   "artifacts": [
     {
       "fileName": "NOInfantry.zip",
+      "version": "0.9.37",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/Leopodeo/NOInfantry/releases/download/noinfantry-v0.9.37/NOInfantry.zip",
+      "hash": "sha256:415f24324ca130edd38888849c2ec915b6ff4765b195b3bd7a91d85e867a2c20",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "NOInfantry.zip",
       "version": "0.9.33",
       "category": "release",
       "type": "plugin",
@@ -153,5 +168,5 @@
       ]
     }
   ],
-  "downloadCount": 3207
+  "downloadCount": 3399
 }
