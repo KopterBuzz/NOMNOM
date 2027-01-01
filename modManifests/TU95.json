@@ -1,0 +1,49 @@
+{
+  "id": "TU95",
+  "displayName": "Ascendant's Tu-95",
+  "description": "Four-engine turboprop strategic bomber with contra-rotating propellers, an internal weapon bay, wing pylons and a manned tail turret. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/TU95"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "TU95-v",
+  "releaseAssetName": "TU95.zip",
+  "artifacts": [
+    {
+      "fileName": "TU95.zip",
+      "version": "0.2.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/TU95-v0.2.4/TU95.zip",
+      "hash": "sha256:e155408773d0e47b0b68943c06305159ebd0213d3b8a155bcccab07425130f56",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
