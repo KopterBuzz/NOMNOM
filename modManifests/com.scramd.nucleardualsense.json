@@ -31,6 +31,15 @@
   "artifacts": [
     {
       "fileName": "NuclearDualSense.zip",
+      "version": "0.1.6",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/scramd/nuclear-option-client-mods/releases/download/NuclearDualSense-v0.1.6/NuclearDualSense.zip",
+      "hash": "sha256:3cebaa2788688e2b93d3d0f4957fff855dad0420ad66f50c5fffee5266df783e"
+    },
+    {
+      "fileName": "NuclearDualSense.zip",
       "version": "0.1.5",
       "category": "release",
       "type": "plugin",
@@ -49,5 +58,5 @@
     }
   ],
   "isAiAssisted": "True",
-  "downloadCount": 41
+  "downloadCount": 42
 }

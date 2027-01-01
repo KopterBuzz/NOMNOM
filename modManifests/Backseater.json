@@ -24,6 +24,25 @@
   "artifacts": [
     {
       "fileName": "Backseater.zip",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/merelyducar-jpg/Backseater-and-Pilot-Radio/releases/download/v1.0.1/Backseater.zip",
+      "hash": "sha256:6e85cb3109a7e5d33ebaadfed69c6316d57ca67413bae5395860b2087dcc2b0f",
+      "incompatibilities": [
+        {
+          "id": "NOMultiCrewTogether",
+          "version": "0.27.1"
+        },
+        {
+          "id": "com.bongus.simplewso",
+          "version": "1.1.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Backseater.zip",
       "version": "1.0.0",
       "category": "release",
       "type": "plugin",
@@ -42,5 +61,5 @@
       ]
     }
   ],
-  "downloadCount": 3
+  "downloadCount": 19
 }
