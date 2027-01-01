@@ -26,6 +26,21 @@
   "artifacts": [
     {
       "fileName": "Armory.zip",
+      "version": "2.7.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Armory-v2.7.3/Armory.zip",
+      "hash": "sha256:8939332710ae1398d035fc1d309bb737000b670bd43a8ba1b5b044318b890895",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "Armory.zip",
       "version": "2.7.2",
       "category": "release",
       "type": "plugin",
@@ -71,5 +86,5 @@
       "incompatibilities": []
     }
   ],
-  "downloadCount": 572
+  "downloadCount": 708
 }

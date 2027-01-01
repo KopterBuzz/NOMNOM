@@ -24,6 +24,19 @@
   "artifacts": [
     {
       "fileName": "SAH10A_Adder.zip",
+      "version": "0.0.24",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/sah10a-adder/releases/download/v0.0.24/SAH10A_Adder.zip",
+      "hash": "sha256:a559bf8b5d92b84ac0f4038144f68901a80f43042f7276745d9f6f8fb3ab92b9",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "fileName": "SAH10A_Adder.zip",
       "version": "0.0.22",
       "category": "preRelease",
       "type": "addon",
@@ -65,5 +78,5 @@
     }
   ],
   "releaseAssetName": "SAH10A_Adder.zip",
-  "downloadCount": 2603
+  "downloadCount": 2756
 }
