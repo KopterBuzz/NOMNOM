@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "MV75.zip",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MV75-v0.1.5/MV75.zip",
-      "hash": "sha256:028a6a770ab4763051867f29c536838a89d3735489701ecbf19240da079c1f02",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MV75-v0.1.6/MV75.zip",
+      "hash": "sha256:1f68e2bafa754c25497adbdc7eb0f55c186c3bc3cb8d4df83f9e0a184e4e3b1a",
       "dependencies": [
         {
           "id": "Armory",
