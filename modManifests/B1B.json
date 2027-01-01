@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "B1B.zip",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B1B-v0.2.2/B1B.zip",
-      "hash": "sha256:1b1077cd6830d4cbcc41fa3508fa061bf42529f1117ed0243043d76c721c7f4f",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B1B-v0.2.3/B1B.zip",
+      "hash": "sha256:39f603b5df75fce672a923237840f7dda1449d14495a5b62aa6d92e9ea3900e5",
       "dependencies": [
         {
           "id": "Armory",
