@@ -1,0 +1,49 @@
+{
+  "id": "BSO1",
+  "displayName": "Ascendant's BSO-1",
+  "description": "Supersonic arsenal aircraft based on an airliner design. Four engines, three internal weapon bays for missiles and bombs, a crew of four and an optional radar fin on the back. Starts from a clear apron in front of the large or medium hangars of an air base. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/BSO1"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "BSO1-v",
+  "releaseAssetName": "BSO1.zip",
+  "artifacts": [
+    {
+      "fileName": "BSO1.zip",
+      "version": "0.1.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/BSO1-v0.1.1/BSO1.zip",
+      "hash": "sha256:899780d080ed526117d64baf4481a170db9bc239fceffaa6c34619b70c10a71f",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.1"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
