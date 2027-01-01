@@ -1,0 +1,46 @@
+{
+  "id": "local.feilian.j20m",
+  "displayName": "J-20M Feilian",
+  "description": "Adds the J-20M Feilian, a navalized stealth fighter for Primeva (Hyperion carrier capable) and Boscali with 34-part damage, folding wings, arresting hook, panoramic avionics, optional 250 kW chin defensive laser, 10 liveries, and the long-range PL-25D Chijian ramjet missile. Requires Blueprinter.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "stealth"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/GleranPro/J20M-Feilian/main/pictures/cover.jpg",
+  "imageHash": "b5b3b0d29b0e8c2a1058bbe3f49c24af3d5775aea8ed50d16e99ec523b44bda4",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/GleranPro/J20M-Feilian"
+    }
+  ],
+  "authors": [
+    "Gsus",
+    "GleranPro"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "GleranPro",
+  "githubRepoName": "J20M-Feilian",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "J20M-Feilian-nomm.zip",
+  "artifacts": [
+    {
+      "fileName": "J20M-Feilian-nomm.zip",
+      "version": "0.3.15",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/GleranPro/J20M-Feilian/releases/download/v0.3.15/J20M-Feilian-nomm.zip",
+      "hash": "sha256:479b9d107162797d41bcd6e06c3c9eb98e3462d03ab5bbb83aa1a8b2bbc03c8e",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    }
+  ]
+}
