@@ -1,0 +1,49 @@
+{
+  "id": "IL76",
+  "displayName": "Ascendant's Il-76",
+  "description": "Four-engine strategic military transport (Il-76MD-90A) with a rear ramp and clamshell doors, for cargo and airdrop. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/IL76"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "IL76-v",
+  "releaseAssetName": "IL76.zip",
+  "artifacts": [
+    {
+      "fileName": "IL76.zip",
+      "version": "0.3.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/IL76-v0.3.5/IL76.zip",
+      "hash": "sha256:98be954d0d0646d5fc25a85fc59f9d7220d6688e3442557822ec576f74671f59",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
