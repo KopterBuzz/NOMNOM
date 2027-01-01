@@ -1,0 +1,39 @@
+{
+  "id": "crass93.KR35Aggressor",
+  "displayName": "KR-35 Aggressor",
+  "description": "Adds a playable Rank 3 PALA twin-engine multirole fighter focused on air superiority, with a tandem cockpit, custom displays and six external weapon stations. Tested in single-player.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "pala"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/crass93/KR-35-Aggressor"
+    }
+  ],
+  "authors": [
+    "Crass93"
+  ],
+  "githubOwner": "crass93",
+  "githubRepoName": "KR-35-Aggressor",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "KR35-Aggressor-v1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/crass93/KR-35-Aggressor/releases/download/v1.0.0/KR35-Aggressor-v1.0.0.zip",
+      "hash": "sha256:f056f7a90b588faa26a565f0fa02f7c11b3f6338d5683b957325575278f72c1b",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    }
+  ]
+}
