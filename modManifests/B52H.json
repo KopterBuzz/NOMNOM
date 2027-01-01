@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "B52H.zip",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B52H-v0.4.2/B52H.zip",
-      "hash": "sha256:af13c4930ffaa49438de66fd3e4a6cdc8f2443977a2d17a3bb24c84d561f45eb",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B52H-v0.4.3/B52H.zip",
+      "hash": "sha256:45bf1a8b91e00a869cf0a48116b3b2ce315556fbbe7540450fdd1e4a65385f6c",
       "dependencies": [
         {
           "id": "Armory",
