@@ -1,7 +1,7 @@
 {
   "id": "project66.mk4",
   "displayName": "KY-66 mk.4 Sawfly",
-  "description": "Single-seat attack helicopter with her own flight model and cockpit under glass, a 57 mm or 30 mm rotary gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "description": "Single-seat attack helicopter with her own flight model and cockpit under glass, a 57 mm or 30 mm rotary gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Multiplayer not tested.",
   "tags": [
     "mod",
     "aircraft",
@@ -29,7 +29,7 @@
     {
       "fileName": "Project_66_mk4.zip",
       "version": "0.3.0",
-      "category": "preRelease",
+      "category": "release",
       "type": "addon",
       "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.3.0/Project_66_mk4.zip",

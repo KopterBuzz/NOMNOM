@@ -1,7 +1,7 @@
 {
   "id": "project66.mk2",
   "displayName": "KY-66 mk.2 Threadwaist",
-  "description": "Single-seat attack helicopter with her own flight model and cockpit, a 57 or 76 mm gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Pre-release, multiplayer not tested.",
+  "description": "Single-seat attack helicopter with her own flight model and cockpit, a 57 or 76 mm gun that swings out from under the tail, a laser against missiles and a 20 mm gun under the chin. Requires Blueprinter. Multiplayer not tested.",
   "tags": [
     "mod",
     "aircraft",
@@ -29,7 +29,7 @@
     {
       "fileName": "Project_66_mk2.zip",
       "version": "0.4.0",
-      "category": "preRelease",
+      "category": "release",
       "type": "addon",
       "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/napalmigel/project-66-mk2/releases/download/v0.4.0/Project_66_mk2.zip",
