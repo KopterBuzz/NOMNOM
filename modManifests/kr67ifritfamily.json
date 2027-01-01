@@ -38,6 +38,21 @@
   "artifacts": [
     {
       "fileName": "KR-67-Ifrit-Family.zip",
+      "version": "0.1.18.1",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/jptecr2314/KR-67-Ifrit-Family/releases/download/v0.1.18.1/KR-67-Ifrit-Family.zip",
+      "hash": "sha256:843cae3189c76ffe41d5dfb3dba39f14ad365874c5c940da44c0b8bb6eb388fb",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "KR-67-Ifrit-Family.zip",
       "version": "0.1.17",
       "category": "preRelease",
       "type": "plugin",
@@ -127,5 +142,5 @@
       "hash": "sha256:4fb1beb0f1151765fffea96cd988d32fa846f97f4b149d73ebd70e12e8f92976"
     }
   ],
-  "downloadCount": 6706
+  "downloadCount": 6801
 }
