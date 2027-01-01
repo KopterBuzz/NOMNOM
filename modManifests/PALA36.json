@@ -1,0 +1,49 @@
+{
+  "id": "PALA36",
+  "displayName": "Ascendant's MC-31",
+  "description": "Four-turboprop PALA tactical transport with a rear ramp and a hold for up to 40 tonnes of vehicles, containers and pallets, landed or dropped by parachute. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/PALA36"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "PALA36-v",
+  "releaseAssetName": "PALA36.zip",
+  "artifacts": [
+    {
+      "fileName": "PALA36.zip",
+      "version": "0.5.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/PALA36-v0.5.2/PALA36.zip",
+      "hash": "sha256:b15a5aed191bf002a5c767880f043d1277443fc59a441d6cf61b078310585566",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
