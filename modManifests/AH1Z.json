@@ -1,0 +1,49 @@
+{
+  "id": "AH1Z",
+  "displayName": "Ascendant's AH-1Z Viper",
+  "description": "Tandem two-seat attack helicopter with the pilot in the rear seat, a four-blade main rotor, a 20 mm chin gun, skids, and two weapon stations and a missile rail on each wing. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/AH1Z"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "AH1Z-v",
+  "releaseAssetName": "AH1Z.zip",
+  "artifacts": [
+    {
+      "fileName": "AH1Z.zip",
+      "version": "0.2.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/AH1Z-v0.2.0/AH1Z.zip",
+      "hash": "sha256:8ab896bed1e52899c99cd1de45574c2e686b6648b306662d1e7ef760bcba64a5",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
