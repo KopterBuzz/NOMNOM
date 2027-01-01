@@ -23,6 +23,19 @@
   "artifacts": [
     {
       "fileName": "Kuznia_Arsenal.zip",
+      "version": "0.4.7",
+      "category": "preRelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/kuznia-arsenal/releases/download/v0.4.7/Kuznia_Arsenal.zip",
+      "hash": "sha256:4861ae028919a12f50e90266b6f1496e3c0c084e5ee1110d4337ee637e48651e",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
+      "fileName": "Kuznia_Arsenal.zip",
       "version": "0.4.3",
       "category": "preRelease",
       "type": "addon",
@@ -64,5 +77,5 @@
     }
   ],
   "releaseAssetName": "Kuznia_Arsenal.zip",
-  "downloadCount": 1879
+  "downloadCount": 1927
 }
