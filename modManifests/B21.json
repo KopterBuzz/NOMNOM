@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "B21.zip",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B21-v0.3.2/B21.zip",
-      "hash": "sha256:8096bcea1a41ec07a9309c6f80d74cf0d10ffa0d98553286520b02b3dbdce43d",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B21-v0.3.3/B21.zip",
+      "hash": "sha256:d0750657275327f33a54e389f839fc3b0e9123ed5a75c36252ae651214524f95",
       "dependencies": [
         {
           "id": "Armory",
