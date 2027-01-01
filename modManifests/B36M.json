@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "B36M.zip",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B36M-v0.4.3/B36M.zip",
-      "hash": "sha256:322ac7b8228896f3c03b6bd19afebb87128a02d4b92eebd90a6aa2b530bf8b7a",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B36M-v0.4.4/B36M.zip",
+      "hash": "sha256:53c05f0aeccfad5b83187d652c717c059a86d600b422a80b3d716f17992113c4",
       "dependencies": [
         {
           "id": "Armory",
