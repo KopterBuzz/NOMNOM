@@ -1,0 +1,28 @@
+{
+  "id": "MH60",
+  "displayName": "MH-60L Black Hawk",
+  "description": "Adds the MH-60L SOAR Blackhawk, a rank 1 helicopter: two door miniguns with a gunner's seat, DAP Loadouts, fast ropes with soldiers who rescue pilots and take bases, a clickable cockpit, and folding blades for carriers. Multiplayer is experimental and off by default unless host allows it. Singleplayer has all features.",
+  "tags": ["mod", "Aircraft"],
+  "urls": [
+    { "name": "info", "url": "https://github.com/WaifuLiller/MH-60L-BlackHawk" },
+    { "name": "video", "url": "https://www.youtube.com/watch?v=hFJP5Poq6UE" }
+  ],
+  "authors": ["WaifuLiller"],
+  "isClientOrServer": "Both",
+  "githubOwner": "WaifuLiller",
+  "githubRepoName": "MH-60L-BlackHawk",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "MH60.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/MH-60L-BlackHawk/releases/download/v1.0.1/MH60.dll",
+      "hash": "sha256:7a85fa320c7606d72b785f2f013207fe4b6a3aae1873dd7902a917018fa2fad1",
+      "dependencies": []
+    }
+  ]
+}
