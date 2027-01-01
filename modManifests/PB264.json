@@ -1,0 +1,49 @@
+{
+  "id": "PB264",
+  "displayName": "Ascendant's PB-264",
+  "description": "Boscali four-turboprop heavy bomber with a glazed nose, a 12-tonne internal bay and a tail turret. Starts from the large or the medium hangar of an air base. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/PB264"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "PB264-v",
+  "releaseAssetName": "PB264.zip",
+  "artifacts": [
+    {
+      "fileName": "PB264.zip",
+      "version": "0.7.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/PB264-v0.7.2/PB264.zip",
+      "hash": "sha256:4afb236f1b6b91d4ffa69ec2324af5699a41245eded864c3513ca697569a3d52",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
