@@ -1,0 +1,49 @@
+{
+  "id": "B58",
+  "displayName": "Ascendant's B-58M Hustler",
+  "description": "Modernised supersonic delta-wing bomber. Four engines with reheat, a crew of three in tandem, two internal weapon bays, one pair of wing pylons and, in place of the bays, a belly pod with an attack drone. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/B58"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "B58-v",
+  "releaseAssetName": "B58.zip",
+  "artifacts": [
+    {
+      "fileName": "B58.zip",
+      "version": "0.1.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B58-v0.1.0/B58.zip",
+      "hash": "sha256:c4f8fad5ba0f01a87fbccdc52f26cb0711ad596a2f715215c77ac32e8c3854b9",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.1"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
