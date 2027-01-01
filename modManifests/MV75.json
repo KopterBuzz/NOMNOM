@@ -37,11 +37,11 @@
       "dependencies": [
         {
           "id": "Armory",
-          "version": "2.7.0"
+          "version": "2.7.1"
         },
         {
           "id": "com.nikkorap.blueprinter",
-          "version": "2.2.1"
+          "version": "2.2.2"
         }
       ],
       "incompatibilities": []
