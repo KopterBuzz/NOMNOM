@@ -1,0 +1,49 @@
+{
+  "id": "B21",
+  "displayName": "Ascendant's B-21 Raider",
+  "description": "Subsonic flying-wing bomber with a side-by-side flight deck, split elevons and independent left and right weapon bays. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/B21"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "B21-v",
+  "releaseAssetName": "B21.zip",
+  "artifacts": [
+    {
+      "fileName": "B21.zip",
+      "version": "0.3.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B21-v0.3.2/B21.zip",
+      "hash": "sha256:8096bcea1a41ec07a9309c6f80d74cf0d10ffa0d98553286520b02b3dbdce43d",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
