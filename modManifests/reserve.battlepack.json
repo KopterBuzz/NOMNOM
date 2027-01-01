@@ -1,0 +1,41 @@
+{
+  "id": "reserve.battlepack",
+  "displayName": "Reserve Battle Pack",
+  "description": "Twenty-three Soviet weapon mounts for Nuclear Option: unguided rockets, FAB-250/500/1500/3000 and OFAB-100 bombs, KMGU bomblets and mines, GUV gun pods, and laser-guided Shturm ATGMs with custom ballistics and CCIP sight. Requires Blueprinter. Experimental pre-release.",
+  "tags": [
+    "mod",
+    "weapons",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/reserve-battle-pack"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "reserve-battle-pack",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Reserve_Battle_Pack.zip",
+      "version": "0.6.4",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/reserve-battle-pack/releases/download/v0.6.4/Reserve_Battle_Pack.zip",
+      "hash": "sha256:73a30dcdb7b5ed438a36fac136c1a8cd15cc23d268b2cd571545f8f3a33695c1",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "Reserve_Battle_Pack.zip"
+}
