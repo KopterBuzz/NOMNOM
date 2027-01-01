@@ -1,0 +1,49 @@
+{
+  "id": "TU160",
+  "displayName": "Ascendant's Tu-160",
+  "description": "Supersonic strategic bomber with four afterburning engines, swing wings and two tandem internal weapon bays. Crew of four. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/TU160"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "TU160-v",
+  "releaseAssetName": "TU160.zip",
+  "artifacts": [
+    {
+      "fileName": "TU160.zip",
+      "version": "0.8.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/TU160-v0.8.3/TU160.zip",
+      "hash": "sha256:4dc219848a7fd5b5300d873947c9e1c0607e50383639520d3799d7b229851762",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
