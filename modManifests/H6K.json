@@ -1,0 +1,49 @@
+{
+  "id": "H6K",
+  "displayName": "Ascendant's H-6K",
+  "description": "Twin-engine subsonic bomber with a side-by-side flight deck, swept wings and three paired external stations. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/H6K"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "H6K-v",
+  "releaseAssetName": "H6K.zip",
+  "artifacts": [
+    {
+      "fileName": "H6K.zip",
+      "version": "0.3.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/H6K-v0.3.3/H6K.zip",
+      "hash": "sha256:23a02a55edecddc7bbb2908e11c0addde7a56a88c6417d7ab8766736e56ea43b",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
