@@ -1,0 +1,49 @@
+{
+  "id": "XB70M",
+  "displayName": "Ascendant's XB-70M",
+  "description": "Valkyrie: six engines, folding delta tips, canards, an internal weapons bay and a two-seat digital flight deck. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/XB70M"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "XB70M-v",
+  "releaseAssetName": "XB70M.zip",
+  "artifacts": [
+    {
+      "fileName": "XB70M.zip",
+      "version": "0.3.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/XB70M-v0.3.3/XB70M.zip",
+      "hash": "sha256:e88399002ff1d6d9069c1850a441b1585b6c3a4e79e1de28909786b9e116a8e3",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.1"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
