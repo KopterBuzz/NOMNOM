@@ -1,0 +1,49 @@
+{
+  "id": "Y20",
+  "displayName": "Ascendant's Y-20",
+  "description": "Four-engine heavy transport with two internal cargo stations, a rear loading ramp and airdrop. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/Y20"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "Y20-v",
+  "releaseAssetName": "Y20.zip",
+  "artifacts": [
+    {
+      "fileName": "Y20.zip",
+      "version": "0.2.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/Y20-v0.2.4/Y20.zip",
+      "hash": "sha256:7c413ad97882a415b7255577737e587eb1ecc754d1bee3e3557cda7907443e0d",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
