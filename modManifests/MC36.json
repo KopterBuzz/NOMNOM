@@ -1,0 +1,49 @@
+{
+  "id": "MC36",
+  "displayName": "Ascendant's MC-36",
+  "description": "Four-turboprop tactical transport with a rear ramp and a hold for up to 40 tonnes of vehicles, containers and pallets, landed or dropped by parachute. Starts from the large hangar of an air base; maps without one (such as Trident Reach) need Ascendant's XL Hangar for it. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/MC36"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "MC36-v",
+  "releaseAssetName": "MC36.zip",
+  "artifacts": [
+    {
+      "fileName": "MC36.zip",
+      "version": "0.9.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/MC36-v0.9.2/MC36.zip",
+      "hash": "sha256:3894429c5dd6c98fb6161f28a87a419a2b34516ecc72954fdbceb53b17c0d849",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
