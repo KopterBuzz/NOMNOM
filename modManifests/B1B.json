@@ -1,0 +1,49 @@
+{
+  "id": "B1B",
+  "displayName": "Ascendant's B-1B Lancer",
+  "description": "Swing-wing heavy bomber. Four engines with reheat, three internal weapon bays, external pylons, a crew of four and a modernised glass flight deck. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/B1B"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "B1B-v",
+  "releaseAssetName": "B1B.zip",
+  "artifacts": [
+    {
+      "fileName": "B1B.zip",
+      "version": "0.2.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B1B-v0.2.2/B1B.zip",
+      "hash": "sha256:1b1077cd6830d4cbcc41fa3508fa061bf42529f1117ed0243043d76c721c7f4f",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
