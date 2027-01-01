@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "B47M.zip",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B47M-v0.4.3/B47M.zip",
-      "hash": "sha256:6a17ea8eccb8e617c097f2cb77fe348e5ae0bf9e393e45d8288d8324e6fbc4e8",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B47M-v0.4.4/B47M.zip",
+      "hash": "sha256:fb35c5e1bee3d971388bebf937b933420ef898ae73ccb3fb0dafdcf4e7c3dde0",
       "dependencies": [
         {
           "id": "Armory",
