@@ -1,0 +1,49 @@
+{
+  "id": "C17",
+  "displayName": "Ascendant's C-17A Globemaster III",
+  "description": "Heavy transport for short and rough runways. Four turbofans, blown flaps and thrust reversers, 77 tonnes through the rear ramp: vehicles and supplies, landed or dropped, or pallets of cruise missiles. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "transport",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/C17"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "C17-v",
+  "releaseAssetName": "C17.zip",
+  "artifacts": [
+    {
+      "fileName": "C17.zip",
+      "version": "0.1.4",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/C17-v0.1.4/C17.zip",
+      "hash": "sha256:e1297258a53f77973a95f09914afdb169954a163b925a3fe6022e1069936a835",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.0"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
