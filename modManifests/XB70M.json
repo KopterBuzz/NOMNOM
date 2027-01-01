@@ -27,12 +27,12 @@
   "artifacts": [
     {
       "fileName": "XB70M.zip",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "category": "release",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/XB70M-v0.3.2/XB70M.zip",
-      "hash": "sha256:a0cd0e2dc3e2c73cc7edce9724d000aef6fbdb954abf93b3c936fb6f5c0049e1",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/XB70M-v0.3.3/XB70M.zip",
+      "hash": "sha256:e88399002ff1d6d9069c1850a441b1585b6c3a4e79e1de28909786b9e116a8e3",
       "dependencies": [
         {
           "id": "Armory",
