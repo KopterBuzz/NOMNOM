@@ -23,6 +23,19 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "KR35-Aggressor-v1.0.1.zip",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/crass93/KR-35-Aggressor/releases/download/v1.0.1/KR35-Aggressor-v1.0.1.zip",
+      "hash": "sha256:63f76bedc5e36bfad1b296857b5ff00adbe7425dddee005f969186da587249c8",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      }
+    },
+    {
       "fileName": "KR35-Aggressor-v1.0.0.zip",
       "version": "1.0.0",
       "category": "release",
