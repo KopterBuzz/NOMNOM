@@ -1,0 +1,42 @@
+{
+  "id": "junkyard.classics",
+  "displayName": "Junkyard Classics",
+  "description": "Two old workhorses with new paint: the Mi-24 gunship with two exchangeable noses, and the Mi-8MT transport with cargo, soldiers and a jammer kit. Both rank 1. Requires Blueprinter. Pre-release, multiplayer is experimental.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/junkyard-classics"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "junkyard-classics",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "Junkyard_Classics.zip",
+      "version": "0.2.2",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/junkyard-classics/releases/download/v0.2.2/Junkyard_Classics.zip",
+      "hash": "sha256:23fa14e44d10ce5e5674deade27f0d5edfaf4dbbf13475f1484bc72b6279b067",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "Junkyard_Classics.zip"
+}
