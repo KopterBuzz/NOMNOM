@@ -1,0 +1,49 @@
+{
+  "id": "B47M",
+  "displayName": "Ascendant's B-47M",
+  "description": "Six-engine Stratojet refit. Tandem glass flight deck, bicycle undercarriage, one weapon pylon per wing and an internal weapons bay. Starts from the large hangar of an air base or from a clear apron. Tested in single player only.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "bomber",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/tree/main/src/B47M"
+    }
+  ],
+  "authors": [
+    "Ascendant"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "87crosby",
+  "githubRepoName": "Ascendants-Nuclear-Option-Mods",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "B47M-v",
+  "releaseAssetName": "B47M.zip",
+  "artifacts": [
+    {
+      "fileName": "B47M.zip",
+      "version": "0.4.5",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/87crosby/Ascendants-Nuclear-Option-Mods/releases/download/B47M-v0.4.5/B47M.zip",
+      "hash": "sha256:c3bf52c32c6089a64620491271f4b89cd803207dc23940f6703a7543cdc8d169",
+      "dependencies": [
+        {
+          "id": "Armory",
+          "version": "2.7.1"
+        },
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ]
+}
