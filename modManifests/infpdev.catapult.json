@@ -1,0 +1,30 @@
+{
+  "id": "infpdev.catapult",
+  "displayName": "Catapult",
+  "description": "Adds catapult-assisted takeoffs (CATO) to aircraft carriers. To use it, align your aircraft with the yellow deck centerline, hold the brakes, and set the throttle to maximum. Release the brakes once the HUD displays \"READY\".",
+  "tags": ["QoL", "Aircraft"],
+  "urls": [
+    { "name": "info", "url": "https://github.com/infpdev/NO-Catapult" },
+    { "name": "tutorial", "url": "https://www.youtube.com/watch?v=VlJprMAZ4HA" }
+  ],
+  "authors": ["infpdev"],
+  "githubOwner": "infpdev",
+  "githubRepoName": "NO-Catapult",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "isClientOrServer": "Both",
+  "isSinglePlayer": "True",
+  "imageUrl": "https://raw.githubusercontent.com/infpdev/NO-Catapult/main/Catapult.png",
+  "imageHash": "F313FE7311D584430ECF4D4ECA01F222B5F66E4BD24FE0FC6FFE5603A5177CEF",
+  "artifacts": [
+    {
+      "fileName": "Catapult.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/infpdev/NO-Catapult/releases/download/v1.0.0/Catapult.dll",
+      "hash": "sha256:4d18147105d3980213ea270b85e49a16bbef0b3f81768d9ccb2224ef44bd509a"
+    }
+  ]
+}
