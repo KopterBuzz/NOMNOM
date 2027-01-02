@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "Project_66_mk4.zip",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "release",
       "type": "addon",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.3.0/Project_66_mk4.zip",
-      "hash": "sha256:eb90c3aba651f4335d495636b64488cae7b506a079a51fbf90d2ab9530c0b586",
+      "downloadUrl": "https://github.com/napalmigel/project-66-mk4/releases/download/v0.3.1/Project_66_mk4.zip",
+      "hash": "sha256:0ffc5e9223bc4361e71744e83d39937a4dc08c79351250f4884ccc676c3e565c",
       "extends": {
         "id": "com.nikkorap.blueprinter",
         "version": "2.2.2"
