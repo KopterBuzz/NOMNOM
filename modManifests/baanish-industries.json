@@ -23,6 +23,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "baanish-industries-v0.2.0-nomm.zip",
+      "version": "0.2.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/baanish-industries/releases/download/v0.2.0/baanish-industries-v0.2.0-nomm.zip",
+      "hash": "sha256:202a5af36f036016c55a76d7f33ddc7c2a9fc46c256e48afca48b205c79980f6"
+    },
+    {
       "fileName": "baanish-industries-v0.1.0-nomm.zip",
       "version": "0.1.0",
       "category": "preRelease",
@@ -33,5 +42,5 @@
       "dependencies": []
     }
   ],
-  "downloadCount": 158
+  "downloadCount": 447
 }

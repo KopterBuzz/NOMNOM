@@ -1,13 +1,17 @@
 {
   "id": "emptiedbankz.r3play",
   "displayName": "R3PLAY",
-  "description": "Record single player or any server you can join, and watch it again from any angle: free camera, cockpit with head tracking, slow motion, and a Director that films your fight for you.",
+  "description": "Record your flights in MULTIPLAYER and single player, then watch them again from any angle. Works on any server you can join, and only you need the mod. Built-in editor: put scenes together with cuts, glides and fades, fly the camera along a path, and add slow motion, camera shake, colour looks and words on screen, then save it as an MP4 video with sound. Cameras: free, orbit, chase, flyby and cockpit with recorded head tracking, plus a Director that films your fight for you. Beginner friendly and kept up to date with the latest game version.",
   "tags": [
     "mod",
     "QoL",
     "Replay",
-    "Camera"
+    "Camera",
+    "Multiplayer",
+    "Editor"
   ],
+  "imageUrl": "https://raw.githubusercontent.com/EmptiedBankz/R3PLAY/main/media/logo.png",
+  "imageHash": "sha256:f5feeb6627a72aa91e0538f0e670aa71cfccb9a7dbc321b205268c6b3737a649",
   "urls": [
     {
       "name": "info",
@@ -23,6 +27,33 @@
   "autoUpdateArtifacts": "True",
   "isAiAssisted": "True",
   "artifacts": [
+    {
+      "fileName": "R3PLAY-1.2.3.zip",
+      "version": "1.2.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/EmptiedBankz/R3PLAY/releases/download/v1.2.3/R3PLAY-1.2.3.zip",
+      "hash": "sha256:6624042a3e63ecd3b4e20f3b750052edc8cd1137d8206dff85420be1c7adda9a"
+    },
+    {
+      "fileName": "R3PLAY-1.2.2.zip",
+      "version": "1.2.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/EmptiedBankz/R3PLAY/releases/download/v1.2.2/R3PLAY-1.2.2.zip",
+      "hash": "sha256:14d78455e0893ab138b3202a03ee18c14021f3c096a9d0846459c08eb20a6cde"
+    },
+    {
+      "fileName": "R3PLAY-1.2.1.zip",
+      "version": "1.2.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35",
+      "downloadUrl": "https://github.com/EmptiedBankz/R3PLAY/releases/download/v1.2.1/R3PLAY-1.2.1.zip",
+      "hash": "sha256:027e7b9ac3c70927b9cfdc95f6ee80403a006f1ca2df8df2c87cc77efa6c2cf1"
+    },
     {
       "fileName": "R3PLAY-1.2.0.zip",
       "version": "1.2.0",
@@ -51,5 +82,5 @@
       "hash": "sha256:9cf452e1aac08961c79f5528667817a9f1321149d3fc7d6b3f58568828d53c51"
     }
   ],
-  "downloadCount": 36
+  "downloadCount": 123
 }

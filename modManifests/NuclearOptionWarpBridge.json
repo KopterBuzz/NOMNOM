@@ -1,7 +1,7 @@
 {
   "id": "NuclearOptionWarpBridge",
   "displayName": "Nuclear Option Async Timewarp (ATW)",
-  "description": "6-DoF cockpit Asynchronous Timewarp (ATW) for Nuclear Option on DirectX 12 (NVIDIA RTX only). Requires NuclearOptionDLSS, ReShade 6.9+ (full add-on), and user-supplied nvngx_latewarp.dll — see README for setup.",
+  "description": "Standalone 6-DoF cockpit Asynchronous Timewarp (ATW) for Nuclear Option on DirectX 12. Works on NVIDIA, AMD, and Intel GPUs — only BepInEx 5 required. Requires DX12 (-force-d3d12) and Borderless Windowed mode.",
   "tags": [
     "mod",
     "QoL",
@@ -24,6 +24,15 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "NuclearOption-ATW-v0.10.2-win-x64.zip",
+      "version": "0.10.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/projectaks1/NuclearOption-ATW/releases/download/v0.10.2/NuclearOption-ATW-v0.10.2-win-x64.zip",
+      "hash": "sha256:3df203666e3b9ae2be6ea25ee42fd451215065701c9c3594718064ec6fa345ef"
+    },
+    {
       "fileName": "NuclearOption-ATW-v0.9.7-win-x64.zip",
       "version": "0.9.7",
       "category": "preRelease",
@@ -42,5 +51,5 @@
       "hash": "sha256:5f3c31c899cf1ee65b48b50c609c1ad39f8f8a466c6a45019c167b274e36fab1"
     }
   ],
-  "downloadCount": 57
+  "downloadCount": 102
 }

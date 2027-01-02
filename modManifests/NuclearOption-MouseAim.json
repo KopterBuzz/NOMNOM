@@ -22,6 +22,36 @@
   "artifacts": [
     {
       "fileName": "NuclearOption-MouseAim.dll",
+      "version": "1.4.16",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/cosistra/wt-mouse-aim/releases/download/v1.4.16/NuclearOption-MouseAim.dll",
+      "hash": "sha256:9106f77bc463eb6cb7756ba5e531108108968c8d49f840b630bec2318e10f857",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NuclearOption-MouseAim.dll",
+      "version": "1.4.14",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/cosistra/wt-mouse-aim/releases/download/v1.4.14/NuclearOption-MouseAim.dll",
+      "hash": "sha256:f3cedb625a0ac46a5397f6142955f61ca1e521810f16315b1ee46144f1abcfbf",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ]
+    },
+    {
+      "fileName": "NuclearOption-MouseAim.dll",
       "version": "1.4.7",
       "category": "release",
       "type": "plugin",
@@ -426,7 +456,7 @@
       ]
     }
   ],
-  "downloadCount": 11321,
+  "downloadCount": 12235,
   "isAiAssisted": "True",
   "imageUrl": "https://raw.githubusercontent.com/cosistra/wt-mouse-aim/c7bff83ca933b7c47b3f76a54309169d8f8a0e49/mod-image.png",
   "imageHash": "bb7c59c15443503170ddccaab6e77fc5d3fdbea26764275e41ab1a38350bebf5"

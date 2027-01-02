@@ -27,7 +27,7 @@
       "version": "1.0.0.9",
       "category": "release",
       "type": "plugin",
-      "gameVersion": "0.34.6",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/simonsimme/Ground-Controll-RTS/releases/download/1.0.0.9/GroundControlRts.zip",
       "hash": "sha256:6d9806c1138f6043001f781075e4c2b8a4ae7a25f80144bd389200414c59f91e",
       "incompatibilities": [
@@ -158,6 +158,6 @@
       ]
     }
   ],
-  "downloadCount": 13495,
+  "downloadCount": 14215,
   "isAiAssisted": "False"
 }

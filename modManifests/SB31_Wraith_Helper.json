@@ -1,0 +1,60 @@
+{
+  "id": "SB31_Wraith_Helper",
+  "displayName": "SB-31 Wraith",
+  "description": "A two-seat PALA stealth and reconnaissance aircraft that tops out at Mach 4.8. Four turbine-ramjet engines, wingtips that fold near Mach 3, with a see-through cockpit with infrared view, two internal weapon bays, passive radar and heat sensors, two new nuclear bombs and three skins. Requires Blueprinter.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter",
+    "PALA"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Kenobi132/SB-31-Wraith/main/images/cover.png",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Kenobi132/SB-31-Wraith"
+    }
+  ],
+  "authors": [
+    "Kenobi"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "Kenobi132",
+  "githubRepoName": "SB-31-Wraith",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "SB31_Wraith.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Kenobi132/SB-31-Wraith/releases/download/v1.0.1/SB31_Wraith.dll",
+      "hash": "sha256:83cfbc567339a031b8d4e937bd9a6449629c6e6d645e80cff549e497417feea1",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ]
+    },
+    {
+      "fileName": "SB-31-Wraith_1.0.0.zip",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Kenobi132/SB-31-Wraith/releases/download/v1.0.0/SB-31-Wraith_1.0.0.zip",
+      "hash": "sha256:08f659573678023ae3b13c78591e4bee161ea1cc78cdca1b22f7ae1957d87a9b",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": []
+    }
+  ],
+  "downloadCount": 1087
+}

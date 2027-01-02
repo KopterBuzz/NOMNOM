@@ -1,0 +1,64 @@
+{
+  "id": "BetterFlares",
+  "displayName": "Better Flares",
+  "description": "This changes the flares visually, with no gameplay changes. It also changes the flare pattern on the C-75 Mercator to look like the C-130 angel flares! (toggleable and disabled in MP)",
+  "tags": [
+    "mod",
+    "Visual",
+    "Immersion"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/WaifuLiller/BetterFlares"
+    }
+  ],
+  "authors": [
+    "WaifuLiller"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "WaifuLiller",
+  "githubRepoName": "BetterFlares",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "BetterFlares.dll",
+      "version": "1.0.3",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/BetterFlares/releases/download/v1.0.3/BetterFlares.dll",
+      "hash": "sha256:c6da4e0a28ba33f806b93934de406e1b236e3b4550b4cfd0674eb918b2873cfc"
+    },
+    {
+      "fileName": "BetterFlares.dll",
+      "version": "1.0.2",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/BetterFlares/releases/download/v1.0.2/BetterFlares.dll",
+      "hash": "sha256:dbaabe45c4eae1875c25c7d4715764364b4ba943e643505ea6ad080a03920dec"
+    },
+    {
+      "fileName": "BetterFlares.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/BetterFlares/releases/download/v1.0.1/BetterFlares.dll",
+      "hash": "sha256:c93bcfff49299e917c611efb10e34ef5baa418f92bc34a361a3b9f0af1008656"
+    },
+    {
+      "fileName": "BetterFlares.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/BetterFlares/releases/download/v1.0.0/BetterFlares.dll",
+      "hash": "sha256:e908881e627050038db76fbaf6829543d01338f58a9fd6ad00b994621c98fa26",
+      "dependencies": []
+    }
+  ],
+  "downloadCount": 1312
+}
