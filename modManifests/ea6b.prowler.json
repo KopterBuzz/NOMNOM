@@ -7,8 +7,8 @@
     "aircraft",
     "blueprinter"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/5a22b6e11134bd86d4a7577800b05c3a6f92afc3/media/icon_ea6b.jpg",
-  "imageHash": "0c610ef5149ea612ed6c21b3e58ae7b7f8cdbc350c07f998f401d334edad184f",
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/d5357ff038745f6e5939ebe7e4dc689f2add1367/media/icon_ea6b.jpg",
+  "imageHash": "f7daccae3164d0bb26d7b65500de81e9f1eb4458729b56afacd610f28943f498",
   "urls": [
     {
       "name": "info",
@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "EA-6B_Prowler.zip",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "release",
       "type": "addOn",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/EA-6B-v0.2.0/EA-6B_Prowler.zip",
-      "hash": "sha256:81f6a92207609201c5c998e23c6b64cc0477da8866afc50becf8e354fdb937c6",
+      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/EA-6B-v0.2.1/EA-6B_Prowler.zip",
+      "hash": "sha256:c7d68f534ce724d92fd76524940ccd17cb6e8121b45c786da5786e3af7f040fd",
       "extends": {
         "id": "com.nikkorap.blueprinter",
         "version": "2.2.2"
