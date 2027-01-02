@@ -1,0 +1,25 @@
+{
+  "id": "HOTASMap",
+  "displayName": "HOTASMap",
+  "description": "Map controls for HOTAS players with a mouse: mouse wheel zooms the map separately from the camera zoom axis, left-click deselects a selected unit, middle-click deselects everything.",
+  "tags": ["mod", "QoL", "controls", "Map", "zoom"],
+  "urls": [{ "name": "info", "url": "https://github.com/GracelessDev/HOTASMap" }],
+  "authors": ["GracelessDev"],
+  "isClientOrServer": "Client",
+  "githubOwner": "GracelessDev",
+  "githubRepoName": "HOTASMap",
+  "autoUpdateArtifacts": "True",
+  "releaseAssetName": "HOTASMap.dll",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "HOTASMap.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/GracelessDev/HOTASMap/releases/download/v1.0.0/HOTASMap.dll",
+      "hash": "sha256:32b0c70bf959b8a20dfa0989efd5872bbb7d528afb00b959340740456a11614e"
+    }
+  ]
+}
