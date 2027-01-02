@@ -1,0 +1,52 @@
+{
+  "id": "HardpointInfo-Continued",
+  "displayName": "HardpointInfo-Continued",
+  "description": "Shows the weight, drag and RCS of each hardpoint above it in the loadout screen, loaded and empty. Continues Hardpoint Info by Appulcake (MIT), fixed for game 0.35, with weights that match what the game really adds.",
+  "tags": [
+    "mod",
+    "QoL",
+    "info"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/baanish/HardpointInfo-Continued#readme"
+    },
+    {
+      "name": "original",
+      "url": "https://github.com/Appulcake/NO_HardpointInfo"
+    }
+  ],
+  "authors": [
+    "Appulcake",
+    "baanish"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "baanish",
+  "githubRepoName": "HardpointInfo-Continued",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "HardpointInfo-Continued-v0.35.4.1.zip",
+      "version": "0.35.4.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/baanish/HardpointInfo-Continued/releases/download/v0.35.4.1/HardpointInfo-Continued-v0.35.4.1.zip",
+      "hash": "sha256:b3f4a8011a051ecb384393111ce68ace654e6af6a2213678a0a5fb2ddaf90544",
+      "dependencies": [
+        {
+          "id": "BepInEx.ConfigurationManager",
+          "version": "18.4.1"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "Apul.NO_HardpointInfo",
+          "version": "0.34.2.3"
+        }
+      ]
+    }
+  ]
+}
