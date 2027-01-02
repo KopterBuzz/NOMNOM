@@ -1,0 +1,47 @@
+{
+  "id": "NOAirborneCarrier",
+  "displayName": "AC-91 Palisade",
+  "description": "Fly a 268 m airborne carrier or join its air wing. Launch and recover aircraft from two hangars, assign strikes from the cockpit, customize loadouts and land a Tarantula or Ibis on the top lift to deliver supplies. Includes rotary missile launchers, a defensive laser and four C-RAM guns. Single-player playtest. Private multiplayer requires matching builds.",
+  "tags": [
+    "mod",
+    "Aircraft",
+    "Aircraft carrier",
+    "Single-player",
+    "AI assisted"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/Leopodeo/NOAirborneCarrier/v1.6.0/Gallery/patrol.png",
+  "imageHash": "sha256:75ff28929e4ccf6120a8499808d7483685ab09e4e4f4ab51c680f62cb06ade2e",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/Leopodeo/NOAirborneCarrier"
+    },
+    {
+      "name": "source",
+      "url": "https://github.com/Leopodeo/NOAirborneCarrier/tree/v1.6.0/Src"
+    },
+    {
+      "name": "Releases",
+      "url": "https://github.com/Leopodeo/NOAirborneCarrier/releases"
+    }
+  ],
+  "authors": [
+    "Leopodeo"
+  ],
+  "isClientOrServer": "Client",
+  "githubOwner": "Leopodeo",
+  "githubRepoName": "NOAirborneCarrier",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "NOAirborneCarrier-1.6.0.zip",
+      "version": "1.6.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Leopodeo/NOAirborneCarrier/releases/download/v1.6.0/NOAirborneCarrier-1.6.0.zip",
+      "hash": "sha256:8d889a40d2af6d70b6352450be0bd46363a5a0050d3b389193638030cd43a4a9"
+    }
+  ]
+}
