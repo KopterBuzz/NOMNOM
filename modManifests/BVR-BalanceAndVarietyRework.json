@@ -1,7 +1,7 @@
 {
   "id": "BVR-BalanceAndVarietyRework",
-  "displayName": "BVR - Balance and Variety Rework",
-  "description": "A rebalance project that aims to push Nuclear Option's gameplay towards a more engaging simlite experience while still honouring ShockFront's vision. Fully configurable for a sandbox feel and fully multiplayer compatible. Has a long list of features which is best seen on GitHub.",
+  "displayName": "BVR - Balance and Variety Rework [QoL Successor]",
+  "description": "A rebalance project that pushes Nuclear Option's gameplay towards a more engaging simlite experience while still honouring ShockFront's vision. Fully configurable for a sandbox feel and fully multiplayer compatible. Has a long list of features which is best seen on GitHub.",
   "tags": [
     "Balance",
     "QoL",
@@ -27,12 +27,12 @@
       "version": "1.2.7",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Drkn420/BVR-BalanceAndVarietyRework/releases/download/1.2.7/BVR-BalanceAndVarietyRework1.2.7.zip",
       "hash": "sha256:df90ba00b15a486b06693fb672b0ece176aaa9ff0684d74198bfb4c8d0b3ed7e",
       "extends": {
         "id": "com.nikkorap.blueprinter",
-        "version": "2.0.1"
+        "version": "2.2.2"
       }
     },
     {
@@ -40,7 +40,7 @@
       "version": "1.2.5",
       "category": "release",
       "type": "addon",
-      "gameVersion": "0.34.2",
+      "gameVersion": "0.35.4",
       "downloadUrl": "https://github.com/Drkn420/BVR-BalanceAndVarietyRework/releases/download/1.2.5/BVR-BalanceAndVarietyRework1.2.5.zip",
       "hash": "sha256:4134d8e8f93ab6ff8ab980a378c0f1168b04f4ed415d3196397e34e79285e859",
       "extends": {
