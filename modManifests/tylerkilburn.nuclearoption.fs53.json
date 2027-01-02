@@ -1,0 +1,41 @@
+{
+  "id": "tylerkilburn.nuclearoption.fs53",
+  "displayName": "FS-53 Ronin",
+  "description": "A rank 4 single-seat VTOL aircraft with a lift fan, swivelling exhaust, internal weapon bays and its own gear, doors and control surfaces. Adds a new aircraft and changes no others. Requires Blueprinter. Pre-release; multiplayer not tested, and the host and every player would need the mod.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/tkilb/fs-53"
+    }
+  ],
+  "authors": [
+    "tkilb"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "tkilb",
+  "githubRepoName": "fs-53",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "FS-53-Ronin.zip",
+      "version": "0.36.0",
+      "category": "preRelease",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/tkilb/fs-53/releases/download/v0.36.0/FS-53-Ronin.zip",
+      "hash": "sha256:836985bd7bc9aac372e0e98bc4f6b9f2990507a5fa7f2deb35281d9c5a2f3a50",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.1"
+        }
+      ]
+    }
+  ]
+}
