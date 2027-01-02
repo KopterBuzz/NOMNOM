@@ -41,6 +41,69 @@
   "imageHash": "sha256:94aed74b1b06bbd4c17db8f10af4e5b2a74609398930de5c49c117db81babbf8",
   "artifacts": [
     {
+      "fileName": "Little-Owl-Ground-Zero-v1.2.0.28.zip",
+      "version": "1.2.0.28",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/releases/download/v1.2.0.28/Little-Owl-Ground-Zero-v1.2.0.28.zip",
+      "hash": "sha256:30933c655c6b523f1830653a85033b50988abe8b9d8fa7061d8bca0355cdfe1e",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "LittleOwl",
+          "version": "1.0.8.53"
+        }
+      ]
+    },
+    {
+      "fileName": "Little-Owl-Ground-Zero-v1.2.0.27.zip",
+      "version": "1.2.0.27",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/releases/download/v1.2.0.27/Little-Owl-Ground-Zero-v1.2.0.27.zip",
+      "hash": "sha256:d40a574cfae467e232ad57a7eeb12f16ec212fa5cd5b7082218d822743541c5e",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "LittleOwl",
+          "version": "1.0.8.53"
+        }
+      ]
+    },
+    {
+      "fileName": "Little-Owl-Ground-Zero-v1.2.0.26.zip",
+      "version": "1.2.0.26",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/Talon-One-Fighter-Squadron/Little-Owl-Ground-Zero/releases/download/v1.2.0.26/Little-Owl-Ground-Zero-v1.2.0.26.zip",
+      "hash": "sha256:fe3760c2af2697bdaff42bc5c3cdd94b4ee567c7c9544018bb980cf69dbaca75",
+      "dependencies": [
+        {
+          "id": "com.nikkorap.blueprinter",
+          "version": "2.2.2"
+        }
+      ],
+      "incompatibilities": [
+        {
+          "id": "LittleOwl",
+          "version": "1.0.8.53"
+        }
+      ]
+    },
+    {
       "fileName": "Little-Owl-Ground-Zero-v1.2.0.18.zip",
       "version": "1.2.0.18",
       "category": "release",
@@ -146,5 +209,5 @@
       ]
     }
   ],
-  "downloadCount": 1654
+  "downloadCount": 1744
 }

@@ -31,7 +31,7 @@
       "dependencies": [
         {
           "id": "no-autopilot-mod",
-          "version": "6.1.2"
+          "version": "6.1.3"
         },
         {
           "id": "BepInEx.ConfigurationManager",
@@ -154,6 +154,6 @@
       ]
     }
   ],
-  "downloadCount": 2209,
+  "downloadCount": 2219,
   "isAiAssisted": "False"
 }
