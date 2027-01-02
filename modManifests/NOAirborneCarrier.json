@@ -1,7 +1,7 @@
 {
   "id": "NOAirborneCarrier",
   "displayName": "AC-91 Palisade",
-  "description": "Fly a 268 m airborne carrier or join its air wing. Launch and recover aircraft from two independent hangars, refuel and rearm in flight, or let AI crews run the patrol. Includes vertical-launch missiles, a defensive laser and four C-RAM guns. Single-player playtest. Private multiplayer is experimental and requires matching builds.",
+  "description": "Fly a 268 m airborne carrier or join its air wing. Launch and recover aircraft from two hangars, save custom air wings, deliver supplies by air or let the AI run patrols. Includes rotary missile launchers, a defensive laser and four C-RAM guns. Single-player playtest. Private multiplayer is experimental and requires matching builds.",
   "tags": [
     "mod",
     "Aircraft",
@@ -9,7 +9,7 @@
     "Single-player",
     "AI assisted"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/Leopodeo/NOAirborneCarrier/v1.4.1/Gallery/patrol.png",
+  "imageUrl": "https://raw.githubusercontent.com/Leopodeo/NOAirborneCarrier/v1.5.1/Gallery/patrol.png",
   "imageHash": "sha256:75ff28929e4ccf6120a8499808d7483685ab09e4e4f4ab51c680f62cb06ade2e",
   "urls": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "name": "source",
-      "url": "https://github.com/Leopodeo/NOAirborneCarrier/tree/v1.4.1/Src"
+      "url": "https://github.com/Leopodeo/NOAirborneCarrier/tree/v1.5.1/Src"
     },
     {
       "name": "Releases",
@@ -35,13 +35,13 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
-      "fileName": "NOAirborneCarrier-1.4.1.zip",
-      "version": "1.4.1",
+      "fileName": "NOAirborneCarrier-1.5.1.zip",
+      "version": "1.5.1",
       "category": "preRelease",
       "type": "plugin",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/Leopodeo/NOAirborneCarrier/releases/download/v1.4.1/NOAirborneCarrier-1.4.1.zip",
-      "hash": "sha256:9b89b8c839fb94b63bbbd20e0acd6771b4b032642055669c5d9f5713ca46f735"
+      "downloadUrl": "https://github.com/Leopodeo/NOAirborneCarrier/releases/download/v1.5.1/NOAirborneCarrier-1.5.1.zip",
+      "hash": "sha256:198df8c694d85895c49fcac35dea0133f981f6852962772b1cde4884ddfbf57e"
     }
   ]
 }
