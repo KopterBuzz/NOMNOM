@@ -7,8 +7,8 @@
     "aircraft",
     "blueprinter"
   ],
-  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/18316cf181c2ba2eec45d9248655dbbdd9fa54dd/media/icon_a6.jpg",
-  "imageHash": "1d131a3d91719b7f133d38a3dc6c0794a2c32b1cb16782a63cbd052add1b41bb",
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/5a22b6e11134bd86d4a7577800b05c3a6f92afc3/media/icon_a6.jpg",
+  "imageHash": "7f1a749bd10f93400ca8df5e1b1c59382a39f7f95d6a18a8e6ccc72ccfecd429",
   "urls": [
     {
       "name": "info",
@@ -28,12 +28,12 @@
   "artifacts": [
     {
       "fileName": "A-6_Intruder.zip",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "category": "release",
       "type": "addOn",
       "gameVersion": "0.35.4",
-      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/A-6-v0.1.1/A-6_Intruder.zip",
-      "hash": "sha256:c19c98320b1b5747aa34fa34f695ea11b16f7d1e4b484b6233f2d52ad3323f4f",
+      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/A-6-v0.2.0/A-6_Intruder.zip",
+      "hash": "sha256:fc194992a48209202aad079d2e4d0896a2b6357f273d15fe3684c94049ce9fde",
       "extends": {
         "id": "com.nikkorap.blueprinter",
         "version": "2.2.2"
