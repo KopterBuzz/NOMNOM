@@ -1,0 +1,27 @@
+{
+  "id": "BetterWeather",
+  "displayName": "Better Weather",
+  "description": "Storms that build, travel and rain themselves out, with rain you can see and hear on your aircraft: drops that run and stream on the canopy, 3D falling rain, branching lightning, thunder, snow and ice. Client-side, looks and sound only. In multiplayer the mission's own weather stays and the rain follows it; the changing storms are single player only.",
+  "tags": ["mod", "Visual", "Sound", "Immersion"],
+  "urls": [
+    { "name": "info", "url": "https://github.com/WaifuLiller/BetterWeather" }
+  ],
+  "authors": ["WaifuLiller"],
+  "isClientOrServer": "Client",
+  "githubOwner": "WaifuLiller",
+  "githubRepoName": "BetterWeather",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "BetterWeather.dll",
+      "version": "1.0.1",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/WaifuLiller/BetterWeather/releases/download/v1.0.1/BetterWeather.dll",
+      "hash": "sha256:e51f00b3467a50609e1b43c7be482cf66636dd3531374c1ecdb1bf8cee5af709",
+      "dependencies": []
+    }
+  ]
+}
