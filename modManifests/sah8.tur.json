@@ -1,0 +1,42 @@
+{
+  "id": "sah8.tur",
+  "displayName": "SAH-8 Tur: Hip Replacement",
+  "description": "Your old Hip, replaced: a rebuilt armed transport helicopter with nose radar, own jammer, door guns, radar missiles, laser guided anti-tank missiles and room for 12 soldiers. Rank 3. Requires Blueprinter. Pre-release, multiplayer is experimental.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "helicopter",
+    "blueprinter"
+  ],
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/HoneyCEP/sah8-tur"
+    }
+  ],
+  "authors": [
+    "HoneySelect"
+  ],
+  "githubOwner": "HoneyCEP",
+  "githubRepoName": "sah8-tur",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "artifacts": [
+    {
+      "fileName": "SAH8_Tur.zip",
+      "version": "0.2.2",
+      "category": "prerelease",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/HoneyCEP/sah8-tur/releases/download/v0.2.2/SAH8_Tur.zip",
+      "hash": "sha256:9ff8a50581a5356a1bbf9ed13e5706ce74a748880d5c455454a3724ad18b0bda",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ],
+  "releaseAssetName": "SAH8_Tur.zip"
+}
