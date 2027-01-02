@@ -1,0 +1,45 @@
+{
+  "id": "a6.intruder",
+  "displayName": "A-6 Intruder",
+  "description": "Two-seat carrier attack aircraft, rank 2. She carries almost the same load as the real one: up to 34 AGM-48, 14 GPO-500 or 30 PAB-250. Modernised cockpit with screens and working dials, eleven paint schemes. Requires Blueprinter. Multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/d5357ff038745f6e5939ebe7e4dc689f2add1367/media/icon_a6.jpg",
+  "imageHash": "3f9ff1057217928c36b192ce76343c1ee0b361211c72fa495cad691d905c5360",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/napalmigel/a-6-intruder"
+    }
+  ],
+  "authors": [
+    "Napalmigel"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "napalmigel",
+  "githubRepoName": "a-6-intruder",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "A-6-v",
+  "releaseAssetName": "A-6_Intruder.zip",
+  "artifacts": [
+    {
+      "fileName": "A-6_Intruder.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "addOn",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/A-6-v0.2.1/A-6_Intruder.zip",
+      "hash": "sha256:c94beb2b2301d39ab8ef348263faff48b517a732333294cf961e63307f2e9801",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ]
+}

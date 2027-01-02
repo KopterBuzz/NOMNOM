@@ -1,0 +1,45 @@
+{
+  "id": "ea6b.prowler",
+  "displayName": "EA-6B Prowler",
+  "description": "Four-seat electronic warfare aircraft, rank 2. Up to five jamming pods, missiles against radars, and a laser pod that her crew fires at missiles. Modernised cockpit with screens and working dials, nine paint schemes. Requires Blueprinter. Multiplayer not tested.",
+  "tags": [
+    "mod",
+    "aircraft",
+    "blueprinter"
+  ],
+  "imageUrl": "https://raw.githubusercontent.com/napalmigel/a-6-intruder/d5357ff038745f6e5939ebe7e4dc689f2add1367/media/icon_ea6b.jpg",
+  "imageHash": "f7daccae3164d0bb26d7b65500de81e9f1eb4458729b56afacd610f28943f498",
+  "urls": [
+    {
+      "name": "info",
+      "url": "https://github.com/napalmigel/a-6-intruder"
+    }
+  ],
+  "authors": [
+    "Napalmigel"
+  ],
+  "isClientOrServer": "Both",
+  "githubOwner": "napalmigel",
+  "githubRepoName": "a-6-intruder",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseTagPrefix": "EA-6B-v",
+  "releaseAssetName": "EA-6B_Prowler.zip",
+  "artifacts": [
+    {
+      "fileName": "EA-6B_Prowler.zip",
+      "version": "0.2.1",
+      "category": "release",
+      "type": "addOn",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/napalmigel/a-6-intruder/releases/download/EA-6B-v0.2.1/EA-6B_Prowler.zip",
+      "hash": "sha256:c7d68f534ce724d92fd76524940ccd17cb6e8121b45c786da5786e3af7f040fd",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.2"
+      },
+      "dependencies": [],
+      "incompatibilities": []
+    }
+  ]
+}
